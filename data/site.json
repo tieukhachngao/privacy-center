@@ -1,0 +1,138 @@
+{
+  "publisher": "Loc Pham Quang",
+  "contact_email": "phamquangloc.vn@gmail.com",
+  "effective_date": "2026-10-30",
+  "website_vi": [
+    "Trang chính sách này là website tĩnh. Chúng tôi không thêm quảng cáo, công cụ phân tích, biểu mẫu tải tài liệu hoặc mã theo dõi vào website.",
+    "Website lưu lựa chọn ngôn ngữ Việt/Anh trong bộ nhớ phiên của trình duyệt (sessionStorage) để duy trì ngôn ngữ khi bạn chuyển trang. Thông tin này không được mã website gửi cho nhà phát triển.",
+    "Khi trang được lưu trữ trên GitHub Pages, GitHub ghi nhận và lưu địa chỉ IP của khách truy cập vì mục đích bảo mật. Việc xử lý thông tin truy cập website của GitHub tuân theo chính sách của GitHub; đây là hoạt động riêng với việc đọc PDF trong ứng dụng."
+  ],
+  "website_en": [
+    "This policy is a static website. We do not add advertising, analytics tools, document upload forms, or tracking scripts to the website.",
+    "The website stores your Vietnamese/English language choice in your browser's session storage (sessionStorage) to keep the language consistent between pages. The website code does not send this preference to the developer.",
+    "When the site is hosted on GitHub Pages, GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles website visit information under its own privacy policy; this is separate from PDF reading in the app."
+  ],
+  "website_sources": [
+    {
+      "title_vi": "GitHub Pages: thông tin thu thập khi truy cập",
+      "title_en": "GitHub Pages: visitor data collection",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection"
+    },
+    {
+      "title_vi": "Chính sách quyền riêng tư của GitHub",
+      "title_en": "GitHub Privacy Statement",
+      "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+    }
+  ],
+  "apps": [
+    {
+      "slug": "pdf-audio-reader",
+      "name": "PDF Audio Reader",
+      "subtitle_vi": "Ứng dụng nghe nội dung PDF bằng giọng đọc trên Android",
+      "subtitle_en": "Android app for listening to PDF documents with text-to-speech",
+      "package_id": "com.pdfaudioreader",
+      "summary_vi": "PDF Audio Reader cho phép bạn chọn hoặc chia sẻ tệp PDF vào ứng dụng, lưu bản sao trên thiết bị, trích xuất văn bản và nghe bằng công cụ chuyển văn bản thành giọng nói (TTS) của Android. Ứng dụng không yêu cầu tài khoản.",
+      "summary_en": "PDF Audio Reader lets you select or share PDF files into the app, keep a copy on your device, extract text, and listen using Android's text-to-speech (TTS) engine. The app does not require an account.",
+      "data_access_vi": [
+        "Tệp PDF bạn chọn qua trình chọn tài liệu của Android hoặc gửi vào ứng dụng bằng chức năng Chia sẻ/Mở bằng, cùng bản sao PDF và văn bản trích xuất.",
+        "Thông tin thư viện như tên tài liệu, tên tệp gốc, dung lượng, số trang, mã kiểm tra nội dung để phát hiện bản trùng, vị trí lưu nội bộ và thời điểm nhập hoặc nghe tài liệu.",
+        "Vị trí nghe được lưu để tiếp tục đọc; giọng đọc, tốc độ và hẹn giờ được sử dụng để điều khiển phiên phát.",
+        "Ảnh bìa được tạo từ trang đầu của PDF hoặc từ tên tài liệu để hiển thị trong trình phát, thông báo và giao diện media.",
+        "Địa chỉ email và nội dung thư, kèm tệp đính kèm nếu bạn chủ động gửi cho nhà phát triển để được hỗ trợ."
+      ],
+      "data_access_en": [
+        "PDF files you select through Android's document picker or send to the app using Share/Open with, together with the imported PDF copies and extracted text.",
+        "Library information such as document title, original filename, file size, page count, a content checksum for duplicate detection, internal storage location, and import or listening timestamps.",
+        "Saved listening position for resuming reading; voice, speed, and timer selections used to control the playback session.",
+        "Cover images generated from the PDF's first page or document title for display in the player, notifications, and media interfaces.",
+        "Your email address and message, including attachments if you choose to send them to the developer for support."
+      ],
+      "purposes_vi": [
+        "Nhập và quản lý thư viện PDF, phát hiện tài liệu trùng, trích xuất và chuẩn bị văn bản để đọc.",
+        "Phát giọng đọc, điều khiển phiên nghe và lưu vị trí để tiếp tục nghe trong lần sau.",
+        "Cung cấp thông tin và điều khiển phát qua thông báo, màn hình khóa, Android Auto và thiết bị âm thanh được kết nối.",
+        "Trả lời câu hỏi hoặc xử lý yêu cầu hỗ trợ khi bạn liên hệ qua email."
+      ],
+      "purposes_en": [
+        "Import and manage a PDF library, detect duplicates, and extract and prepare text for reading.",
+        "Play speech, control the listening session, and save the position for later playback.",
+        "Provide playback information and controls through notifications, the lock screen, Android Auto, and connected audio devices.",
+        "Answer questions or handle support requests when you contact us by email."
+      ],
+      "processing_vi": [
+        "Việc nhập, trích xuất và chuẩn bị văn bản PDF diễn ra trên thiết bị. Phiên bản hiện tại không yêu cầu quyền truy cập Internet và không có máy chủ của nhà phát triển để nhận PDF, văn bản hoặc lịch sử nghe từ ứng dụng.",
+        "Để phát giọng đọc, ứng dụng chuyển phần văn bản cần đọc cho engine Android TTS mặc định trên thiết bị. Ứng dụng chỉ sử dụng giọng được engine báo là không cần kết nối mạng và đã cài dữ liệu giọng đọc; giọng cần mạng bị từ chối.",
+        "Engine TTS do Android hoặc nhà cung cấp engine quản lý, có thể khác nhau giữa các thiết bị. Việc cài đặt, tải dữ liệu giọng đọc hoặc hoạt động riêng của engine tuân theo thiết lập và chính sách của nhà cung cấp đó. Ứng dụng không vận hành dịch vụ TTS hay OCR đám mây."
+      ],
+      "processing_en": [
+        "PDF import, text extraction, and text preparation take place on your device. The current app does not request Internet access and has no developer-operated server receiving PDFs, text, or listening history from the app.",
+        "To produce speech, the app passes the text being read to the device's default Android TTS engine. It only uses voices that the engine reports as not requiring a network connection and having their voice data installed; network-required voices are rejected.",
+        "The TTS engine is managed by Android or its engine provider and can vary between devices. Voice installation, voice data downloads, and the engine's own activities are governed by that provider's settings and policies. The app does not operate a cloud TTS or OCR service."
+      ],
+      "sharing_vi": [
+        "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi hoặc báo lỗi từ xa; không bán dữ liệu và không tự động gửi tài liệu hay thống kê nghe cho nhà phát triển.",
+        "Engine TTS trên thiết bị nhận phần văn bản cần đọc để tạo giọng nói như mô tả ở mục 4.",
+        "Tên tài liệu, trang đang đọc, trạng thái phát và ảnh bìa được cung cấp cho các giao diện media của Android. Thông tin này có thể hiển thị trên thông báo, màn hình khóa, Android Auto hoặc thiết bị được kết nối. Ảnh bìa có thể chứa nội dung trang đầu PDF hoặc tên tài liệu.",
+        "Thông tin tài liệu đang mở và ảnh bìa được cung cấp qua dịch vụ media và giao diện chia sẻ ảnh của ứng dụng; các ứng dụng khác trên cùng thiết bị có thể truy cập các thông tin này. Không nên coi những thông tin hiển thị qua giao diện media là riêng tư tuyệt đối.",
+        "Nếu bạn gửi email hỗ trợ, nhà phát triển và nhà cung cấp dịch vụ email xử lý những thông tin bạn tự gửi để tiếp nhận và trả lời yêu cầu."
+      ],
+      "sharing_en": [
+        "The app does not include advertising, behavioral analytics, or remote crash-reporting SDKs. It does not sell data or automatically send documents or listening statistics to the developer.",
+        "The on-device TTS engine receives the text to be spoken as described in section 4.",
+        "Document title, current page, playback status, and cover art are provided to Android's media interfaces. This information may appear in notifications, on the lock screen, in Android Auto, or on connected devices. Cover art may contain the PDF's first-page content or document title.",
+        "Information about the open document and cover art is available through the app's media service and image-sharing interface; other apps on the same device can access this information. Information exposed through media interfaces should not be treated as completely private.",
+        "If you send a support email, the developer and email service providers process the information you choose to send in order to receive and respond to your request."
+      ],
+      "storage_vi": [
+        "Bản sao PDF, văn bản trích xuất, thông tin thư viện và vị trí nghe được lưu trong vùng lưu trữ riêng và cơ sở dữ liệu cục bộ của ứng dụng. Ảnh bìa và tệp tạm được lưu trong bộ nhớ đệm trên thiết bị. Không có thời hạn tự động xóa cố định cho thư viện.",
+        "Bạn có thể dùng nút xóa trong thư viện để xóa bản sao PDF đã nhập và các bản ghi liên quan trong cơ sở dữ liệu. Thao tác này không xóa tệp PDF gốc ở vị trí bạn đã chọn hoặc trong ứng dụng nguồn.",
+        "Một số ảnh bìa hoặc tệp tạm có thể còn trong bộ nhớ đệm sau khi xóa tài liệu hoặc khi nhập tệp thất bại. Để xóa toàn bộ dữ liệu cục bộ của ứng dụng, dùng chức năng Xóa dữ liệu/Xóa bộ nhớ trong phần thông tin ứng dụng của Android hoặc gỡ cài đặt ứng dụng. Việc này không xóa bản sao do ứng dụng hoặc thiết bị khác đã lưu.",
+        "Ứng dụng được cấu hình tắt sao lưu dữ liệu ứng dụng và loại trừ dữ liệu khỏi cơ chế sao lưu đám mây/chuyển thiết bị của Android.",
+        "Nếu bạn gửi email hỗ trợ, thư có thể được lưu trong hộp thư để xử lý và theo dõi yêu cầu. Bạn có thể liên hệ để yêu cầu xóa thư hoặc tệp đính kèm đã gửi. Yêu cầu này được xử lý trong phạm vi dữ liệu do nhà phát triển quản lý."
+      ],
+      "storage_en": [
+        "Imported PDF copies, extracted text, library information, and listening position are stored in the app's private storage and local database. Cover images and temporary files are stored in the device's app cache. The library has no fixed automatic deletion period.",
+        "Use the delete button in the library to remove an imported PDF copy and its related database records. This does not delete the original PDF from the location you selected or from the source app.",
+        "Some cover images or temporary files may remain in the cache after document deletion or a failed import. To remove all of the app's local data, use Clear storage/Clear data in Android's app settings or uninstall the app. This does not remove copies already retained by another app or device.",
+        "The app is configured to disable app data backup and exclude its data from Android cloud backup and device transfer.",
+        "If you send a support email, the message may be retained in the mailbox to handle and follow up on your request. You can contact us to request deletion of messages or attachments you sent. Such requests cover information under the developer's control."
+      ],
+      "permissions_vi": [
+        "Truy cập PDF: sử dụng trình chọn tài liệu hoặc quyền truy cập tạm thời do thao tác Chia sẻ/Mở bằng cấp. Ứng dụng không yêu cầu quyền đọc toàn bộ bộ nhớ, danh bạ, vị trí, camera hoặc micro.",
+        "Thông báo (POST_NOTIFICATIONS): ứng dụng yêu cầu trên Android 13 trở lên để hỗ trợ hiển thị thông báo và điều khiển phát.",
+        "Dịch vụ phát nền (FOREGROUND_SERVICE và FOREGROUND_SERVICE_MEDIA_PLAYBACK) và giữ CPU hoạt động khi cần (WAKE_LOCK): phục vụ phiên phát giọng đọc khi bạn chuyển ứng dụng hoặc tắt màn hình.",
+        "Thiết lập âm thanh (MODIFY_AUDIO_SETTINGS): hỗ trợ quản lý âm thanh trong quá trình phát. Ứng dụng cũng truy vấn dịch vụ Android TTS để liệt kê và sử dụng giọng đọc đã cài."
+      ],
+      "permissions_en": [
+        "PDF access: uses the document picker or temporary access granted through Share/Open with. The app does not request broad storage access, contacts, location, camera, or microphone permissions.",
+        "Notifications (POST_NOTIFICATIONS): requested on Android 13 and later to support playback notifications and controls.",
+        "Foreground playback (FOREGROUND_SERVICE and FOREGROUND_SERVICE_MEDIA_PLAYBACK) and keeping the CPU awake when needed (WAKE_LOCK): support speech playback while you switch apps or turn off the screen.",
+        "Audio settings (MODIFY_AUDIO_SETTINGS): supports audio management during playback. The app also queries Android TTS services to list and use installed voices."
+      ],
+      "security_vi": [
+        "PDF đã nhập và cơ sở dữ liệu được lưu trong vùng lưu trữ riêng do Android quản lý. Các giao diện media, engine TTS và ảnh bìa được xử lý như mô tả ở mục 4 và 5.",
+        "Ứng dụng không cung cấp mật khẩu riêng để khóa thư viện hoặc cơ chế mã hóa tài liệu riêng của ứng dụng. Mức bảo vệ dữ liệu còn phụ thuộc vào khóa màn hình, bảo mật Android và các ứng dụng hoặc thiết bị bạn cho phép sử dụng. Không có biện pháp bảo mật nào bảo đảm an toàn tuyệt đối."
+      ],
+      "security_en": [
+        "Imported PDFs and the database are kept in private storage managed by Android. Media interfaces, the TTS engine, and cover art are handled as described in sections 4 and 5.",
+        "The app does not provide a separate library password or its own document encryption mechanism. Protection also depends on your screen lock, Android security, and the apps or devices you allow to interact with it. No security measure guarantees absolute protection."
+      ],
+      "children_vi": [
+        "Ứng dụng không yêu cầu khai báo tuổi, tạo tài khoản hoặc hồ sơ trẻ em. Việc đọc tài liệu sử dụng cùng cơ chế xử lý cục bộ được mô tả trong chính sách này.",
+        "Nếu cha mẹ hoặc người giám hộ cho rằng trẻ đã gửi thông tin cá nhân qua email hỗ trợ, vui lòng liên hệ để yêu cầu kiểm tra và xóa thông tin do nhà phát triển quản lý."
+      ],
+      "children_en": [
+        "The app does not ask for age information or create accounts or child profiles. Document reading uses the same local processing described in this policy.",
+        "If a parent or guardian believes a child has sent personal information through support email, please contact us to request review and deletion of information under the developer's control."
+      ],
+      "rights_vi": [
+        "Bạn quyết định PDF nào được nhập vào ứng dụng, có thể xóa tài liệu trong thư viện và xóa toàn bộ dữ liệu ứng dụng qua cài đặt Android như mô tả ở mục 6. Bạn có thể quản lý quyền thông báo và engine TTS trong cài đặt thiết bị.",
+        "Để hỏi về dữ liệu hoặc yêu cầu truy cập, sửa hoặc xóa thông tin bạn đã gửi qua email hỗ trợ, hãy liên hệ theo địa chỉ ở mục Liên hệ. Nhà phát triển không nhận bản sao thư viện từ ứng dụng và không thể truy cập hoặc xóa từ xa dữ liệu chỉ được lưu trên thiết bị của bạn."
+      ],
+      "rights_en": [
+        "You choose which PDFs to import, can delete documents from the library, and can clear all app data through Android settings as described in section 6. You can manage notification permissions and the TTS engine in your device settings.",
+        "For data questions or requests to access, correct, or delete information you sent through support email, use the address in the Contact section. The developer does not receive a copy of your library from the app and cannot remotely access or delete data stored only on your device."
+      ]
+    }
+  ]
+}
