@@ -50,10 +50,14 @@ cards = []
 for app in config['apps']:
     slug = app['slug']
     assert slug.replace('-', '').isalnum() and slug == slug.lower(), 'Invalid app slug'
-    cards.append(f'''<article class="app-card"><div><span class="tag">Android</span></div><div><h3>{e(app['name'])}</h3><p>{localized(app['subtitle_vi'], app['subtitle_en'])}</p></div><a class="app-link" href="apps/{e(slug)}.html">{localized('Xem chính sách →','View privacy policy →')}</a></article>''')
+    guide_path = app.get('guide_path')
+    guide_link = (f'<a class="app-link" href="{e(guide_path)}">{localized("Hướng dẫn sử dụng", "User guide")}</a>' if guide_path else '')
+    cards.append(f'''<article class="app-card"><div><span class="tag">Android</span></div><div><h3>{e(app['name'])}</h3><p>{localized(app['subtitle_vi'], app['subtitle_en'])}</p></div><a class="app-link" href="apps/{e(slug)}.html">{localized('Xem chính sách →','View privacy policy →')}</a>{guide_link}</article>''')
     app_date = app.get('effective_date', date)  # app-scoped date; other apps and the home page keep the global one
     body = header('../', f"Chính sách quyền riêng tư – {app['name']}", f"Privacy Policy – {app['name']}")
     body += f'''<main class="wrap policy"><div class="hero"><div class="eyebrow">{localized('Chính sách ứng dụng','App-specific privacy policy')}</div><h1>{localized('Chính sách quyền riêng tư','Privacy Policy')}</h1><p class="lead">{e(app['name'])}</p><p class="meta">{localized('Ngày hiệu lực','Effective date')}: {e(app_date)} · {localized('Nhà phát triển','Developer')}: {e(publisher)}</p></div>'''
+    if guide_path:
+        body += f'<p class="notice"><a href="../{e(guide_path)}">{localized("Mở Hướng dẫn sử dụng SysAdmin Toolkit", "Open the SysAdmin Toolkit User Guide")}</a></p>'
     body += section('1. Giới thiệu','1. Introduction',paragraph(app['summary_vi'])+paragraph(f"Chính sách này áp dụng riêng cho ứng dụng {app['name']} (mã gói: {app['package_id']}), do {publisher} phát hành."),paragraph(app['summary_en'])+paragraph(f"This policy applies specifically to {app['name']} (package: {app['package_id']}), published by {publisher}."))
     body += section('2. Dữ liệu được truy cập','2. Data accessed',bullets(app['data_access_vi']),bullets(app['data_access_en']))
     body += section('3. Mục đích sử dụng','3. Purposes of use',bullets(app['purposes_vi']),bullets(app['purposes_en']))

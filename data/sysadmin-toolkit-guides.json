@@ -1,0 +1,3476 @@
+{
+  "edition": "1.0.0",
+  "updated": "2026-11-28",
+  "scope": "full",
+  "categories": {
+    "shared": {
+      "vi": "Bắt đầu và thao tác chung",
+      "en": "Getting started and shared workflows"
+    },
+    "network": {
+      "vi": "Chẩn đoán và cấu hình mạng",
+      "en": "Network diagnostics and configuration"
+    },
+    "remote": {
+      "vi": "Kết nối và quản trị từ xa",
+      "en": "Remote sessions and file transfers"
+    },
+    "offline": {
+      "vi": "Tính toán và xử lý offline",
+      "en": "Offline calculation and data tools"
+    },
+    "hardware": {
+      "vi": "Phần cứng và NFC",
+      "en": "Hardware and NFC"
+    }
+  },
+  "pages": [
+    {
+      "id": "network-interface",
+      "category": "network",
+      "title": {
+        "vi": "Thông tin giao diện mạng",
+        "en": "Network Interface Inspector"
+      },
+      "purpose": {
+        "vi": "Xem mạng đang dùng, địa chỉ, DNS và các tuyến Android cho ứng dụng biết.",
+        "en": "Read the active network, addresses, DNS and routes Android exposes to the app."
+      },
+      "before": [
+        {
+          "vi": "Không cần nhập địa chỉ hoặc chạy probe. VPN có thể làm thay đổi thông tin mạng hiển thị.",
+          "en": "No target or probe is needed. A VPN can change the network information visible to the app."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Công cụ → Thông tin giao diện mạng.",
+          "en": "Open Tools → Network Interface Inspector."
+        },
+        {
+          "vi": "Đọc loại kết nối, địa chỉ IPv4/IPv6, prefix, MTU và DNS được công bố.",
+          "en": "Read connection type, IPv4/IPv6 addresses, prefixes, MTU and announced DNS."
+        },
+        {
+          "vi": "Kiểm tra phần tuyến và VPN trước khi chọn đích cho công cụ khác. Dùng làm mới khi cần cập nhật.",
+          "en": "Review routes and VPN information before choosing targets in other tools. Refresh when you need a new snapshot."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Đây là thông tin cục bộ từ Android; không phải phép thử Internet hoặc xác nhận server truy cập được.",
+          "en": "This is local Android information, not an Internet test or proof that a server is reachable."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Thiếu gateway, SSID hoặc tuyến: Android/OEM có thể không cung cấp trường đó; không suy diễn thành mất mạng.",
+          "en": "Missing gateway, SSID or route: Android or the OEM may not expose it; do not interpret absence as an outage."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Rời màn hình khi xong. Địa chỉ và thông tin mạng có thể nhạy cảm khi chụp hoặc chia sẻ.",
+          "en": "Leave the screen when done. Addresses and network details may be sensitive in screenshots or shared reports."
+        }
+      ],
+      "related": [
+        "next-hop-routes",
+        "local-hosts"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/network-interface/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Network Interface Inspector: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Network Interface Inspector screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/network-interface/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Thông tin giao diện mạng: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Thông tin giao diện mạng trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "local-hosts",
+      "category": "network",
+      "title": {
+        "vi": "Local Hosts và DNS toàn điện thoại",
+        "en": "Local Hosts and whole-phone DNS"
+      },
+      "purpose": {
+        "vi": "Gán tên nội bộ cho địa chỉ LAN; tùy chọn dùng DNS VPN cho ứng dụng khác.",
+        "en": "Map internal names to LAN addresses, optionally using a DNS VPN for other apps."
+      },
+      "before": [
+        {
+          "vi": "Chuẩn bị tên như lab.test và địa chỉ private thực tế của máy bạn quản lý. Không nhập URL hoặc cổng vào tên.",
+          "en": "Prepare a name such as lab.test and the actual private address of your managed host. Names are not URLs or ports."
+        },
+        {
+          "vi": "Chế độ Global dùng quyền VPN của Android và có thể thay VPN đang chạy; kiểm tra trước khi chấp nhận.",
+          "en": "Global mode uses Android VPN consent and can replace an existing VPN; check before accepting."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Công cụ → Local Hosts → Thêm tên. Nhập tên, các địa chỉ LAN và ghi chú tùy chọn, rồi Lưu.",
+          "en": "Open Tools → Local Hosts → Add name. Enter the name, LAN addresses and optional note, then Save."
+        },
+        {
+          "vi": "Bật Inside this app (Local) để các công cụ trong toolkit dùng danh sách. Bật hoặc tắt từng mục nếu cần.",
+          "en": "Enable Inside this app (Local) to use the list in toolkit tools. Enable or disable individual entries as needed."
+        },
+        {
+          "vi": "Để nhập nhiều dòng, chọn Dán hoặc nhập tệp, tải tệp hosts UTF-8, kiểm tra preview rồi mới Nhập. Tên đã tồn tại có thể bị thay thế.",
+          "en": "For multiple entries choose Paste or import file, load UTF-8 hosts text, inspect the preview and then Import. Existing names may be replaced."
+        },
+        {
+          "vi": "Chỉ khi muốn dùng cho ứng dụng khác: mở phần Whole phone (Global), xem DNS upstream được đề xuất từ mạng hiện tại, xác nhận hoặc sửa địa chỉ rồi xem lại và chấp nhận yêu cầu VPN.",
+          "en": "Only for other apps: open Whole phone (Global), inspect the upstream proposed from the current network, confirm or edit its address, review and accept Android VPN consent."
+        },
+        {
+          "vi": "Kiểm tra biểu tượng/thông báo VPN. Dùng Stop trong ứng dụng hoặc thông báo để kết thúc.",
+          "en": "Check the VPN indicator/notification. Use Stop in the app or notification to finish."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Local chỉ ảnh hưởng toolkit. Global chỉ định tuyến DNS: tên có trong danh sách trả lời cục bộ, tên khác gửi nguyên truy vấn qua UDP 53 tới upstream bạn đã xác nhận.",
+          "en": "Local affects toolkit tools only. Global routes DNS only: listed names are answered locally; other queries are forwarded unchanged over UDP 53 to your confirmed upstream."
+        },
+        {
+          "vi": "Đây không phải VPN mã hóa toàn bộ lưu lượng. Ứng dụng dùng DNS riêng/DoH có thể không dùng danh sách. VPN không tự bật lại sau khởi động.",
+          "en": "This is not a VPN encrypting all traffic. Apps using their own DNS or DoH may bypass the list. The VPN does not restart itself after reboot."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Tên trùng hoặc địa chỉ bị từ chối: sửa mục đã có và chỉ dùng địa chỉ LAN được chấp nhận.",
+          "en": "Duplicate name or rejected address: edit the existing entry and use supported private addresses."
+        },
+        {
+          "vi": "Global không phân giải được: kiểm tra upstream, VPN khác và DNS riêng của ứng dụng đích; không tự đổi sang resolver công cộng.",
+          "en": "Global resolution fails: check the upstream, other VPNs and the target app’s own DNS; do not assume a public fallback."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dừng Global trước khi đổi mạng/VPN. Khi xuất hosts, kiểm tra tên và địa chỉ; file xuất nằm ngoài kho mã hóa của ứng dụng. Xóa mục chỉ xóa cấu hình cục bộ.",
+          "en": "Stop Global before changing networks or VPNs. Review names/addresses before exporting hosts; exported files are outside the app’s encrypted vault. Deleting an entry removes local configuration only."
+        }
+      ],
+      "related": [
+        "network-interface",
+        "dns-lookup",
+        "settings"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/local-hosts/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Local Hosts: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Local Hosts screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/local-hosts/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Local Hosts: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Local Hosts trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "next-hop-routes",
+      "category": "network",
+      "title": {
+        "vi": "Hướng dẫn định tuyến qua gateway",
+        "en": "Next-hop routes"
+      },
+      "purpose": {
+        "vi": "Lưu mạng đích và gateway để cấu hình đường đi qua router hoặc Wi-Fi.",
+        "en": "Save destination networks and gateways to configure a path through a router or Wi-Fi."
+      },
+      "before": [
+        {
+          "vi": "Bạn phải quản lý router/gateway và biết mạng đích C, gateway B cùng cấu hình Wi-Fi hiện tại. Lưu lại cấu hình cũ để phục hồi.",
+          "en": "You need authority over the router/gateway, destination C, gateway B and current Wi-Fi settings. Record the original settings for restoration."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Next-hop routes → Add route; nhập mạng private IPv4 C/prefix và địa chỉ LAN B mà điện thoại truy cập trực tiếp được.",
+          "en": "Open Next-hop routes → Add route; enter private IPv4 network C/prefix and LAN address B that the phone can reach directly."
+        },
+        {
+          "vi": "Lưu route rồi mở Check and how to reach. Đọc thông tin cấu hình và trạng thái suy ra từ mạng hiện tại.",
+          "en": "Save the route and open Check and how to reach. Read the configuration guidance and state derived from the current network."
+        },
+        {
+          "vi": "Chọn cấu hình static route trên router nếu có quyền, hoặc dùng giá trị Wi-Fi được hướng dẫn. Mở Wi-Fi settings và tự nhập sau khi kiểm tra.",
+          "en": "Configure a static route on your router if authorized, or use the suggested Wi-Fi values. Open Wi-Fi settings and enter them yourself after review."
+        },
+        {
+          "vi": "Dùng một công cụ thích hợp với đích được phép để xác minh kết nối; lưu route không tự gửi probe.",
+          "en": "Use an appropriate tool against an authorized target to verify connectivity; saving a route sends no probe."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Ứng dụng không chạy route add và không sửa bảng tuyến kernel Android. Trạng thái cấu hình không chứng minh lưu lượng đã đi tới mạng C.",
+          "en": "The app does not execute route add or change Android kernel routes. A configuration state does not prove traffic reaches network C."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "B nằm trong C hoặc route trùng: sửa gateway/mạng để B truy cập trực tiếp được và tránh các mạng chồng lấn.",
+          "en": "B inside C or overlapping route: correct the gateway/network so B is directly reachable and avoid overlapping networks."
+        },
+        {
+          "vi": "Mất mạng sau khi đổi Wi-Fi: phục hồi DHCP/cấu hình cũ; kiểm tra B có chuyển tiếp và đường trả về.",
+          "en": "Connectivity lost after changing Wi-Fi: restore DHCP/original settings; check forwarding on B and the return route."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Xóa route trong ứng dụng không hoàn tác cấu hình router/Wi-Fi. Tự phục hồi những cấu hình đã thay đổi.",
+          "en": "Deleting a route in the app does not undo router/Wi-Fi changes. Restore those settings yourself."
+        }
+      ],
+      "related": [
+        "network-interface",
+        "tcp-reachability"
+      ]
+    },
+    {
+      "id": "ssh-client",
+      "category": "remote",
+      "title": {
+        "vi": "Terminal SSH",
+        "en": "SSH Terminal"
+      },
+      "purpose": {
+        "vi": "Mở phiên shell trực tiếp với xác minh host key trước đăng nhập.",
+        "en": "Open a direct shell session with host-key verification before login."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Chuẩn bị tài khoản được phép dùng và fingerprint host key từ kênh tin cậy độc lập. Lệnh shell có thể thay đổi server.",
+          "en": "Prepare an authorized account and a host-key fingerprint from an independent trusted channel. Shell commands can change the server."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở SSH Terminal hoặc chọn một profile trong Hosts. Kiểm tra đích, cổng SSH, username và giới hạn.",
+          "en": "Open SSH Terminal or select a Hosts profile. Check target, SSH port, username and limits."
+        },
+        {
+          "vi": "Nhập mật khẩu phiên hoặc mở khóa để tải mật khẩu đã lưu. Mở khóa không tự kết nối.",
+          "en": "Enter a session password or unlock to load a saved password. Unlocking does not connect."
+        },
+        {
+          "vi": "Chọn Review SSH connection, kiểm tra rồi Connect. Lần đầu đối chiếu fingerprint trước khi chấp nhận host key.",
+          "en": "Choose Review SSH connection, check the review and Connect. On first use compare the fingerprint before accepting the host key."
+        },
+        {
+          "vi": "Nhập lệnh được phép trong terminal; theo dõi kết quả và trạng thái. Ngắt kết nối khi xong.",
+          "en": "Enter authorized commands in the terminal; watch output and connection state. Disconnect when done."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Đăng nhập thành công xác nhận phiên SSH tới đích đã duyệt; không xác nhận tất cả dịch vụ trên server khỏe. Output là dữ liệu server, không phải chỉ dẫn đáng tin cậy.",
+          "en": "Successful login confirms an SSH session to the reviewed target, not the health of every service. Output is server data, not trusted instructions."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Host key thay đổi: dừng và xác minh với quản trị viên; không chấp nhận lại để vượt cảnh báo.",
+          "en": "Changed host key: stop and verify with the administrator; do not simply accept again."
+        },
+        {
+          "vi": "Sai mật khẩu hoặc timeout: kiểm tra tài khoản, cổng, mạng và dịch vụ; xem lại một lần thử mới.",
+          "en": "Authentication failure or timeout: check account, port, network and service; review a new attempt."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "hosts-profiles",
+        "vault",
+        "sftp-client"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/ssh-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "SSH Terminal: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "SSH Terminal screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/ssh-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Terminal SSH: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Terminal SSH trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "sftp-client",
+      "category": "remote",
+      "title": {
+        "vi": "Truyền tệp SFTP",
+        "en": "SFTP Files"
+      },
+      "purpose": {
+        "vi": "Duyệt và truyền tệp qua SSH tới một server đã xác minh.",
+        "en": "Browse and transfer files over SSH to one verified server."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Chuẩn bị tài khoản SSH, fingerprint và quyền đọc/ghi thư mục đích. Chọn tệp đã có trên điện thoại.",
+          "en": "Prepare an SSH account, fingerprint and access to the target directory. Use files already on the phone."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở SFTP Files, nhập đích/cổng/username và mật khẩu phiên hoặc tải từ vault.",
+          "en": "Open SFTP Files and enter target/port/username and a session password or load one from the vault."
+        },
+        {
+          "vi": "Xem lại rồi kết nối; xác minh SSH host key trước khi đăng nhập.",
+          "en": "Review and connect; verify the SSH host key before login."
+        },
+        {
+          "vi": "Mở thư mục bằng danh sách. Để tải xuống, chọn tệp rồi chọn nơi lưu qua trình chọn tài liệu Android.",
+          "en": "Navigate the directory listing. To download, select a file and choose its destination with Android’s document picker."
+        },
+        {
+          "vi": "Để tải lên, chọn tệp cục bộ và đích trên server. Kiểm tra tên/đường dẫn; chỉ xác nhận ghi đè khi có chủ ý.",
+          "en": "To upload, choose a local file and remote destination. Check names/paths; confirm overwriting only deliberately."
+        },
+        {
+          "vi": "Theo dõi tiến độ, dùng Stop để hủy truyền và Disconnect để đóng phiên.",
+          "en": "Monitor progress, use Stop to cancel a transfer and Disconnect to close the session."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Chỉ coi là hoàn tất khi ứng dụng báo truyền xong. Hủy hoặc lỗi có thể để lại tệp một phần; không giả định tự resume.",
+          "en": "Treat a transfer as complete only when the app reports completion. Cancellation or failure can leave a partial file; do not assume automatic resume."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không đọc/ghi được: kiểm tra quyền server và quyền URI tài liệu Android. Mở lại picker nếu quyền đã hết.",
+          "en": "Cannot read/write: check server permissions and Android document URI access. Reopen the picker if access expired."
+        },
+        {
+          "vi": "Host key đổi: ngừng thao tác và xác minh với quản trị viên.",
+          "en": "Changed host key: stop and verify with the administrator."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        },
+        {
+          "vi": "Kiểm tra và xử lý tệp một phần ở cả hai đầu. Tệp tải xuống không nằm trong vault của ứng dụng.",
+          "en": "Inspect and handle partial files at both ends. Downloaded files are outside the app vault."
+        }
+      ],
+      "related": [
+        "ssh-client",
+        "vault",
+        "hosts-profiles"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/sftp-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "SFTP Files: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "SFTP Files screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/sftp-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tệp SFTP: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Tệp SFTP trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "ftps-client",
+      "category": "remote",
+      "title": {
+        "vi": "Truyền tệp FTPS",
+        "en": "FTPS Files"
+      },
+      "purpose": {
+        "vi": "Duyệt, tải lên và tải xuống qua FTP explicit TLS.",
+        "en": "Browse, upload and download using FTP with explicit TLS."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "FTPS khác SFTP. Server phải hỗ trợ explicit TLS; chuẩn bị tên xác minh TLS và tài khoản.",
+          "en": "FTPS is different from SFTP. The server must support explicit TLS; prepare its TLS identity and an account."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở công cụ, nhập đích/cổng và tài khoản; kiểm tra scope LAN/Internet.",
+          "en": "Open the tool, enter target/port/account and check LAN/Internet scope."
+        },
+        {
+          "vi": "Với FTPS, kiểm tra tên TLS và chế độ phiên bản TLS. Với FTP, đọc và đánh dấu xác nhận không mã hóa.",
+          "en": "For FTPS, check the TLS identity and version policy. For FTP, read and acknowledge the plaintext warning."
+        },
+        {
+          "vi": "Xem lại rồi kết nối. Đọc trạng thái trước khi mở thư mục.",
+          "en": "Review and connect. Read connection status before opening directories."
+        },
+        {
+          "vi": "Chọn tệp để tải xuống qua picker Android; hoặc chọn tệp điện thoại để tải lên. Xem đường dẫn và xác nhận ghi đè riêng khi được hỏi.",
+          "en": "Select a file to download through Android’s picker, or select a phone file to upload. Review paths and confirm overwrites separately when requested."
+        },
+        {
+          "vi": "Dừng truyền nếu cần và Ngắt kết nối khi xong.",
+          "en": "Stop transfers when needed and Disconnect when finished."
+        }
+      ],
+      "results": [
+        {
+          "vi": "FTPS không được tự hạ xuống FTP khi TLS thất bại. Truyền xong chỉ có giá trị cho tệp và phiên vừa báo.",
+          "en": "FTPS must not downgrade to FTP after a TLS failure. A completed transfer applies only to the reported file/session."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "TLS lỗi: kiểm tra tên/chứng thư/ngày giờ và server explicit TLS; không bỏ qua xác minh.",
+          "en": "TLS failure: check identity/certificate/time and explicit-TLS support; do not bypass verification."
+        },
+        {
+          "vi": "Lỗi đường dữ liệu hoặc quyền: kiểm tra cấu hình server, firewall và quyền thư mục. Xử lý tệp một phần sau hủy/lỗi.",
+          "en": "Data-channel or permission failure: check server configuration, firewall and directory rights. Inspect partial files after cancellation/failure."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "sftp-client",
+        "hosts-profiles",
+        "vault"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/ftps-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "FTPS Files: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "FTPS Files screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/ftps-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tệp FTPS: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Tệp FTPS trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "ftp-client",
+      "category": "remote",
+      "title": {
+        "vi": "Truyền tệp FTP không mã hóa",
+        "en": "FTP Files (plaintext)"
+      },
+      "purpose": {
+        "vi": "Truyền tệp qua FTP sau khi xác nhận kết nối không mã hóa.",
+        "en": "Transfer files using FTP after acknowledging plaintext transport."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "FTP lộ mật khẩu, tên tệp và nội dung trên đường truyền. Chỉ dùng trên mạng bạn quản lý khi chấp nhận rủi ro.",
+          "en": "FTP exposes passwords, filenames and content on the network path. Use only on a controlled network when you accept this risk."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở công cụ, nhập đích/cổng và tài khoản; kiểm tra scope LAN/Internet.",
+          "en": "Open the tool, enter target/port/account and check LAN/Internet scope."
+        },
+        {
+          "vi": "Với FTPS, kiểm tra tên TLS và chế độ phiên bản TLS. Với FTP, đọc và đánh dấu xác nhận không mã hóa.",
+          "en": "For FTPS, check the TLS identity and version policy. For FTP, read and acknowledge the plaintext warning."
+        },
+        {
+          "vi": "Xem lại rồi kết nối. Đọc trạng thái trước khi mở thư mục.",
+          "en": "Review and connect. Read connection status before opening directories."
+        },
+        {
+          "vi": "Chọn tệp để tải xuống qua picker Android; hoặc chọn tệp điện thoại để tải lên. Xem đường dẫn và xác nhận ghi đè riêng khi được hỏi.",
+          "en": "Select a file to download through Android’s picker, or select a phone file to upload. Review paths and confirm overwrites separately when requested."
+        },
+        {
+          "vi": "Dừng truyền nếu cần và Ngắt kết nối khi xong.",
+          "en": "Stop transfers when needed and Disconnect when finished."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Đăng nhập hoặc truyền thành công không làm FTP trở thành kết nối an toàn. Chỉ thao tác rõ ràng mới ghi/xóa dữ liệu.",
+          "en": "Successful login or transfer does not make FTP secure. Only deliberately initiate remote writes/deletions."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Thiếu xác nhận plaintext: đọc cảnh báo trước khi quyết định có tiếp tục. Ưu tiên FTPS hoặc SFTP nếu server hỗ trợ.",
+          "en": "Missing plaintext acknowledgement: read the warning before deciding to proceed. Prefer FTPS or SFTP when supported."
+        },
+        {
+          "vi": "Lỗi đường dữ liệu hoặc quyền: kiểm tra cấu hình server, firewall và quyền thư mục. Xử lý tệp một phần sau hủy/lỗi.",
+          "en": "Data-channel or permission failure: check server configuration, firewall and directory rights. Inspect partial files after cancellation/failure."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "sftp-client",
+        "hosts-profiles",
+        "vault"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/ftp-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "FTP Files (plaintext): the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "FTP Files (plaintext) screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/ftp-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tệp FTP (không mã hóa): màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Tệp FTP (không mã hóa) trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "smb-client",
+      "category": "remote",
+      "title": {
+        "vi": "Tệp chia sẻ SMB",
+        "en": "SMB Files"
+      },
+      "purpose": {
+        "vi": "Truy cập một share Windows/Samba trực tiếp với chế độ bảo vệ đã chọn.",
+        "en": "Access one Windows/Samba share directly using the selected protection mode."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Chuẩn bị địa chỉ server, tên share, domain nếu có và tài khoản có quyền. Mặc định ưu tiên Encrypted (SMB 3).",
+          "en": "Prepare server address, share name, optional domain and an authorized account. Prefer Encrypted (SMB 3)."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở SMB Files; nhập server, cổng, share, tài khoản và thư mục bắt đầu tùy chọn.",
+          "en": "Open SMB Files; enter server, port, share, account and optional start folder."
+        },
+        {
+          "vi": "Chọn Encrypted (SMB 3). Chỉ chọn Signed only khi bạn chấp nhận nội dung và tên tệp không mã hóa; đọc xác nhận riêng.",
+          "en": "Choose Encrypted (SMB 3). Use Signed only only if you accept unencrypted filenames/content and its separate acknowledgement."
+        },
+        {
+          "vi": "Tải hoặc nhập mật khẩu, xem lại rồi kết nối.",
+          "en": "Load or enter the password, review and connect."
+        },
+        {
+          "vi": "Duyệt share. Chọn tệp/đích qua picker Android cho tải lên/xuống; xác nhận ghi đè khi cần.",
+          "en": "Browse the share. Use Android’s picker for upload/download source/destination; confirm overwrites when needed."
+        }
+      ],
+      "results": [
+        {
+          "vi": "SMB 1 không được hỗ trợ. DFS referral không được tự đi theo; kết nối trực tiếp tới server đích đã biết. Signed only chống sửa đổi nhưng không che nội dung.",
+          "en": "SMB 1 is unsupported. DFS referrals are not followed; connect directly to the known target server. Signed only protects integrity, not confidentiality."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Server chỉ hỗ trợ SMB cũ: bật SMB 2/3 ở server; không tìm cách bật SMB 1 trong app.",
+          "en": "Server offers only an old dialect: enable SMB 2/3 on the server; do not seek SMB 1 in the app."
+        },
+        {
+          "vi": "Sai share/tài khoản/quyền: đối chiếu tên share và quyền NTFS/share; không nhập đường UNC vào trường chỉ yêu cầu tên share.",
+          "en": "Wrong share/account/permissions: check share name and filesystem/share rights; do not put a UNC path in a share-name-only field."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        },
+        {
+          "vi": "Kiểm tra tệp một phần sau khi hủy; đóng phiên trước khi đổi mạng.",
+          "en": "Check partial files after cancellation; close the session before changing networks."
+        }
+      ],
+      "related": [
+        "hosts-profiles",
+        "vault"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/smb-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "SMB Files: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "SMB Files screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/smb-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tệp SMB: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Tệp SMB trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "vnc-client",
+      "category": "remote",
+      "title": {
+        "vi": "Điều khiển desktop VNC",
+        "en": "VNC Remote Desktop"
+      },
+      "purpose": {
+        "vi": "Xem và điều khiển màn hình qua VeNCrypt, SSH hoặc chế độ trực tiếp đã cảnh báo.",
+        "en": "View and control a desktop using VeNCrypt, SSH or acknowledged direct transport."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Chuẩn bị server VNC và phương thức bảo vệ tương thích. Điều khiển có thể thay đổi máy đích.",
+          "en": "Prepare a VNC server and compatible protection mode. Control input can change the remote computer."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở VNC Remote Desktop. Chọn VeNCrypt X.509, Through SSH hoặc Direct (unencrypted).",
+          "en": "Open VNC Remote Desktop. Choose VeNCrypt X.509, Through SSH or Direct (unencrypted)."
+        },
+        {
+          "vi": "Nhập server/cổng và thông tin đăng nhập. Với SSH, kiểm tra host SSH và cổng VNC loopback; với Direct, đọc xác nhận không mã hóa.",
+          "en": "Enter server/port and credentials. For SSH, check the SSH host and loopback VNC port; for Direct, read the plaintext acknowledgement."
+        },
+        {
+          "vi": "Xem lại kết nối. Xác minh certificate hoặc SSH host key qua fingerprint tin cậy trước khi chấp nhận.",
+          "en": "Review the connection. Verify the certificate or SSH host key against a trusted fingerprint before accepting."
+        },
+        {
+          "vi": "Phiên bắt đầu ở View only. Chọn Control khi muốn gửi chuột/bàn phím; chọn direct/touchpad, zoom và thanh phím theo nhu cầu.",
+          "en": "Sessions start View only. Select Control to send pointer/keyboard input; use direct/touchpad, zoom and the key bar as needed."
+        },
+        {
+          "vi": "Dùng Send text cho văn bản, kiểm tra trước khi gửi. Tắt Control hoặc Disconnect để kết thúc thao tác.",
+          "en": "Use Send text for text input and review it before sending. Turn off Control or Disconnect to finish."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Hình ảnh có thể bị giới hạn theo kích thước/encoding server. Direct không mã hóa màn hình hay input; không coi tương đương VeNCrypt/SSH.",
+          "en": "Display depends on supported server size/encodings. Direct does not encrypt screen or input; it is not equivalent to VeNCrypt/SSH."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không tương thích: dùng RFB 3.7/3.8 và loại security tương thích mode đã chọn; không hạ bảo mật âm thầm.",
+          "en": "Incompatible server: use RFB 3.7/3.8 and a security type supported by the selected mode; do not silently downgrade."
+        },
+        {
+          "vi": "Certificate/host key thay đổi: dừng, xác minh quản trị viên trước khi thử lại. Input không gửi: kiểm tra Control và focus màn hình.",
+          "en": "Changed certificate/host key: stop and verify with the administrator. No input: check Control and viewer focus."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        },
+        {
+          "vi": "Kiểm tra không còn phím/chuột giữ trên máy đích. Không nhập bí mật vào Send text nếu không cần.",
+          "en": "Check that no key/button remains held on the remote host. Avoid entering secrets into Send text unnecessarily."
+        }
+      ],
+      "related": [
+        "rdp-client",
+        "ssh-client",
+        "vault"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/vnc-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "VNC Remote Desktop: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "VNC Remote Desktop screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/vnc-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Màn hình từ xa VNC: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Màn hình từ xa VNC trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "rdp-client",
+      "category": "remote",
+      "title": {
+        "vi": "Desktop Windows qua RDP",
+        "en": "RDP Remote Desktop"
+      },
+      "purpose": {
+        "vi": "Kết nối desktop Windows qua TLS/NLA với certificate đã xác minh.",
+        "en": "Connect to a Windows desktop using TLS/NLA and a verified certificate."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Windows phải cho phép RDP/NLA và tài khoản có quyền đăng nhập từ xa. Chuẩn bị fingerprint certificate độc lập.",
+          "en": "Windows must allow RDP/NLA and your account must permit remote logon. Obtain the certificate fingerprint independently."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở RDP Remote Desktop, nhập server/cổng, username và domain nếu cần; chọn kích thước/màu và tùy chọn phiên.",
+          "en": "Open RDP Remote Desktop, enter server/port, username and optional domain; choose display and session options."
+        },
+        {
+          "vi": "Nhập hoặc tải mật khẩu từ vault. Nếu bật Restricted Admin, xác nhận server và tài khoản hỗ trợ; app không tự thử lại khi bị từ chối.",
+          "en": "Enter or load the password. If enabling Restricted Admin, confirm server/account support; the app does not retry without it after refusal."
+        },
+        {
+          "vi": "Xem lại rồi kết nối. Đối chiếu certificate trước bước đăng nhập NLA.",
+          "en": "Review and connect. Compare the certificate before NLA login."
+        },
+        {
+          "vi": "Bắt đầu View only; bật Control để gửi input. Dùng thanh phím, chuột/touchpad, Send text và tùy chọn màn hình khi cần.",
+          "en": "Start View only; enable Control to send input. Use key bar, pointer/touchpad, Send text and display options as needed."
+        },
+        {
+          "vi": "Ngắt kết nối khi xong; nếu muốn đăng xuất Windows hãy chủ động dùng chức năng đăng xuất của máy đích trước.",
+          "en": "Disconnect when finished; if you want to sign out of Windows, deliberately use the remote sign-out function first."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Disconnect đóng kết nối, không bảo đảm đăng xuất Windows. Clipboard/drive/audio và các kênh redirection không được quảng bá như chức năng truyền dữ liệu.",
+          "en": "Disconnect closes the connection, not necessarily the Windows logon session. Clipboard/drive/audio redirection are not offered as transfer features."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "NLA thất bại: kiểm tra domain, mật khẩu, quyền RDP và chính sách server.",
+          "en": "NLA failure: check domain, password, RDP rights and server policy."
+        },
+        {
+          "vi": "Certificate đổi hoặc server redirect: dừng và xác minh; app không tự kết nối sang máy khác. Kích thước vượt giới hạn có thể đóng phiên.",
+          "en": "Changed certificate or server redirection: stop and verify; the app does not reconnect to another host. Oversized displays can close the session."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "vnc-client",
+        "hosts-profiles",
+        "vault"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/rdp-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "RDP Remote Desktop: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "RDP Remote Desktop screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/rdp-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Điều khiển từ xa RDP: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Điều khiển từ xa RDP trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "tls-inspection",
+      "category": "network",
+      "title": {
+        "vi": "Kiểm tra bắt tay TLS",
+        "en": "TLS Handshake Inspector"
+      },
+      "purpose": {
+        "vi": "Xác minh một peer TLS và đọc metadata chứng thư sau khi xác minh thành công.",
+        "en": "Verify one TLS peer and inspect certificate metadata after successful verification."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở TLS Handshake Inspector; nhập địa chỉ/cổng và tên TLS/SNI cần khớp chứng thư.",
+          "en": "Open TLS Handshake Inspector; enter peer/port and the TLS/SNI identity that must match the certificate."
+        },
+        {
+          "vi": "Nếu dùng domain, thực hiện bước phân giải được duyệt và chọn một địa chỉ. Chọn AUTO, TLS 1.3 only hoặc TLS 1.2 only.",
+          "en": "For a domain, perform the explicit resolution review and choose one address. Select AUTO, TLS 1.3 only or TLS 1.2 only."
+        },
+        {
+          "vi": "Kiểm tra timeout/giới hạn; chọn Review rồi Start.",
+          "en": "Check timeouts/limits; choose Review and then Start."
+        },
+        {
+          "vi": "Đọc protocol, cipher, thời gian và chứng thư được trình bày. Không mở URL hay thực thi nội dung trong chứng thư.",
+          "en": "Read protocol, cipher, timings and presented certificates. Do not follow or execute certificate content."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Công cụ chỉ bắt tay TLS, không gửi HTTP hay kiểm tra sức khỏe ứng dụng. Danh sách certificate trình bày không nhất thiết là toàn bộ chain được platform xây dựng.",
+          "en": "The tool performs a TLS handshake only, not HTTP or application-health checks. Presented certificates are not necessarily the platform-built chain."
+        },
+        {
+          "vi": "System trust và tên phải hợp lệ. Ngày chứng thư hợp lệ không thay thế kiểm tra trust; không có kết luận độc lập về thu hồi chứng thư.",
+          "en": "System trust and identity must pass. Valid dates do not establish trust; no independent revocation verdict is provided."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "TLS_REJECTED: kiểm tra tên xác minh, IP SAN, trust, ngày giờ và phiên bản TLS đã chọn; không bỏ qua verify.",
+          "en": "TLS_REJECTED: check identity, IP SAN, trust, device time and selected TLS versions; do not bypass verification."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "cert-inspector",
+        "tcp-reachability"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/tls-inspection/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "TLS Handshake Inspector: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "TLS Handshake Inspector screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/tls-inspection/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Kiểm tra bắt tay TLS: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Kiểm tra bắt tay TLS trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "dns-lookup",
+      "category": "network",
+      "title": {
+        "vi": "Tra cứu DNS hệ thống",
+        "en": "System DNS Lookup"
+      },
+      "purpose": {
+        "vi": "Gửi một câu hỏi DNS qua resolver Android đang cấu hình.",
+        "en": "Send one DNS question through Android’s configured resolver."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở System DNS Lookup, nhập tên đầy đủ; với PTR nhập địa chỉ IP. Chọn loại bản ghi và deadline.",
+          "en": "Open System DNS Lookup and enter an absolute name, or an IP for PTR. Select record type and deadline."
+        },
+        {
+          "vi": "Chọn A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, CAA hoặc PTR phù hợp mục tiêu. Không dùng .local ở công cụ này.",
+          "en": "Choose A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, CAA or PTR for your task. This tool does not accept .local."
+        },
+        {
+          "vi": "Chọn Review DNS question, đọc phương thức resolver rồi Start DNS lookup.",
+          "en": "Choose Review DNS question, read the resolver method and Start DNS lookup."
+        },
+        {
+          "vi": "Đọc response code, TTL theo giây và bản ghi. Kết quả không tự mở hoặc kết nối tới host.",
+          "en": "Read response code, TTL in seconds and records. Results do not automatically open/connect to a host."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Android/VPN quyết định resolver và transport; app không biết chắc IP resolver hay UDP/TCP/TLS ở đường này và không dùng resolver dự phòng. AD chỉ là cờ resolver báo, app không tự xác minh DNSSEC.",
+          "en": "Android/VPN controls resolver and transport; this API does not expose the exact resolver IP or UDP/TCP/TLS path and the app adds no fallback. AD is resolver-reported, not app-validated DNSSEC."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "NXDOMAIN: kiểm tra tên và split DNS/VPN. Không có bản ghi không đồng nghĩa host chết.",
+          "en": "NXDOMAIN: check spelling and split DNS/VPN. Missing records do not mean the host is down."
+        },
+        {
+          "vi": "Timeout/truncated/malformed: kết quả không đầy đủ; kiểm tra mạng/DNS rồi xem lại một thao tác mới, không suy ra đáp án.",
+          "en": "Timeout/truncated/malformed: the result is incomplete; check network/DNS and review a new action rather than inferring an answer."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "local-hosts",
+        "network-interface"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/dns-lookup/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "System DNS Lookup: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "System DNS Lookup screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/dns-lookup/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tra cứu DNS hệ thống: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Tra cứu DNS hệ thống trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "download-measurement",
+      "category": "network",
+      "title": {
+        "vi": "Đo tải xuống HTTP(S)",
+        "en": "HTTP(S) Download Measurement"
+      },
+      "purpose": {
+        "vi": "Đo tải payload có giới hạn từ endpoint do bạn chọn.",
+        "en": "Observe a bounded payload download from an endpoint you select."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Chuẩn bị endpoint bạn được phép dùng. Internet dùng HTTPS; HTTP LAN cần xác nhận riêng. Dữ liệu có thể tốn băng thông/cước.",
+          "en": "Prepare an authorized endpoint. Internet uses HTTPS; LAN HTTP needs a separate acknowledgement. This consumes bandwidth and may incur charges."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở công cụ; nhập peer/cổng, đường dẫn và tên TLS. Nếu dùng domain, phân giải có duyệt rồi chọn địa chỉ.",
+          "en": "Open the tool; enter peer/port, path and TLS identity. For a domain, review resolution and select an address."
+        },
+        {
+          "vi": "Chọn giới hạn payload và thời gian. Tải lên dùng dữ liệu giả lập, không chọn tệp cá nhân.",
+          "en": "Choose payload/time limits. Upload uses synthetic data, not a personal file."
+        },
+        {
+          "vi": "Xem lại endpoint, phương thức và giới hạn. Xác nhận yêu cầu tương thích endpoint/cước/plaintext nếu hiển thị, rồi Start.",
+          "en": "Review endpoint, method and limits. Acknowledge endpoint compatibility/data/plaintext requirements shown, then Start."
+        },
+        {
+          "vi": "Theo dõi byte, thời gian, Mbps và trạng thái cuối. Bấm Stop để kết thúc sớm.",
+          "en": "Watch bytes, elapsed time, Mbps and final status. Use Stop to end early."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Tải xuống không lưu body. Cần response 200 hoặc 206 nhất quán và framing tương thích; không tự theo redirect hoặc đăng nhập.",
+          "en": "Download does not save the body. It requires compatible 200 or consistent 206 framing and does not follow redirects or authentication."
+        },
+        {
+          "vi": "Mbps là quan sát payload, không phải tốc độ ISP, tốc độ liên kết Wi-Fi hay ping. Kết quả bị giới hạn/hủy không phải phép đo hoàn tất.",
+          "en": "Mbps is a payload observation, not ISP capacity, Wi-Fi link speed or ping. A limited/cancelled result is not a completed measurement."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Endpoint không tương thích hoặc thiếu 100 Continue: dùng endpoint thử nghiệm phù hợp; app không gửi thử lại để né kiểm tra.",
+          "en": "Incompatible endpoint or missing 100 Continue: use an appropriate test endpoint; the app does not retry around compatibility checks."
+        },
+        {
+          "vi": "TLS/timeout: kiểm tra identity, server và mạng, rồi xem lại; không tắt xác minh hoặc đổi đích ngầm.",
+          "en": "TLS/timeout: check identity, server and network, then review again; do not disable verification or silently change targets."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "tls-inspection",
+        "http-inspector"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/download-measurement/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "HTTP(S) Download Measurement: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "HTTP(S) Download Measurement screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/download-measurement/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Đo tải xuống HTTP(S): màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Đo tải xuống HTTP(S) trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "upload-measurement",
+      "category": "network",
+      "title": {
+        "vi": "Đo tải lên HTTP(S)",
+        "en": "HTTP(S) Discard Upload Measurement"
+      },
+      "purpose": {
+        "vi": "Đo ghi payload giả lập tới endpoint discard tương thích do bạn chọn.",
+        "en": "Observe synthetic payload writes to a compatible discard endpoint you select."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Chuẩn bị endpoint bạn được phép dùng. Internet dùng HTTPS; HTTP LAN cần xác nhận riêng. Dữ liệu có thể tốn băng thông/cước.",
+          "en": "Prepare an authorized endpoint. Internet uses HTTPS; LAN HTTP needs a separate acknowledgement. This consumes bandwidth and may incur charges."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở công cụ; nhập peer/cổng, đường dẫn và tên TLS. Nếu dùng domain, phân giải có duyệt rồi chọn địa chỉ.",
+          "en": "Open the tool; enter peer/port, path and TLS identity. For a domain, review resolution and select an address."
+        },
+        {
+          "vi": "Chọn giới hạn payload và thời gian. Tải lên dùng dữ liệu giả lập, không chọn tệp cá nhân.",
+          "en": "Choose payload/time limits. Upload uses synthetic data, not a personal file."
+        },
+        {
+          "vi": "Xem lại endpoint, phương thức và giới hạn. Xác nhận yêu cầu tương thích endpoint/cước/plaintext nếu hiển thị, rồi Start.",
+          "en": "Review endpoint, method and limits. Acknowledge endpoint compatibility/data/plaintext requirements shown, then Start."
+        },
+        {
+          "vi": "Theo dõi byte, thời gian, Mbps và trạng thái cuối. Bấm Stop để kết thúc sớm.",
+          "en": "Watch bytes, elapsed time, Mbps and final status. Use Stop to end early."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Tải lên cần server chấp nhận Expect: 100-continue và phản hồi cuối tương thích; byte ghi phía client không chứng minh server đã lưu hay discard dữ liệu.",
+          "en": "Upload requires compatible Expect: 100-continue handling and final response. Client-written bytes do not prove server storage or discard."
+        },
+        {
+          "vi": "Mbps là quan sát payload, không phải tốc độ ISP, tốc độ liên kết Wi-Fi hay ping. Kết quả bị giới hạn/hủy không phải phép đo hoàn tất.",
+          "en": "Mbps is a payload observation, not ISP capacity, Wi-Fi link speed or ping. A limited/cancelled result is not a completed measurement."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Endpoint không tương thích hoặc thiếu 100 Continue: dùng endpoint thử nghiệm phù hợp; app không gửi thử lại để né kiểm tra.",
+          "en": "Incompatible endpoint or missing 100 Continue: use an appropriate test endpoint; the app does not retry around compatibility checks."
+        },
+        {
+          "vi": "TLS/timeout: kiểm tra identity, server và mạng, rồi xem lại; không tắt xác minh hoặc đổi đích ngầm.",
+          "en": "TLS/timeout: check identity, server and network, then review again; do not disable verification or silently change targets."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "tls-inspection",
+        "http-inspector"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/upload-measurement/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "HTTP(S) Discard Upload Measurement: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "HTTP(S) Discard Upload Measurement screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/upload-measurement/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Đo tải lên HTTP(S) tới dịch vụ bỏ dữ liệu: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Đo tải lên HTTP(S) tới dịch vụ bỏ dữ liệu trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "telnet-client",
+      "category": "remote",
+      "title": {
+        "vi": "Phiên Telnet ASCII NVT",
+        "en": "Telnet ASCII NVT"
+      },
+      "purpose": {
+        "vi": "Mở một phiên Telnet không mã hóa với dòng nhập thủ công.",
+        "en": "Open a plaintext Telnet session with manual line input."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Telnet không bảo vệ mật khẩu hoặc nội dung. Chỉ dùng đích và mạng bạn quản lý khi chấp nhận rủi ro; ưu tiên SSH nếu có.",
+          "en": "Telnet protects neither passwords nor content. Use only an authorized target on a controlled network with accepted risk; prefer SSH when available."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Telnet ASCII NVT, nhập đích/cổng và giới hạn phiên.",
+          "en": "Open Telnet ASCII NVT; enter target/port and session limits."
+        },
+        {
+          "vi": "Đọc cảnh báo plaintext, xác nhận rồi xem lại kết nối.",
+          "en": "Read and acknowledge the plaintext warning, then review the connection."
+        },
+        {
+          "vi": "Kết nối; nhập dòng ASCII và chủ động gửi. Không coi đây là terminal SSH/UTF-8 đầy đủ.",
+          "en": "Connect; enter and explicitly send ASCII lines. This is not a full SSH/UTF-8 terminal."
+        },
+        {
+          "vi": "Đọc output và ngắt kết nối khi xong.",
+          "en": "Read output and Disconnect when finished."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Output và banner là dữ liệu không tin cậy. Kết nối TCP mở không xác thực danh tính server.",
+          "en": "Output and banners are untrusted data. An open TCP connection does not authenticate the server."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Chữ không hỗ trợ hoặc dòng quá dài: dùng input ASCII trong giới hạn. Không tự gửi lại lệnh khi mạng ngắt.",
+          "en": "Unsupported characters/oversized line: use ASCII within the stated limits. Do not automatically resend commands after disconnection."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "ssh-client",
+        "hosts-profiles"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/telnet-client/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Telnet ASCII NVT: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "Telnet ASCII NVT screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/telnet-client/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Telnet ASCII NVT: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Telnet ASCII NVT trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "tcp-reachability",
+      "category": "network",
+      "title": {
+        "vi": "Kiểm tra kết nối TCP",
+        "en": "TCP Reachability"
+      },
+      "purpose": {
+        "vi": "Thử một TCP connect tới địa chỉ và cổng đã duyệt.",
+        "en": "Try one TCP connection to a reviewed address and port."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở TCP Reachability; nhập địa chỉ/cổng và chọn LAN hoặc Internet.",
+          "en": "Open TCP Reachability; enter address/port and choose LAN or Internet."
+        },
+        {
+          "vi": "Nếu nhập domain, xem lại bước DNS và chọn địa chỉ; không tự thử mọi IP được trả về.",
+          "en": "For a domain, review DNS resolution and select an address; do not assume every returned IP is tried."
+        },
+        {
+          "vi": "Chọn timeout, xem lại phương thức TCP_CONNECT rồi Start.",
+          "en": "Choose timeout, review the TCP_CONNECT method and Start."
+        },
+        {
+          "vi": "Đọc trạng thái và thời gian connect; bấm Stop nếu không muốn chờ.",
+          "en": "Read connection status and connect time; use Stop if you do not want to wait."
+        }
+      ],
+      "results": [
+        {
+          "vi": "TCP connect thành công chỉ cho biết cổng nhận kết nối. Không gửi login, đọc banner, kiểm tra ứng dụng hay đo ICMP ping.",
+          "en": "Successful TCP connect only shows that the port accepts a connection. It does not log in, read a banner, check application health or measure ICMP ping."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Refused: kiểm tra service/cổng/firewall. Timeout: kiểm tra route/chính sách mạng; không đủ kết luận server chết.",
+          "en": "Refused: check service/port/firewall. Timeout: check route/network policy; it does not prove the host is down."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "icmp-ping",
+        "tls-inspection",
+        "host-diagnostics"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/tcp-reachability/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "TCP Reachability: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "TCP Reachability screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/tcp-reachability/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Kiểm tra kết nối TCP: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Kiểm tra kết nối TCP trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "http-inspector",
+      "category": "network",
+      "title": {
+        "vi": "Kiểm tra yêu cầu HTTP(S)",
+        "en": "HTTP(S) Request Inspector"
+      },
+      "purpose": {
+        "vi": "Gửi một request đã duyệt và xem status, headers, body giới hạn cùng thời gian.",
+        "en": "Send one reviewed request and inspect status, headers, bounded body and timings."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "POST/PUT/PATCH/DELETE có thể thay đổi dữ liệu. Chỉ dùng API bạn được phép gọi và kiểm tra nội dung trước khi gửi.",
+          "en": "POST/PUT/PATCH/DELETE can change data. Use only authorized APIs and review content before sending."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở HTTP(S) Request Inspector; nhập đích/cổng, path/query và tên TLS; chọn HTTP hoặc HTTPS phù hợp scope.",
+          "en": "Open HTTP(S) Request Inspector; enter peer/port, path/query and TLS identity; choose HTTP/HTTPS appropriate to scope."
+        },
+        {
+          "vi": "Chọn GET/HEAD hoặc phương thức ghi. Nhập headers/body/auth chỉ khi cần; có thể tải credential đã lưu sau mở khóa.",
+          "en": "Choose GET/HEAD or a mutating method. Enter headers/body/auth only as needed; unlock to load a saved credential if used."
+        },
+        {
+          "vi": "Xem lại đích, method, headers/body và giới hạn. Xác nhận tác động ghi hoặc plaintext riêng nếu được yêu cầu rồi Start.",
+          "en": "Review destination, method, headers/body and limits. Confirm mutation/plaintext acknowledgements when required, then Start."
+        },
+        {
+          "vi": "Đọc status, headers, preview body và giới hạn cắt ngắn. Không tự mở URL server trả về.",
+          "en": "Read status, headers, body preview and truncation limits. Do not automatically open returned URLs."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Không tự theo redirect, challenge đăng nhập hoặc retry request ghi. Body bị cắt ngắn không phải response đầy đủ. Status không chứng minh tính đúng đắn của toàn API.",
+          "en": "Redirects, authentication challenges and mutating requests are not automatically followed/retried. A truncated preview is incomplete. Status does not establish overall API correctness."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "4xx/5xx: kiểm tra method/path/auth và server. TLS lỗi: kiểm tra tên/chứng thư, không bỏ qua verify.",
+          "en": "4xx/5xx: check method/path/auth and server. TLS failure: check identity/certificate, without bypassing verification."
+        },
+        {
+          "vi": "Hủy request ghi không bảo đảm server chưa xử lý. Kiểm tra trạng thái server trước khi gửi lại.",
+          "en": "Cancelling a mutation does not guarantee the server did not process it. Check server state before resending."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        },
+        {
+          "vi": "Preview/header/body có thể chứa bí mật. Chỉ sao chép hoặc xuất sau khi kiểm tra; không dán token lên website hỗ trợ.",
+          "en": "Preview/headers/body can contain secrets. Review before copying/exporting; never paste tokens into support websites."
+        }
+      ],
+      "related": [
+        "vault",
+        "tls-inspection",
+        "activity-export"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/http-inspector/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "HTTP(S) Request Inspector: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "HTTP(S) Request Inspector screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/http-inspector/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Kiểm tra yêu cầu HTTP(S): màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Kiểm tra yêu cầu HTTP(S) trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "icmp-ping",
+      "category": "network",
+      "title": {
+        "vi": "Ping bằng ICMP Echo",
+        "en": "Ping (ICMP Echo)"
+      },
+      "purpose": {
+        "vi": "Gửi một số ICMP Echo có giới hạn và đọc thời gian phản hồi.",
+        "en": "Send a bounded number of ICMP Echo requests and read reply timings."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Ping (ICMP Echo), nhập một đích và chọn scope.",
+          "en": "Open Ping (ICMP Echo), enter one target and select scope."
+        },
+        {
+          "vi": "Chọn số lần, khoảng nghỉ và timeout trong giới hạn màn hình. Với domain, duyệt phân giải rồi chọn IP.",
+          "en": "Choose count, interval and timeout within the screen limits. For a domain, review resolution and select an IP."
+        },
+        {
+          "vi": "Xem lại ICMP Echo và các giới hạn rồi Start.",
+          "en": "Review ICMP Echo and limits, then Start."
+        },
+        {
+          "vi": "Đọc từng reply, RTT theo ms, số thiếu phản hồi và trạng thái kết thúc.",
+          "en": "Read each reply, RTT in ms, missing replies and final status."
+        }
+      ],
+      "results": [
+        {
+          "vi": "ICMP không kiểm tra TCP hay ứng dụng. Firewall có thể bỏ ICMP dù dịch vụ vẫn chạy; timeout không chứng minh mất mạng.",
+          "en": "ICMP does not test TCP or applications. Firewalls can drop ICMP while services work; timeouts do not prove an outage."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Android không hỗ trợ phương thức hoặc bị từ chối: ghi nhận đúng lỗi; dùng TCP Reachability riêng nếu muốn kiểm tra cổng, không gọi đó là ping ICMP.",
+          "en": "Unsupported/denied platform method: respect the reported error. Use TCP Reachability separately for ports; do not call it ICMP ping."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "tcp-reachability",
+        "host-diagnostics"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/icmp-ping/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Ping (ICMP Echo): the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "Ping (ICMP Echo) screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/icmp-ping/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Ping (ICMP Echo): màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Ping (ICMP Echo) trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "host-diagnostics",
+      "category": "network",
+      "title": {
+        "vi": "Chẩn đoán máy chủ và so sánh trước/sau",
+        "en": "Host Diagnostics and before/after observations"
+      },
+      "purpose": {
+        "vi": "Chạy kế hoạch kiểm tra có duyệt và lưu observation mã hóa để so sánh.",
+        "en": "Run a reviewed diagnostic plan and save encrypted observations for comparison."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Dùng khóa màn hình Android nếu muốn lưu observation. Không nhập PIN vào biểu mẫu của ứng dụng hoặc website.",
+          "en": "Use an Android screen lock to save observations. Never enter the PIN into an app form or website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Host Diagnostics. Chọn vấn đề: server, website, thời gian, DNS hoặc kết nối database; chọn scope và nhập đích.",
+          "en": "Open Host Diagnostics. Choose the server, website, time, DNS or database-connectivity problem; select scope and enter the target."
+        },
+        {
+          "vi": "Đặt số ping, cổng TCP, HTTPS HEAD/tên TLS hoặc SNTP/DNS phù hợp profile. Đây không phải client truy vấn database.",
+          "en": "Set ping count, TCP ports, HTTPS HEAD/TLS identity or SNTP/DNS options appropriate to the profile. This is not a database query client."
+        },
+        {
+          "vi": "Chọn Review plan. Đọc từng phương thức, cổng, timeout, số bước và tổng giới hạn rồi Start diagnostics.",
+          "en": "Choose Review plan. Read each method, port, timeout, step count and total limit, then Start diagnostics."
+        },
+        {
+          "vi": "Đọc từng kết quả. Stop tạo kết quả Stopped/Partial; bước chưa chạy là Untested.",
+          "en": "Read each result. Stop produces a Stopped/Partial outcome; steps not run are Untested."
+        },
+        {
+          "vi": "Muốn lưu: chọn Save observation, xem preview và danh sách không lưu, đặt nhãn rồi Save encrypted. Nhập PIN trong prompt Android khi được hỏi; Cancel không lưu.",
+          "en": "To save, select Save observation, inspect the preview and excluded fields, add a label and Save encrypted. Enter the PIN only in Android’s prompt when asked; Cancel saves nothing."
+        },
+        {
+          "vi": "Chạy và lưu lần sau theo cùng scope/phương thức. Show saved observations, mở khóa, chọn đúng hai mục rồi Compare.",
+          "en": "Run and save another observation with the same scope/method. Show saved observations, unlock, select exactly two items and Compare."
+        },
+        {
+          "vi": "Dùng Hide/Close comparison để đóng nội dung. Muốn xóa một observation, chọn Delete và đọc xác nhận; Cancel giữ nguyên mục.",
+          "en": "Use Hide/Close comparison to close content. To delete an observation choose Delete and read the confirmation; Cancel keeps it."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Không có kết luận tổng “server khỏe”. Comparable yêu cầu profile/target/phương thức tương thích; Partly comparable không so sánh bước chưa chạy. Not comparable giải thích lý do không ghép được.",
+          "en": "There is no overall “healthy server” verdict. Comparable requires compatible profile/target/method; Partly comparable excludes unrun steps. Not comparable explains why runs cannot be paired."
+        },
+        {
+          "vi": "Chênh lệch thời gian chỉ là quan sát đơn lẻ, không chứng minh nguyên nhân. Observation không chứa password, headers, body hoặc server text; lưu/đọc/xóa không tạo kết nối.",
+          "en": "Timing deltas are individual observations, not proof of cause. Observations exclude passwords, headers, bodies and server text; save/load/delete does not connect."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không mở khóa được hoặc đã hủy: không có dữ liệu được lưu/tải; dùng lại hành động chủ động nếu cần.",
+          "en": "Unlock unavailable/cancelled: nothing is saved/loaded; explicitly initiate another action if needed."
+        },
+        {
+          "vi": "Không thể so sánh: chọn hai lần có cùng profile, đích và phương thức; không ép ghép dữ liệu không tương thích.",
+          "en": "Cannot compare: select runs with the same profile, target and method; do not force incompatible observations together."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        },
+        {
+          "vi": "Observation lưu cục bộ vẫn tồn tại sau đóng app cho tới khi bạn xóa. Chuyển nền/khóa làm mất nội dung đã giải mã khỏi màn hình; không tự khởi chạy kiểm tra lại.",
+          "en": "Saved observations persist locally after closing the app until you delete them. Background/lock clears decrypted on-screen state without automatically rerunning checks."
+        }
+      ],
+      "related": [
+        "vault",
+        "activity-export",
+        "icmp-ping",
+        "tcp-reachability"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/host-diagnostics/hd-01.png",
+          "locale": "en",
+          "step": "hd-01",
+          "caption": "Host Diagnostics input form before any action. Tap Review plan after choosing inputs.",
+          "alt": "Host Diagnostics form with problem and scope choices and no target entered."
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/host-diagnostics/hd-01.png",
+          "locale": "vi",
+          "step": "hd-01",
+          "caption": "Màn hình Chẩn đoán máy chủ trước khi chạy. Chọn vấn đề, phạm vi và đích rồi xem lại kế hoạch.",
+          "alt": "Biểu mẫu Chẩn đoán máy chủ với lựa chọn vấn đề và phạm vi, chưa nhập đích."
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/host-diagnostics/obs-08.png",
+          "locale": "en",
+          "step": "obs-08",
+          "caption": "Delete confirmation for one saved observation. Cancel keeps the item; Delete removes only this record.",
+          "alt": "Delete saved observation confirmation with Cancel and Delete buttons for an example observation named run-c."
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/host-diagnostics/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Host Diagnostics: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "Host Diagnostics screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/host-diagnostics/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Chẩn đoán máy chủ: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Chẩn đoán máy chủ trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "wake-on-lan",
+      "category": "network",
+      "title": {
+        "vi": "Đánh thức máy bằng Wake-on-LAN",
+        "en": "Wake-on-LAN"
+      },
+      "purpose": {
+        "vi": "Gửi magic packet tới thiết bị trên LAN sau khi duyệt thao tác bật nguồn.",
+        "en": "Send a magic packet to a LAN device after reviewing the power action."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        },
+        {
+          "vi": "Bật WOL trong BIOS/UEFI/NIC của máy đích. Chuẩn bị MAC, đích IPv4/broadcast và cổng UDP; thường 9 hoặc 7.",
+          "en": "Enable WOL in the target BIOS/UEFI/NIC. Prepare its MAC, IPv4/broadcast destination and UDP port, commonly 9 or 7."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Wake-on-LAN; nhập MAC và đích IPv4. Chọn Broadcast đúng với địa chỉ broadcast mạng bạn quản lý.",
+          "en": "Open Wake-on-LAN; enter MAC and IPv4 destination. Choose Broadcast for your managed network’s broadcast address."
+        },
+        {
+          "vi": "Chọn cổng và số gói trong giới hạn; không dùng làm quét tìm thiết bị.",
+          "en": "Choose port and packet count within limits; do not use this as device discovery."
+        },
+        {
+          "vi": "Xem Review power action, kiểm tra MAC/đích/số gói rồi xác nhận gửi.",
+          "en": "Open Review power action, check MAC/destination/count and confirm sending."
+        },
+        {
+          "vi": "Kiểm tra máy đích bằng một phương thức riêng nếu cần biết nó đã bật.",
+          "en": "Check the target separately if you need to know whether it powered on."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Sent chỉ là gửi UDP; không có xác nhận máy đã bật. Broadcast thường không đi qua router/VLAN và có thể bị Wi-Fi chặn.",
+          "en": "Sent means UDP was sent; it does not confirm power-on. Broadcast usually does not cross routers/VLANs and may be blocked by Wi-Fi."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Máy không bật: kiểm tra nguồn, WOL BIOS/NIC, MAC và broadcast domain. Không tự gửi liên tục hoặc tới mạng khác.",
+          "en": "No wake: check power, BIOS/NIC WOL, MAC and broadcast domain. Do not repeatedly send or target other networks."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "network-interface",
+        "tcp-reachability"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/wake-on-lan/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Wake-on-LAN: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "Wake-on-LAN screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/wake-on-lan/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Wake-on-LAN: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Wake-on-LAN trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "ntp-check",
+      "category": "network",
+      "title": {
+        "vi": "Kiểm tra giờ NTP/SNTP",
+        "en": "NTP / SNTP Time Check"
+      },
+      "purpose": {
+        "vi": "Ước lượng độ lệch đồng hồ từ server thời gian bạn chọn.",
+        "en": "Estimate clock offset using a time server you select."
+      },
+      "before": [
+        {
+          "vi": "Chỉ kiểm tra đích bạn sở hữu hoặc được phép quản trị. Tắt Chế độ offline trước khi xem lại một thao tác mạng mới.",
+          "en": "Use only targets you own or are authorized to administer. Turn off Offline Mode before reviewing a new network action."
+        },
+        {
+          "vi": "Chuẩn bị đích, cổng và mạng LAN/Internet phù hợp. Cho phép truy cập mạng cục bộ khi Android yêu cầu đúng lúc bạn thao tác.",
+          "en": "Prepare the target, port and correct LAN/Internet scope. Grant local-network access when Android requests it for your action."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở NTP / SNTP Time Check; nhập server/địa chỉ và cổng UDP, thường 123.",
+          "en": "Open NTP / SNTP Time Check; enter server/address and UDP port, commonly 123."
+        },
+        {
+          "vi": "Chọn số truy vấn, khoảng nghỉ và timeout; xem tổng giới hạn.",
+          "en": "Choose query count, interval and timeout; inspect the total limit."
+        },
+        {
+          "vi": "Xem lại SNTP_CLIENT_QUERY rồi Start queries.",
+          "en": "Review SNTP_CLIENT_QUERY and Start queries."
+        },
+        {
+          "vi": "Đọc offset/delay và trạng thái từng mẫu; kiểm tra đơn vị ms hoặc giây trên màn hình.",
+          "en": "Read offset/delay and each sample status; check displayed ms/seconds units."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Đây là SNTP không xác thực; không tự sửa giờ Android và không cung cấp bảo đảm đồng bộ an toàn. Độ trễ bất đối xứng làm sai ước lượng.",
+          "en": "This is unauthenticated SNTP; it does not set Android time or guarantee secure synchronization. Asymmetric delay affects estimates."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không có reply: UDP có thể bị chặn, route/server sai hoặc quá timeout; không kết luận server chết. Reply không hợp lệ không phải mẫu thời gian dùng được.",
+          "en": "No reply: UDP may be blocked, route/server wrong or deadline exceeded; do not conclude the server is down. Invalid replies are not usable time samples."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Dừng hoặc Ngắt kết nối khi xong. Nếu đổi dữ liệu, chuyển nền hoặc hết hạn xác nhận, xem lại rồi bắt đầu một thao tác mới.",
+          "en": "Use Stop or Disconnect when finished. After editing inputs, backgrounding or approval expiry, review a new action before starting again."
+        }
+      ],
+      "related": [
+        "host-diagnostics",
+        "timestamp-conv"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/ntp-check/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "NTP / SNTP Time Check: the opening screen. Nothing is sent until you fill in the form, review it and start.",
+          "alt": "NTP / SNTP Time Check screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/ntp-check/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Kiểm tra thời gian NTP / SNTP: màn hình khi mở. Không có gì được gửi cho đến khi bạn điền, xem lại và bắt đầu.",
+          "alt": "Màn hình Kiểm tra thời gian NTP / SNTP trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "ipv4-calc",
+      "category": "offline",
+      "title": {
+        "vi": "Tính subnet IPv4 và prefix IPv6",
+        "en": "IPv4 subnet and IPv6 prefix calculator"
+      },
+      "purpose": {
+        "vi": "Tính phạm vi địa chỉ, subnet mask và dung lượng mạng mà không gửi probe.",
+        "en": "Calculate address ranges, masks and capacity without network probes."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Subnet Calculator; chọn IPv4 subnet hoặc IPv6 prefix.",
+          "en": "Open Subnet Calculator; select IPv4 subnet or IPv6 prefix."
+        },
+        {
+          "vi": "Nhập ví dụ 192.0.2.10/24 hoặc 2001:db8::10/64. Kiểm tra prefix đang chọn.",
+          "en": "Enter, for example, 192.0.2.10/24 or 2001:db8::10/64. Check the selected prefix."
+        },
+        {
+          "vi": "Bấm Calculate và đọc network, mask/prefix, range và số địa chỉ.",
+          "en": "Tap Calculate and read network, mask/prefix, range and address counts."
+        },
+        {
+          "vi": "Với IPv6, xem dạng nén/mở rộng và phạm vi đầu/cuối. Copy trường cần dùng nếu có.",
+          "en": "For IPv6, inspect compressed/expanded forms and first/last addresses. Copy the required field when offered."
+        }
+      ],
+      "results": [
+        {
+          "vi": "IPv4 /31 và /32 có cách đếm host riêng; IPv6 không có broadcast. Đây là tính toán địa chỉ, không biết địa chỉ đã cấp phát hoặc thiết bị đang online.",
+          "en": "IPv4 /31 and /32 have special host counts; IPv6 has no broadcast. This is address arithmetic, not address allocation or online-device detection."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Input lỗi: bỏ URL/cổng, dùng literal đúng family và prefix 0–32 (IPv4) hoặc 0–128 (IPv6).",
+          "en": "Invalid input: remove URL/port and use the correct literal family and prefix 0–32 (IPv4) or 0–128 (IPv6)."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "vlsm-allocator",
+        "cidr-operations"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/ipv4-calc/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Subnet Calculator: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Subnet Calculator screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/ipv4-calc/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Máy tính mạng con: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Máy tính mạng con trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "vlsm-allocator",
+      "category": "offline",
+      "title": {
+        "vi": "Chia mạng VLSM",
+        "en": "VLSM Allocator"
+      },
+      "purpose": {
+        "vi": "Phân bổ các subnet từ một mạng IPv4 theo số host yêu cầu.",
+        "en": "Allocate subnets from one IPv4 network by required host counts."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở VLSM Allocator; nhập Base IPv4 CIDR, ví dụ 192.0.2.0/24.",
+          "en": "Open VLSM Allocator; enter Base IPv4 CIDR, for example 192.0.2.0/24."
+        },
+        {
+          "vi": "Nhập các số host dương, ngăn bằng dấu phẩy, ví dụ 50,20,10; tối đa 32 yêu cầu.",
+          "en": "Enter positive host counts separated by commas, for example 50,20,10; at most 32 requests."
+        },
+        {
+          "vi": "Bấm Calculate. Đọc thứ tự phân bổ từ mạng lớn tới nhỏ.",
+          "en": "Tap Calculate. Read allocations ordered largest first."
+        },
+        {
+          "vi": "Kiểm tra requested/usable hosts, CIDR, phạm vi và dung lượng còn lại trước khi dùng vào thiết kế.",
+          "en": "Check requested/usable hosts, CIDR, ranges and remaining capacity before applying the design."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Kết quả là phương án địa chỉ cục bộ, không cấu hình router/DHCP. Số địa chỉ và host dùng được không phải lúc nào giống nhau.",
+          "en": "Results are a local address plan, not router/DHCP configuration. Address count and usable host count are not always equal."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không đủ mạng hoặc số host sai: tăng mạng gốc hoặc giảm nhu cầu, dùng số nguyên dương. Không lấy kết quả dở dang làm phân bổ hợp lệ.",
+          "en": "Insufficient capacity or invalid counts: enlarge the parent or reduce demand and use positive integers. Do not treat incomplete allocation as valid."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "ipv4-calc",
+        "cidr-operations"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/vlsm-allocator/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "VLSM Allocator: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "VLSM Allocator screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/vlsm-allocator/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Phân bổ VLSM: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Phân bổ VLSM trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "port-reference",
+      "category": "offline",
+      "title": {
+        "vi": "Tra cứu cổng và CIDR",
+        "en": "Port & CIDR Reference"
+      },
+      "purpose": {
+        "vi": "Tra cứu dữ liệu tham khảo được đóng gói sẵn mà không quét dịch vụ.",
+        "en": "Search bundled reference data without scanning services."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Port & CIDR Reference và chọn nhóm cổng/dịch vụ hoặc CIDR.",
+          "en": "Open Port & CIDR Reference and choose ports/services or CIDR."
+        },
+        {
+          "vi": "Nhập số cổng, tên dịch vụ hoặc từ khóa mạng.",
+          "en": "Enter a port number, service name or network keyword."
+        },
+        {
+          "vi": "Đọc protocol TCP/UDP và giải thích tương ứng; kiểm tra nguồn/phiên bản nếu hiển thị.",
+          "en": "Read TCP/UDP protocol and the matching explanation; inspect source/version when shown."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Một số cổng thường gắn với dịch vụ nhưng không chứng minh dịch vụ thật đang chạy tại đích. Danh sách offline có thể không chứa mọi đăng ký mới.",
+          "en": "A conventional port assignment does not prove that service runs on a target. Offline data may not include every recent registration."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không thấy kết quả: thử tên tiếng Anh, số cổng hoặc bỏ bộ lọc; công cụ không tự tra cứu online.",
+          "en": "No match: try an English name, port number or clear filters; the tool does not fetch online results."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Rời màn hình khi xong; muốn kiểm tra cổng thật hãy mở TCP Reachability và duyệt thao tác riêng.",
+          "en": "Leave when finished; to test an actual port open TCP Reachability and review a separate action."
+        }
+      ],
+      "related": [
+        "tcp-reachability",
+        "ipv4-calc"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/port-reference/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Port & CIDR Reference: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Port & CIDR Reference screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/port-reference/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tra cứu cổng & CIDR: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Tra cứu cổng & CIDR trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "cidr-operations",
+      "category": "offline",
+      "title": {
+        "vi": "Phép toán tập CIDR",
+        "en": "CIDR Set Operations"
+      },
+      "purpose": {
+        "vi": "Kiểm tra chứa, chia prefix, đổi khoảng IP và gộp mạng.",
+        "en": "Check containment, split prefixes, convert IP ranges and aggregate networks."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở CIDR Set Operations; chọn Containment, Split, IP range hoặc Aggregate.",
+          "en": "Open CIDR Set Operations; select Containment, Split, IP range or Aggregate."
+        },
+        {
+          "vi": "Nhập parent và IP/CIDR đích cho Containment; parent/new prefix cho Split; IP đầu/cuối cho Range; mỗi CIDR một dòng cho Aggregate.",
+          "en": "Enter parent and target IP/CIDR for Containment, parent/new prefix for Split, first/last IP for Range, or one CIDR per line for Aggregate."
+        },
+        {
+          "vi": "Dùng cùng một family IPv4 hoặc IPv6 trong mỗi phép tính; bấm Calculate.",
+          "en": "Use one IPv4 or IPv6 family per operation and tap Calculate."
+        },
+        {
+          "vi": "Đọc Fully contained/overlap hoặc danh sách block. Kiểm tra range và prefix trước khi copy.",
+          "en": "Read Fully contained/overlap or resulting blocks. Check ranges/prefixes before copying."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Giới hạn chia/gộp là 1.024 block/input CIDR. Gộp địa chỉ không tự thay đổi rule firewall hay router.",
+          "en": "Splitting/aggregation is bounded to 1,024 blocks/input CIDRs. Aggregation does not change firewall/router rules."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Input khác family, range đảo hoặc kết quả vượt giới hạn: sửa địa chỉ/prefix hoặc tách bài toán nhỏ hơn.",
+          "en": "Mixed families, reversed range or excessive output: correct addresses/prefixes or split the task into smaller operations."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "ipv4-calc",
+        "vlsm-allocator"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/cidr-operations/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "CIDR Set Operations: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "CIDR Set Operations screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/cidr-operations/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Thao tác tập hợp CIDR: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Thao tác tập hợp CIDR trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "password-gen",
+      "category": "offline",
+      "title": {
+        "vi": "Tạo mật khẩu và bí mật",
+        "en": "Password & Secret Generator"
+      },
+      "purpose": {
+        "vi": "Tạo giá trị ngẫu nhiên ngay trên thiết bị với bộ ký tự bạn chọn.",
+        "en": "Generate a random value on the device using your selected character set."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Password & Secret Generator; chọn độ dài và các nhóm chữ hoa/thường, số, ký hiệu.",
+          "en": "Open Password & Secret Generator; choose length and upper/lowercase, digits and symbols."
+        },
+        {
+          "vi": "Chọn loại trừ ký tự khó phân biệt nếu cần. Giữ ít nhất một nhóm ký tự.",
+          "en": "Exclude ambiguous characters if needed and keep at least one character group enabled."
+        },
+        {
+          "vi": "Bấm Generate. Kết quả được che; chỉ dùng Show khi không ai nhìn màn hình.",
+          "en": "Tap Generate. The result is masked; use Show only when the screen is private."
+        },
+        {
+          "vi": "Copy chủ động sau khi đọc cảnh báo, dùng trong ứng dụng quản lý mật khẩu phù hợp rồi ẩn kết quả.",
+          "en": "Copy deliberately after reading the warning, use a suitable password manager and hide the result."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Ước lượng entropy không chứng minh mật khẩu đạt chính sách một dịch vụ. Ứng dụng không tự tạo tài khoản hay tự lưu lịch sử mật khẩu.",
+          "en": "Estimated entropy does not prove compliance with a service’s password policy. The app does not create accounts or automatically keep password history."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không tạo được: chọn một bộ ký tự và độ dài hợp lệ. Nếu dịch vụ từ chối, đối chiếu yêu cầu độ dài/ký tự của chính dịch vụ đó.",
+          "en": "Cannot generate: choose a character group and valid length. If a service rejects it, check that service’s length/character requirements."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Không chụp hoặc gửi kết quả cho người khác. Rời màn hình/ẩn kết quả khi xong; quản lý riêng bản đã copy theo khả năng Android.",
+          "en": "Do not photograph/share the result. Hide/leave when finished; handle any copied value separately using Android’s available clipboard controls."
+        }
+      ],
+      "related": [
+        "vault",
+        "settings"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/password-gen/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Password & Secret Generator: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Password & Secret Generator screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/password-gen/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tạo mật khẩu & Khóa bí mật: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Tạo mật khẩu & Khóa bí mật trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "hash-calc",
+      "category": "offline",
+      "title": {
+        "vi": "Tính hash và HMAC",
+        "en": "Hash & HMAC Calculator"
+      },
+      "purpose": {
+        "vi": "Tính digest của văn bản UTF-8 hoặc tệp trên điện thoại và so khớp giá trị đã biết.",
+        "en": "Compute digests for UTF-8 text or phone files and compare a known value."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        },
+        {
+          "vi": "HMAC cần secret key. Nếu dùng tệp, chọn tệp trước rồi mới nhập key vì mở picker sẽ xóa key khỏi bộ nhớ.",
+          "en": "HMAC requires a secret key. Select a file before entering the key because opening the picker clears it."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Hash & HMAC Calculator và chọn thuật toán/chế độ.",
+          "en": "Open Hash & HMAC Calculator and choose algorithm/mode."
+        },
+        {
+          "vi": "Nhập văn bản hoặc Open phone file; với HMAC nhập key sau khi chọn tệp.",
+          "en": "Enter text or Open phone file; for HMAC enter the key after selecting the file."
+        },
+        {
+          "vi": "Bấm Calculate; đợi đọc hết tệp trước khi coi digest là hoàn chỉnh.",
+          "en": "Tap Calculate and wait for complete file reading before treating the digest as final."
+        },
+        {
+          "vi": "Nhập Expected hexadecimal digest nếu muốn so khớp. Kiểm tra đúng thuật toán và byte đầu vào, gồm dấu xuống dòng.",
+          "en": "Enter an Expected hexadecimal digest to compare. Check algorithm and input bytes, including line endings."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Hash không mã hóa dữ liệu. Digest trùng chỉ có ý nghĩa nếu giá trị tham chiếu và nguồn của nó đáng tin. Tệp được stream với giới hạn 1 GiB/5 phút.",
+          "en": "Hashing does not encrypt data. A match is meaningful only when the reference value/source is trustworthy. Files stream within a 1 GiB/5-minute bound."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không khớp: kiểm tra thuật toán, encoding, xuống dòng và tệp đúng. Read denied: chọn lại tệp/provider cho phép đọc.",
+          "en": "Mismatch: check algorithm, encoding, line endings and file. Read denied: reselect a readable file/provider."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "data-encoding",
+        "vault"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/hash-calc/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Hash & HMAC Calculator: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Hash & HMAC Calculator screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/hash-calc/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Tính băm & HMAC: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Tính băm & HMAC trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "jwt-decoder",
+      "category": "offline",
+      "title": {
+        "vi": "Đọc cấu trúc JWT",
+        "en": "JWT Structural Decoder"
+      },
+      "purpose": {
+        "vi": "Xem header, payload và claim của token mà không xác minh chữ ký.",
+        "en": "Inspect token headers, payloads and claims without signature verification."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        },
+        {
+          "vi": "JWT có thể chứa thông tin cá nhân hoặc bearer token còn hiệu lực. Chỉ nhập trên điện thoại riêng.",
+          "en": "A JWT can contain personal information or a live bearer token. Enter it only on your own device."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở JWT Structural Decoder; nhập JWT đúng định dạng compact.",
+          "en": "Open JWT Structural Decoder and enter a compact-format JWT."
+        },
+        {
+          "vi": "Nếu cần, nhập Expected issuer và audience để so sánh chính xác.",
+          "en": "Optionally enter Expected issuer/audience for exact comparisons."
+        },
+        {
+          "vi": "Bấm Inspect token; đọc header/payload và các claim thời gian.",
+          "en": "Tap Inspect token and read header/payload/time claims."
+        },
+        {
+          "vi": "Đọc cảnh báo SIGNATURE NOT VERIFIED. Chỉ copy payload sau khi kiểm tra không chứa bí mật.",
+          "en": "Read SIGNATURE NOT VERIFIED. Copy payload only after checking for secrets."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Claim exp/nbf/iss/aud được quan sát nhưng không chứng minh token thật, quyền truy cập hoặc tính hợp lệ mật mã. Không có JWKS fetch hoặc xác minh từ server.",
+          "en": "Observed exp/nbf/iss/aud claims do not establish authenticity, authorization or cryptographic validity. No JWKS fetching or server verification occurs."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Token lỗi: kiểm tra số đoạn/base64url/JSON; không tự sửa nội dung rồi coi nó hợp lệ. Sai giờ máy có thể ảnh hưởng nhận xét thời gian.",
+          "en": "Malformed token: check segments/base64url/JSON; do not alter it and call it valid. Wrong device time affects time observations."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "timestamp-conv",
+        "data-encoding"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/jwt-decoder/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "JWT Structural Decoder: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "JWT Structural Decoder screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/jwt-decoder/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Giải mã cấu trúc JWT: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Giải mã cấu trúc JWT trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "data-encoding",
+      "category": "offline",
+      "title": {
+        "vi": "Chuyển đổi văn bản và encoding",
+        "en": "Text & Codec Converter"
+      },
+      "purpose": {
+        "vi": "Mã hóa/giải mã Base64, Hex và URL theo chế độ đã chọn.",
+        "en": "Encode/decode Base64, Hex and URL forms using selected options."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Text & Codec Converter; chọn Base64, Hex hoặc URL.",
+          "en": "Open Text & Codec Converter; select Base64, Hex or URL."
+        },
+        {
+          "vi": "Nhập văn bản hoặc chọn Open phone file. Chọn URL-safe/padding cho Base64 hoặc uppercase cho Hex khi có.",
+          "en": "Enter text or Open phone file. Select Base64 URL-safe/padding or Hex uppercase where offered."
+        },
+        {
+          "vi": "Bấm Encode hoặc Decode và đọc lỗi định dạng/UTF-8 nếu có.",
+          "en": "Tap Encode or Decode and read any format/UTF-8 errors."
+        },
+        {
+          "vi": "Với URL, đọc chú thích form-URL trên màn hình; dấu + và % có thể được diễn giải theo chế độ đó.",
+          "en": "For URL, read the form-URL notice; + and % may be interpreted according to that mode."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Encoding không phải mã hóa bảo mật. Kết quả vẫn có thể chứa toàn bộ bí mật gốc. Công cụ không mở URL đã decode.",
+          "en": "Encoding is not encryption. The result may contain the complete original secret. The tool does not open decoded URLs."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Base64/Hex sai hoặc UTF-8 không hợp lệ: kiểm tra mode, padding và số ký tự; không bỏ byte lỗi để giả báo thành công.",
+          "en": "Invalid Base64/Hex/UTF-8: check mode, padding and character count; do not discard invalid bytes and call it success."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "hash-calc",
+        "jwt-decoder"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/data-encoding/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Text & Codec Converter: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Text & Codec Converter screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/data-encoding/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Chuyển đổi văn bản & Mã hóa: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Chuyển đổi văn bản & Mã hóa trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "json-xml-fmt",
+      "category": "offline",
+      "title": {
+        "vi": "Định dạng JSON và XML",
+        "en": "JSON & XML Formatter"
+      },
+      "purpose": {
+        "vi": "Định dạng hoặc thu gọn tài liệu cục bộ mà không thực thi nội dung.",
+        "en": "Format or minify local documents without executing their content."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở JSON & XML Formatter và chọn JSON hoặc XML.",
+          "en": "Open JSON & XML Formatter and choose JSON or XML."
+        },
+        {
+          "vi": "Dán dữ liệu hoặc Open phone file; không dán khóa/token nếu không cần.",
+          "en": "Paste data or Open phone file; avoid unnecessary secrets/tokens."
+        },
+        {
+          "vi": "Bấm Format để dễ đọc hoặc Minify để thu gọn.",
+          "en": "Tap Format for readability or Minify for compact output."
+        },
+        {
+          "vi": "Đọc lỗi cú pháp hoặc output; chỉ copy sau khi kiểm tra dữ liệu nhạy cảm.",
+          "en": "Read syntax errors or output; copy only after checking sensitive data."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Ứng dụng không thực thi script hay tải entity XML bên ngoài. Định dạng đúng cú pháp không xác nhận schema, quyền hoặc độ tin cậy của nội dung.",
+          "en": "The app does not execute scripts or fetch external XML entities. Syntactic formatting does not validate schema, permissions or trust."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Sai cú pháp/giới hạn: sửa dữ liệu nguồn, kiểm tra JSON/XML đã chọn hoặc dùng tệp nhỏ hơn. Không bỏ qua lỗi parser.",
+          "en": "Syntax/size error: correct the source, check selected JSON/XML mode or use a smaller file. Do not ignore parser errors."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "text-diff",
+        "log-viewer"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/json-xml-fmt/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "JSON & XML Formatter: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "JSON & XML Formatter screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/json-xml-fmt/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Định dạng JSON & XML: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Định dạng JSON & XML trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "text-diff",
+      "category": "offline",
+      "title": {
+        "vi": "So sánh văn bản và cấu hình",
+        "en": "Text & Config Diff"
+      },
+      "purpose": {
+        "vi": "So sánh hai nội dung theo dòng và xem phần thêm/xóa/giữ nguyên.",
+        "en": "Compare two texts by line and inspect added/removed/unchanged content."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Text & Config Diff. Điền Original và Revised hoặc chọn tệp riêng cho mỗi bên.",
+          "en": "Open Text & Config Diff. Fill Original/Revised or choose a file for each side."
+        },
+        {
+          "vi": "Đảm bảo đúng thứ tự trước/sau và dùng tệp văn bản trong giới hạn.",
+          "en": "Check before/after ordering and use text files within limits."
+        },
+        {
+          "vi": "Bấm Compare và đọc số dòng thêm, xóa, giữ nguyên.",
+          "en": "Tap Compare and read added, removed and unchanged line counts."
+        },
+        {
+          "vi": "Kiểm tra phương thức LCS/line-index và thông báo Partial/shortened trước khi suy luận thay đổi.",
+          "en": "Check LCS/line-index method and any Partial/shortened notice before interpreting changes."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Đây là so sánh text, không phân tích ý nghĩa cấu hình và không tự merge hoặc ghi đè tệp. Line-index có thể khác kết quả ghép dòng theo LCS.",
+          "en": "This is text comparison, not semantic configuration validation; it does not merge/overwrite files. Line-index matching can differ from LCS."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không đọc được hoặc quá lớn: chọn lại tệp, giảm input và kiểm tra encoding. Kết quả Partial không bao phủ toàn bộ dữ liệu.",
+          "en": "Unreadable/oversized input: reselect files, reduce input and check encoding. Partial output does not cover the entire input."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "json-xml-fmt",
+        "log-viewer"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/text-diff/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Text & Config Diff: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Text & Config Diff screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/text-diff/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "So sánh văn bản & Cấu hình: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình So sánh văn bản & Cấu hình trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "timestamp-conv",
+      "category": "offline",
+      "title": {
+        "vi": "Chuyển đổi Unix timestamp",
+        "en": "Unix Timestamp Converter"
+      },
+      "purpose": {
+        "vi": "Đổi timestamp/ngày giờ theo đơn vị và múi giờ bạn chọn.",
+        "en": "Convert timestamps/dates using a selected unit and time zone."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Unix Timestamp Converter; chọn hướng chuyển đổi.",
+          "en": "Open Unix Timestamp Converter and choose conversion direction."
+        },
+        {
+          "vi": "Nhập Unix timestamp rồi chọn seconds hoặc milliseconds; hoặc nhập ngày/giờ và múi giờ.",
+          "en": "Enter a Unix timestamp and choose seconds/milliseconds, or enter date/time and zone."
+        },
+        {
+          "vi": "Chạy chuyển đổi bằng nút trên màn hình và đọc múi giờ/đơn vị kết quả.",
+          "en": "Run the conversion with the screen action and read the result zone/unit."
+        },
+        {
+          "vi": "Với múi giờ có DST, kiểm tra giờ bị trùng/không tồn tại và quy tắc được thông báo.",
+          "en": "For DST zones, check ambiguous/nonexistent local times and reported handling."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Chuyển đổi không sửa đồng hồ máy và không hỏi server giờ. Nhầm seconds/milliseconds tạo ngày khác hẳn.",
+          "en": "Conversion does not set device time or query a time server. Confusing seconds/milliseconds produces very different dates."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Giá trị ngoài phạm vi hoặc ngày không hợp lệ: kiểm tra dấu, đơn vị, timezone và lịch. Không bỏ timezone khi trao đổi timestamp.",
+          "en": "Out-of-range/invalid date: check sign, unit, timezone and calendar. Keep timezone context when sharing timestamps."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "ntp-check",
+        "jwt-decoder"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/timestamp-conv/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Unix Timestamp Converter: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Unix Timestamp Converter screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/timestamp-conv/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Chuyển đổi dấu thời gian Unix: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Chuyển đổi dấu thời gian Unix trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "cert-inspector",
+      "category": "offline",
+      "title": {
+        "vi": "Đọc chứng thư X.509 cục bộ",
+        "en": "X.509 Certificate Inspector"
+      },
+      "purpose": {
+        "vi": "Đọc trường và fingerprint của một certificate PEM/Base64/DER cục bộ.",
+        "en": "Read fields and fingerprints from a local PEM/Base64/DER certificate."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở X.509 Certificate Inspector; chọn input PEM/Base64 hoặc tệp DER.",
+          "en": "Open X.509 Certificate Inspector; select PEM/Base64 input or a DER file."
+        },
+        {
+          "vi": "Dán một certificate hoặc Open phone file; chỉ chọn chứng thư, không chọn private key.",
+          "en": "Paste one certificate or Open phone file; select a certificate, not a private key."
+        },
+        {
+          "vi": "Bấm Inspect certificate; đọc subject, issuer, validity, SAN và SHA-256 fingerprint.",
+          "en": "Tap Inspect certificate; read subject, issuer, validity, SAN and SHA-256 fingerprint."
+        },
+        {
+          "vi": "Đối chiếu fingerprint với nguồn tin cậy riêng nếu cần. Đọc chú thích metadata bị giới hạn.",
+          "en": "Compare the fingerprint with an independent trusted source if needed. Read any bounded-metadata notices."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Không xác minh chain trust, hostname hoặc thu hồi; không kết nối mạng. “Trong thời hạn” chỉ so với đồng hồ điện thoại. SHA-1 nếu hiển thị chỉ là fingerprint legacy.",
+          "en": "No chain trust, hostname or revocation verification and no network connection. “Within dates” compares device time only. SHA-1, if shown, is a legacy fingerprint."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không parse được: kiểm tra PEM header/footer, Base64 hoặc DER; dùng một certificate trong giới hạn 1 MiB.",
+          "en": "Cannot parse: check PEM delimiters, Base64 or DER; use one certificate within 1 MiB."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "tls-inspection",
+        "hash-calc"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/cert-inspector/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "X.509 Certificate Inspector: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "X.509 Certificate Inspector screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/cert-inspector/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Kiểm tra chứng chỉ X.509: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Kiểm tra chứng chỉ X.509 trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "mifare-classic",
+      "category": "hardware",
+      "title": {
+        "vi": "Đọc, ghi và quản lý MIFARE Classic",
+        "en": "MIFARE Classic read, write and dumps"
+      },
+      "purpose": {
+        "vi": "Làm việc với thẻ được phép quản lý, key set mã hóa và tệp dump.",
+        "en": "Work with authorized cards, encrypted key sets and dump files."
+      },
+      "before": [
+        {
+          "vi": "Cần điện thoại có NFC và hỗ trợ MIFARE Classic. Chỉ dùng thẻ bạn sở hữu/được phép; dùng thẻ thử cho thao tác ghi.",
+          "en": "An NFC phone with MIFARE Classic support is required. Use only authorized cards and a test card for writes."
+        },
+        {
+          "vi": "Chuẩn bị Key A/B hợp lệ của bạn. Công cụ không dò hoặc khôi phục khóa. Ghi sai trailer/access bits có thể khóa thẻ vĩnh viễn.",
+          "en": "Prepare your valid Key A/B. This tool does not crack or recover keys. Wrong trailer/access-bit writes can permanently lock a card."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở MIFARE Classic. Nếu NFC tắt, mở NFC settings và tự bật. Công cụ này làm việc bằng radio NFC, không cần Internet.",
+          "en": "Open MIFARE Classic. If NFC is off, open NFC settings and enable it yourself. This uses local NFC radio, not Internet."
+        },
+        {
+          "vi": "Chọn key set; mở khóa màn hình Android để dùng/thêm/sửa/xóa key set trong vault. Chỉ bật thử factory key nếu bạn muốn dùng khóa mặc định.",
+          "en": "Select a key set; use Android screen-lock authentication to use/add/edit/delete vault key sets. Enable factory-key attempts only deliberately."
+        },
+        {
+          "vi": "Bấm Scan card rồi giữ thẻ đúng vùng NFC. Đọc số sector đã đọc, UID, loại thẻ, dữ liệu và access bits. Sector không mở được vẫn là Unknown.",
+          "en": "Tap Scan card and hold the card at the NFC antenna. Read opened-sector count, UID, card type, data and access bits. Unopened sectors remain Unknown."
+        },
+        {
+          "vi": "Muốn ghi block: chọn block/Write block, nhập Hex/Text/Value phù hợp, kiểm tra thẻ/old→new, quyền truy cập và xác nhận. Giữ đúng cùng thẻ, đợi read-back verify.",
+          "en": "For a block write, select a block/Write block, enter supported Hex/Text/Value data, review card/old→new/access and confirm. Hold the same card and wait for read-back verification."
+        },
+        {
+          "vi": "Sector 0 bị khóa mặc định; chỉ bật tùy chọn riêng khi được phép. Block 0 cần opt-in riêng, UID 4 byte và BCC hợp lệ; thẻ thật thông thường vẫn có thể từ chối. Không dùng chức năng này để vượt bảo vệ thẻ.",
+          "en": "Sector 0 is locked by default; enable its option only when authorized. Block 0 needs separate opt-in, a four-byte UID and valid BCC; ordinary genuine cards may refuse it. Do not use this to bypass card protection."
+        },
+        {
+          "vi": "Sửa trailer qua editor có bảo vệ và xem lại khóa/access bits. Sao lưu dữ liệu hợp lệ trước khi ghi; không đổi access bits khi chưa hiểu quyền tương ứng.",
+          "en": "Edit trailers only through the guarded editor and review keys/access bits. Back up valid data before writing; do not alter access bits without understanding the resulting rights."
+        },
+        {
+          "vi": "Open dump file để đọc/so sánh tệp .mct với thẻ. Mở tệp không tự ghi. Write dump to card là thao tác riêng: chọn block, kiểm tra sector 0 và xác nhận. Block 0 không nằm trong dump-write.",
+          "en": "Open dump file to inspect/compare an .mct file with the card. Opening does not write. Write dump to card is separate: select blocks, review sector 0 and confirm. Block 0 is excluded from dump writes."
+        },
+        {
+          "vi": "Export dump: đọc preview/cảnh báo, chọn nơi lưu Android. Khóa bị che nhưng UID và dữ liệu thẻ vẫn có thể riêng tư.",
+          "en": "For Export dump, read the preview/warning and choose an Android save location. Keys are masked but UID/card data may remain private."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Read partial không chứng minh mọi sector đã đọc. Write sent nhưng không verify là chưa biết kết quả cuối; đọc lại đúng block. BCC hợp lệ không bảo đảm thẻ hỗ trợ ghi block 0.",
+          "en": "Partial read does not cover every sector. A sent but unverified write has an uncertain outcome; reread the exact block. Valid BCC does not guarantee block-0 write support."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Tag lost: đặt lại đúng cùng thẻ và đọc kiểm tra, không tự ghi lại. Wrong key/access denied: kiểm tra key được cấp, không thử brute force.",
+          "en": "Tag lost: reposition the same card and reread before doing anything; do not blindly rewrite. Wrong key/access denied: check authorized keys, never brute force."
+        },
+        {
+          "vi": "Không có NFC/MIFARE support: dùng phần cứng phù hợp; không giả lập thành một lần đọc thật. Access bits không nhất quán: dừng ghi sector.",
+          "en": "No NFC/MIFARE support: use compatible hardware; do not present simulated data as a real read. Inconsistent access bits: stop sector writes."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Stop, đưa thẻ ra khỏi vùng đọc và Lock key sets. Log màn hình không phải lịch sử Activity. Xóa key set không đổi khóa trên thẻ; tệp dump xuất nằm ngoài vault và cần tự bảo vệ/xóa.",
+          "en": "Tap Stop, remove the card and Lock key sets. Screen logs are not Activity history. Deleting a key set does not change card keys; exported dumps are outside the vault and require separate protection/deletion."
+        }
+      ],
+      "related": [
+        "vault",
+        "settings"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/mifare-classic/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "MIFARE Classic: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "MIFARE Classic screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/mifare-classic/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "MIFARE Classic: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình MIFARE Classic trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "log-viewer",
+      "category": "offline",
+      "title": {
+        "vi": "Đọc và lọc log cục bộ",
+        "en": "Log Viewer & Parser"
+      },
+      "purpose": {
+        "vi": "Xem log dạng văn bản trên điện thoại với bộ lọc có giới hạn.",
+        "en": "Inspect phone-resident text logs using bounded filters."
+      },
+      "before": [
+        {
+          "vi": "Các thao tác tính toán/phân tích chạy trên điện thoại. Ví dụ dưới đây dùng dữ liệu minh họa; không dán bí mật vào website hướng dẫn.",
+          "en": "Calculations/parsing run on the phone. Examples below use documentation data; never paste secrets into the guide website."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Log Viewer & Parser. Chọn Load sample để học bằng dữ liệu giả lập hoặc Open phone file cho log riêng.",
+          "en": "Open Log Viewer & Parser. Choose Load sample for synthetic examples or Open phone file for your own log."
+        },
+        {
+          "vi": "Có thể dán text và bấm Parse text. Không cần quyền đọc toàn bộ bộ nhớ hay log hệ thống.",
+          "en": "Alternatively paste text and tap Parse text. No storage-wide or system-log permission is needed."
+        },
+        {
+          "vi": "Lọc theo text/tag hoặc mức log; đọc dòng nguyên bản và thông báo shortened/partial.",
+          "en": "Filter by text/tag or level; read original lines and shortened/partial notices."
+        },
+        {
+          "vi": "Chỉ copy phần đã kiểm tra, loại mật khẩu/token/địa chỉ nội bộ khi chia sẻ.",
+          "en": "Copy only reviewed excerpts, removing passwords/tokens/internal addresses before sharing."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Giới hạn gồm 1 MiB, 5.000 dòng và 4 KiB mỗi dòng. Sample không phải log của điện thoại; lọc không thay đổi tệp nguồn.",
+          "en": "Bounds include 1 MiB, 5,000 lines and 4 KiB per line. Samples are not device logs; filtering does not modify the source file."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không thấy dòng: bỏ filter, kiểm tra file và quyền đọc. Partial nghĩa là nội dung hiển thị chưa đầy đủ.",
+          "en": "No lines: clear filters, check the file and read access. Partial means the visible content is incomplete."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Dùng Clear khi xong. Copy chỉ thực hiện khi bạn chủ động chọn; dữ liệu trên clipboard hoặc tệp xuất có thể được ứng dụng/provider khác truy cập.",
+          "en": "Use Clear when finished. Copy only deliberately; clipboard content or exported files may be accessible to other apps/providers."
+        }
+      ],
+      "related": [
+        "text-diff",
+        "json-xml-fmt"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/en/log-viewer/open.png",
+          "locale": "en",
+          "step": "open",
+          "caption": "Log Viewer & Parser: the opening screen. This tool works on the phone and makes no network connection.",
+          "alt": "Log Viewer & Parser screen in the SysAdmin Toolkit app, before any action.",
+          "width": 1080,
+          "height": 2100
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.0/vi/log-viewer/open.png",
+          "locale": "vi",
+          "step": "open",
+          "caption": "Xem & Phân tích nhật ký: màn hình khi mở. Công cụ chạy trên điện thoại và không tạo kết nối mạng.",
+          "alt": "Màn hình Xem & Phân tích nhật ký trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
+          "width": 1080,
+          "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "category": "shared",
+      "title": {
+        "vi": "Bắt đầu và điều hướng ứng dụng",
+        "en": "Getting started and navigation"
+      },
+      "purpose": {
+        "vi": "Làm quen với màn hình chính, quyền và các nhóm công cụ.",
+        "en": "Learn the main screens, permissions and tool groups."
+      },
+      "before": [
+        {
+          "vi": "Cài bản ứng dụng từ nguồn bạn tin cậy trên thiết bị Android được hỗ trợ. Không cần tạo tài khoản hoặc nhập dữ liệu server để mở ứng dụng.",
+          "en": "Install a trusted app build on a supported Android device. No account or server data is required to open it."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở app; dùng Overview để xem tổng quan và Tools để chọn chức năng.",
+          "en": "Open the app; use Overview for orientation and Tools to choose a function."
+        },
+        {
+          "vi": "Dùng Hosts cho profile, Activity cho metadata hoạt động và Settings cho ngôn ngữ/bảo vệ dữ liệu.",
+          "en": "Use Hosts for profiles, Activity for activity metadata and Settings for language/data protection."
+        },
+        {
+          "vi": "Thử Subnet Calculator với 192.0.2.10/24 trước nếu muốn làm quen hoàn toàn offline.",
+          "en": "Try Subnet Calculator with 192.0.2.10/24 first for an offline introduction."
+        },
+        {
+          "vi": "Chỉ cấp quyền đúng lúc chức năng cần. Mở một form/profile không phải đồng ý tự kết nối.",
+          "en": "Grant permissions only for the relevant action. Opening a form/profile does not authorize automatic connection."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Các công cụ có phạm vi khác nhau: offline tính cục bộ; mạng chỉ gửi sau duyệt/Start; NFC là radio cục bộ. Chức năng cần server/hardware không được bảo đảm chỉ vì có trong menu.",
+          "en": "Tools have different scopes: offline computation is local, network actions need review/Start and NFC uses local radio. A menu entry alone does not guarantee server/hardware compatibility."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không thấy một tool: kiểm tra bản cài và bộ lọc; bản giới hạn có thể khác bản đầy đủ của hướng dẫn.",
+          "en": "Missing a tool: check your build and filters; a limited build may differ from the full manual."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Back để điều hướng. Chủ động Stop/Disconnect phiên đang chạy trước khi đổi công việc.",
+          "en": "Use Back to navigate. Deliberately Stop/Disconnect active sessions before switching tasks."
+        }
+      ],
+      "related": [
+        "tools-search-favorites",
+        "settings",
+        "privacy-legal"
+      ]
+    },
+    {
+      "id": "tools-search-favorites",
+      "category": "shared",
+      "title": {
+        "vi": "Tìm công cụ, yêu thích và shortcut",
+        "en": "Tool search, favorites and shortcuts"
+      },
+      "purpose": {
+        "vi": "Truy cập nhanh công cụ qua tìm kiếm, danh sách yêu thích và launcher.",
+        "en": "Reach tools using search, favorites and launcher shortcuts."
+      },
+      "before": [
+        {
+          "vi": "Không cần kết nối mạng. Tên tiếng Anh/protocol có thể giúp tìm đúng công cụ khi dùng giao diện tiếng Việt.",
+          "en": "No network is needed. English/protocol names can help find a tool in Vietnamese UI."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Tools và nhập từ khóa như SSH, DNS, hash hoặc tên tiếng Việt.",
+          "en": "Open Tools and enter a keyword such as SSH, DNS, hash or a Vietnamese title."
+        },
+        {
+          "vi": "Chọn category để thu hẹp kết quả; xóa search/filter để hiện lại danh sách.",
+          "en": "Choose a category to narrow results; clear search/filters to show the full list."
+        },
+        {
+          "vi": "Dùng biểu tượng yêu thích trên mục được hỗ trợ để thêm/bỏ khỏi Favorites.",
+          "en": "Use the supported favorite control to add/remove a tool from Favorites."
+        },
+        {
+          "vi": "Nếu có Add shortcut, chọn và xác nhận với launcher Android. Mở shortcut vẫn vào form, không tự chạy mạng.",
+          "en": "If Add shortcut is available, select it and confirm with Android’s launcher. A shortcut opens the form without automatically running a network action."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Favorites/shortcut chỉ là điều hướng; không lưu lệnh hoặc token phê duyệt thao tác.",
+          "en": "Favorites/shortcuts provide navigation, not stored commands or network approvals."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Shortcut không xuất hiện: launcher có thể không hỗ trợ hoặc cần xác nhận. Tool mất sau đổi bản: kiểm tra chức năng bản cài thay vì dùng shortcut cũ.",
+          "en": "No shortcut: the launcher may not support it or needs confirmation. Missing tool after a build change: check installed capabilities rather than an old shortcut."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bỏ yêu thích trong app; xóa shortcut bằng launcher khi không cần. Việc đó không xóa profile/vault.",
+          "en": "Remove favorites in the app and shortcuts through the launcher. This does not delete profiles/vault data."
+        }
+      ],
+      "related": [
+        "overview",
+        "hosts-profiles"
+      ]
+    },
+    {
+      "id": "hosts-profiles",
+      "category": "shared",
+      "title": {
+        "vi": "Profile máy chủ và mở công cụ",
+        "en": "Host profiles and opening tools"
+      },
+      "purpose": {
+        "vi": "Lưu thông tin đích cục bộ và mở form đúng protocol mà không tự kết nối.",
+        "en": "Store local target metadata and open the right protocol form without auto-connecting."
+      },
+      "before": [
+        {
+          "vi": "Chuẩn bị tên gợi nhớ, đích/cổng và protocol của hệ thống bạn quản lý. Không dùng ghi chú profile để lưu mật khẩu.",
+          "en": "Prepare a label, destination/port and protocol for a managed host. Do not put passwords in profile notes."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Hosts; dùng Add để tạo profile hoặc mở profile hiện có để Edit.",
+          "en": "Open Hosts; use Add for a new profile or Edit an existing one."
+        },
+        {
+          "vi": "Nhập thông tin chung và các mục protocol cần dùng. Kiểm tra đích/cổng/options từng mục trước khi Lưu.",
+          "en": "Enter common metadata and required protocol entries. Check each destination/port/options before Save."
+        },
+        {
+          "vi": "Chọn Open ở protocol muốn dùng. Kiểm tra lại form; tải credential bằng vault nếu cần.",
+          "en": "Select Open for the desired protocol. Inspect the form and load credentials from the vault if needed."
+        },
+        {
+          "vi": "Thực hiện review/Connect riêng. Với xóa profile, xem danh sách liên quan trong confirmation rồi quyết định.",
+          "en": "Review/Connect separately. For deletion, inspect the confirmation’s related items before deciding."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Lưu/edit/open profile không thử kết nối. Thông tin “đã lưu credential/pin” không chứng minh server hiện truy cập được hoặc trust chưa thay đổi.",
+          "en": "Save/edit/open does not probe a host. A stored credential/pin indicator does not prove current connectivity or unchanged trust."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không lưu được: kiểm tra trường bắt buộc/port/protocol và lỗi validation. Sai đích sau mở: sửa profile hoặc form rồi duyệt lại.",
+          "en": "Cannot save: check required fields/port/protocol and validation errors. Wrong opened target: correct the profile/form and review again."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Xóa profile không thay đổi server và không nhất thiết xóa mọi credential dùng chung; đọc review trước khi xác nhận.",
+          "en": "Deleting a profile does not change the server or necessarily remove shared credentials; inspect the deletion review."
+        }
+      ],
+      "related": [
+        "vault",
+        "ssh-client",
+        "activity-export"
+      ]
+    },
+    {
+      "id": "vault",
+      "category": "shared",
+      "title": {
+        "vi": "Lưu, mở khóa và xóa bí mật",
+        "en": "Save, unlock and delete secrets"
+      },
+      "purpose": {
+        "vi": "Quản lý password, token và key set được mã hóa trên thiết bị.",
+        "en": "Manage passwords, tokens and key sets encrypted on the device."
+      },
+      "before": [
+        {
+          "vi": "Đặt PIN/password khóa màn hình Android. Chỉ nhập thông tin xác thực vào prompt hệ thống khi chính bạn khởi tạo thao tác.",
+          "en": "Set an Android screen-lock PIN/password. Authenticate only in a system prompt for an action you initiated."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Trong công cụ hỗ trợ, nhập credential rồi chọn thao tác Save được cung cấp. Kiểm tra mục và đích trước khi xác nhận.",
+          "en": "In a supported tool, enter a credential and use its Save action. Check record/target before confirming."
+        },
+        {
+          "vi": "Nhập PIN trên prompt Android; không nhập PIN vào trường password server. Cancel nghĩa là không được phép lưu/tải.",
+          "en": "Enter the PIN in Android’s prompt, never the server-password field. Cancel means no save/load authorization."
+        },
+        {
+          "vi": "Dùng Unlock/Load để tải credential đã lưu. Việc mở khóa không kết nối hoặc tự gửi request.",
+          "en": "Use Unlock/Load to retrieve a saved credential. Unlocking neither connects nor sends a request."
+        },
+        {
+          "vi": "Sau khi tải, xem lại form và chủ động bắt đầu phiên. Dùng Delete ở đúng mục để xóa secret cục bộ khi không cần.",
+          "en": "After loading, review the form and deliberately start the session. Delete the specific local secret when no longer needed."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Bí mật được bảo vệ bằng Android Keystore; cửa sổ mở khóa có hạn và bị khóa lại khi rời/ngắt lifecycle. Bản xuất mặc định không phải cách sao lưu mật khẩu.",
+          "en": "Secrets use Android Keystore protection; unlock windows are bounded and relock on lifecycle changes. Default exports are not password backups."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không có secure lock: dùng credential chỉ trong phiên nếu công cụ cho phép hoặc đặt khóa màn hình. Key invalidated/unreadable: không có khôi phục từ server nhà phát triển; chỉ xóa đúng dữ liệu sau khi hiểu mất mát.",
+          "en": "No secure lock: use session-only input where offered or configure a screen lock. Invalidated/unreadable key: there is no publisher-server recovery; delete affected data only after understanding the loss."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Xóa secret trong app không đổi password/token trên server hoặc khóa đã ghi vào thẻ. Thu hồi/đổi chúng ở hệ thống gốc nếu cần. Không chia sẻ ảnh prompt/secret.",
+          "en": "Deleting a secret does not change server passwords/tokens or keys written to a card. Rotate/revoke them at their origin if needed. Never share prompt/secret screenshots."
+        }
+      ],
+      "related": [
+        "settings",
+        "hosts-profiles",
+        "mifare-classic",
+        "host-diagnostics"
+      ]
+    },
+    {
+      "id": "activity-export",
+      "category": "shared",
+      "title": {
+        "vi": "Lịch sử hoạt động và xuất báo cáo",
+        "en": "Activity history and report export"
+      },
+      "purpose": {
+        "vi": "Xem metadata kết nối và xuất báo cáo có xem trước qua Android picker.",
+        "en": "Inspect connection metadata and export previewed reports with Android’s picker."
+      },
+      "before": [
+        {
+          "vi": "Activity không phải bản ghi mọi nội dung phiên. Có thể tắt lưu lịch sử hoặc chỉnh retention trong Settings.",
+          "en": "Activity is not a transcript of every session. Logging can be disabled and retention configured in Settings."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Activity, lọc theo thời gian/nhóm/trạng thái khi có và chọn một dòng để xem chi tiết.",
+          "en": "Open Activity, filter by available time/group/status controls and select a row for details."
+        },
+        {
+          "vi": "Đọc đích/phương thức, thời gian, duration và outcome. Phân biệt cancelled/partial/failed với completed.",
+          "en": "Read target/method, time, duration and outcome. Distinguish cancelled/partial/failed from completed."
+        },
+        {
+          "vi": "Để xuất, chọn báo cáo và JSON hoặc Text theo màn hình, xem preview cùng phạm vi dữ liệu trước khi tiếp tục.",
+          "en": "To export, choose the report and JSON/Text option shown, then inspect preview and scope before proceeding."
+        },
+        {
+          "vi": "Chọn nơi lưu trong Android document picker. Cancel picker không đồng nghĩa đã xuất. Kiểm tra file tại đích nếu app báo thành công.",
+          "en": "Choose a destination in Android’s document picker. Cancelling is not an export. Check the saved file when the app reports success."
+        },
+        {
+          "vi": "Dùng Clear history hoặc xóa được cung cấp, đọc confirmation trước khi chấp nhận.",
+          "en": "Use the provided Clear history/delete action and read its confirmation before accepting."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Report đã giảm dữ liệu nhưng vẫn có thể chứa địa chỉ/thời gian riêng tư. Saved observations là workflow riêng trong Host Diagnostics; không giả định có HTML/observation export.",
+          "en": "Reports minimize content but can still reveal private addresses/timestamps. Saved observations are a separate Host Diagnostics workflow; do not assume HTML/observation export exists."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không thấy dòng: kiểm tra logging/retention/filter; công cụ offline/NFC không tạo dòng kết nối như network tool.",
+          "en": "No rows: check logging/retention/filters; offline/NFC tools do not produce network activity rows."
+        },
+        {
+          "vi": "Write denied/partial: kiểm tra provider/dung lượng/quyền URI; không coi tệp một phần là báo cáo hoàn chỉnh.",
+          "en": "Write denied/partial: check provider, space and URI access; do not treat partial output as a complete report."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Tệp xuất nằm ngoài dữ liệu riêng app, có thể do provider đồng bộ theo cài đặt của bạn. Xóa lịch sử trong app không xóa bản đã xuất.",
+          "en": "Exports are outside app-private storage and may be synchronized by the selected provider. Clearing app history does not delete exported copies."
+        }
+      ],
+      "related": [
+        "host-diagnostics",
+        "settings",
+        "privacy-legal"
+      ]
+    },
+    {
+      "id": "settings",
+      "category": "shared",
+      "title": {
+        "vi": "Ngôn ngữ, offline và bảo vệ dữ liệu",
+        "en": "Language, offline and data protection"
+      },
+      "purpose": {
+        "vi": "Điều chỉnh giao diện, mạng và các thao tác xóa dữ liệu có chủ ý.",
+        "en": "Control language, network behavior and deliberate data deletion."
+      },
+      "before": [
+        {
+          "vi": "Chỉ dùng Reset all khi muốn xóa dữ liệu app thật sự. Đây không phải bước xử lý lỗi thông thường.",
+          "en": "Use Reset all only when you intend to erase app data. It is not a routine troubleshooting step."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Settings → Language; chọn System, English hoặc Tiếng Việt. Chuyển ngôn ngữ không được tự chạy lại thao tác mạng.",
+          "en": "Open Settings → Language; choose System, English or Vietnamese. Changing language does not authorize rerunning network actions."
+        },
+        {
+          "vi": "Bật Offline Mode để chặn thao tác mạng mới và dừng thao tác mạng đang hoạt động theo ứng dụng. Offline tools/NFC vẫn là chức năng cục bộ.",
+          "en": "Enable Offline Mode to block new network actions and stop active app network operations. Offline tools/NFC remain local functions."
+        },
+        {
+          "vi": "Xem lựa chọn screen protection và lịch sử/retention; chọn mức phù hợp dữ liệu đang xử lý.",
+          "en": "Review screen protection and history/retention choices appropriate to the data you handle."
+        },
+        {
+          "vi": "Muốn xóa history/hosts/vault, chọn đúng thao tác và đọc phạm vi confirmation. Reset all có phạm vi rộng hơn; Cancel nếu chưa chắc.",
+          "en": "For history/hosts/vault deletion, choose the specific action and inspect its scope. Reset all is broader; Cancel if uncertain."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Chế độ offline của app không đổi radio hoặc thay toàn bộ firewall điện thoại. Xóa dữ liệu cục bộ không hoàn tác lệnh remote, nội dung trên thẻ hoặc file đã xuất.",
+          "en": "App Offline Mode does not toggle radios or replace the phone firewall. Local deletion does not undo remote commands, card writes or exported files."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không chụp được màn hình: screen protection có thể đang bật; không vượt bảo vệ để lấy ảnh bí mật. Ngôn ngữ không như mong muốn: kiểm tra app setting và ngôn ngữ hệ thống.",
+          "en": "Screenshots blocked: screen protection may be active; do not bypass it for secret content. Unexpected language: check app and system language settings."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Đóng nội dung nhạy cảm trước khi chuyển nền/chia sẻ điện thoại. Không reset app chỉ để vượt lỗi khóa/cài đặt mà chưa bảo toàn dữ liệu.",
+          "en": "Close sensitive content before backgrounding/sharing the phone. Do not reset merely to bypass lock/settings errors without preserving intended data."
+        }
+      ],
+      "related": [
+        "vault",
+        "activity-export",
+        "privacy-legal"
+      ]
+    },
+    {
+      "id": "privacy-legal",
+      "category": "shared",
+      "title": {
+        "vi": "Quyền riêng tư, phương thức mạng và license",
+        "en": "Privacy, network methods and licenses"
+      },
+      "purpose": {
+        "vi": "Đọc chính sách offline, giới hạn kết nối và giấy phép thư viện.",
+        "en": "Read offline policy, network boundaries and library licenses."
+      },
+      "before": [
+        {
+          "vi": "Chính sách tích hợp có thể đọc mà không mở website. Website hướng dẫn là lượt truy cập trình duyệt riêng.",
+          "en": "Bundled policy can be read without opening a website. The hosted guide is a separate browser visit."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Settings và chọn Privacy/Network transparency.",
+          "en": "Open Settings and select Privacy/Network transparency."
+        },
+        {
+          "vi": "Đọc lưu trữ/credential, đích mạng, permission, retention, xóa dữ liệu và các chế độ plaintext/VPN/NFC tương ứng bản cài.",
+          "en": "Read storage/credentials, network destinations, permissions, retention, deletion and plaintext/VPN/NFC modes applicable to your build."
+        },
+        {
+          "vi": "Mở Legal/Licenses để xem thư viện và thông báo được đóng gói.",
+          "en": "Open Legal/Licenses for bundled library notices."
+        },
+        {
+          "vi": "Khi cần chính sách public, mở link website được cung cấp; dùng mục lục guide này để đọc từng công cụ.",
+          "en": "For public policy, open the provided website link; use this manual’s contents for tool instructions."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Không có tài khoản/backend nhà phát triển để nhận dữ liệu công cụ. Tuy nhiên server bạn chủ động kết nối nhận dữ liệu protocol, và website có hoạt động hosting riêng theo chính sách public.",
+          "en": "There is no publisher account/backend receiving tool data. Servers you deliberately contact still receive protocol data, and the website has separate hosting behavior described in its policy."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Không mở được website: kiểm tra browser/mạng, đọc policy tích hợp khi offline. Nếu bản cài khác guide, đối chiếu version và hỏi hỗ trợ mà không gửi secret.",
+          "en": "Website unavailable: check browser/network and use bundled policy offline. If build and guide differ, check version and contact support without sending secrets."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Trước khi gửi hỗ trợ, loại password/token/UID/card dump/địa chỉ private khỏi nội dung.",
+          "en": "Before contacting support, remove passwords/tokens/UIDs/card dumps/private addresses from your message."
+        }
+      ],
+      "related": [
+        "overview",
+        "settings",
+        "vault"
+      ]
+    }
+  ]
+}
