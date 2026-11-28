@@ -35,12 +35,13 @@ def paragraphs(items):
 def bullets(items):
     return '<ul>'+''.join(f'<li>{e(item)}</li>' for item in items)+'</ul>'
 
-def website_disclosure(lang):
+def website_disclosure(lang, app=None):
     sources = ''.join(
         f'<li><a href="{e(source["url"])}">{e(source["title_" + lang])}</a></li>'
         for source in config['website_sources']
     )
-    return paragraphs(config['website_' + lang]) + '<ul>' + sources + '</ul>'
+    text = (app or {}).get('website_' + lang, config['website_' + lang])
+    return paragraphs(text) + '<ul>' + sources + '</ul>'
 
 publisher = config['publisher']
 contact = config['contact_email']
@@ -50,8 +51,9 @@ for app in config['apps']:
     slug = app['slug']
     assert slug.replace('-', '').isalnum() and slug == slug.lower(), 'Invalid app slug'
     cards.append(f'''<article class="app-card"><div><span class="tag">Android</span></div><div><h3>{e(app['name'])}</h3><p>{localized(app['subtitle_vi'], app['subtitle_en'])}</p></div><a class="app-link" href="apps/{e(slug)}.html">{localized('Xem chính sách →','View privacy policy →')}</a></article>''')
+    app_date = app.get('effective_date', date)  # app-scoped date; other apps and the home page keep the global one
     body = header('../', f"Chính sách quyền riêng tư – {app['name']}", f"Privacy Policy – {app['name']}")
-    body += f'''<main class="wrap policy"><div class="hero"><div class="eyebrow">{localized('Chính sách ứng dụng','App-specific privacy policy')}</div><h1>{localized('Chính sách quyền riêng tư','Privacy Policy')}</h1><p class="lead">{e(app['name'])}</p><p class="meta">{localized('Ngày hiệu lực','Effective date')}: {e(date)} · {localized('Nhà phát triển','Developer')}: {e(publisher)}</p></div>'''
+    body += f'''<main class="wrap policy"><div class="hero"><div class="eyebrow">{localized('Chính sách ứng dụng','App-specific privacy policy')}</div><h1>{localized('Chính sách quyền riêng tư','Privacy Policy')}</h1><p class="lead">{e(app['name'])}</p><p class="meta">{localized('Ngày hiệu lực','Effective date')}: {e(app_date)} · {localized('Nhà phát triển','Developer')}: {e(publisher)}</p></div>'''
     body += section('1. Giới thiệu','1. Introduction',paragraph(app['summary_vi'])+paragraph(f"Chính sách này áp dụng riêng cho ứng dụng {app['name']} (mã gói: {app['package_id']}), do {publisher} phát hành."),paragraph(app['summary_en'])+paragraph(f"This policy applies specifically to {app['name']} (package: {app['package_id']}), published by {publisher}."))
     body += section('2. Dữ liệu được truy cập','2. Data accessed',bullets(app['data_access_vi']),bullets(app['data_access_en']))
     body += section('3. Mục đích sử dụng','3. Purposes of use',bullets(app['purposes_vi']),bullets(app['purposes_en']))
@@ -62,7 +64,7 @@ for app in config['apps']:
     body += section('8. Bảo mật','8. Security',paragraphs(app['security_vi']),paragraphs(app['security_en']))
     body += section('9. Trẻ em','9. Children',paragraphs(app['children_vi']),paragraphs(app['children_en']))
     body += section('10. Quyền và yêu cầu của người dùng','10. User rights and requests',paragraphs(app['rights_vi']),paragraphs(app['rights_en']))
-    body += section('11. Website chính sách và GitHub Pages','11. Policy website and GitHub Pages',website_disclosure('vi'),website_disclosure('en'))
+    body += section('11. Website chính sách và GitHub Pages','11. Policy website and GitHub Pages',website_disclosure('vi', app),website_disclosure('en', app))
     body += section('12. Thay đổi chính sách','12. Policy updates',paragraph('Chính sách có thể được cập nhật để phản ánh các thay đổi trong ứng dụng hoặc cách xử lý dữ liệu. Phiên bản mới được công bố tại trang này và ngày hiệu lực sẽ được điều chỉnh khi có thay đổi.'),paragraph('We may update this policy to reflect changes to the app or its data practices. The updated version will be published on this page, with a revised effective date when changes are made.'))
     email_link = f'<p>Email: <a href="mailto:{e(contact)}">{e(contact)}</a></p>'
     body += section('13. Liên hệ','13. Contact',paragraph(f'Nhà phát triển: {publisher}') + email_link,paragraph(f'Developer: {publisher}') + email_link)

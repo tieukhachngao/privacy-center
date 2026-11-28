@@ -133,6 +133,126 @@
         "You choose which PDFs to import, can delete documents from the library, and can clear all app data through Android settings as described in section 6. You can manage notification permissions and the TTS engine in your device settings.",
         "For data questions or requests to access, correct, or delete information you sent through support email, use the address in the Contact section. The developer does not receive a copy of your library from the app and cannot remotely access or delete data stored only on your device."
       ]
+    },
+    {
+      "slug": "sysadmin-toolkit",
+      "name": "SysAdmin Toolkit",
+      "effective_date": "2026-11-28",
+      "subtitle_vi": "Bộ công cụ chẩn đoán mạng và quản trị hệ thống chạy trên Android",
+      "subtitle_en": "Network diagnostics and system administration toolkit for Android",
+      "package_id": "com.sysadmintoolkit",
+      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán mạng và hệ thống mà bạn được phép quản trị: tính toán mạng con, mã hóa/băm, định dạng dữ liệu, kiểm tra TCP, DNS, TLS, HTTP(S), ping ICMP, đồng bộ giờ SNTP, Wake-on-LAN, chẩn đoán máy chủ và danh sách tên máy nội bộ. Ứng dụng không cần tài khoản, không có máy chủ của nhà phát triển và chỉ kết nối mạng khi bạn chủ động bắt đầu một thao tác.",
+      "summary_en": "SysAdmin Toolkit helps you diagnose networks and systems you are authorized to administer: subnet calculation, hashing/encoding, data formatting, TCP, DNS, TLS and HTTP(S) checks, ICMP ping, SNTP time checks, Wake-on-LAN, host diagnostics and a local list of internal host names. It needs no account, has no developer-operated server and uses the network only when you deliberately start an action.",
+      "data_access_vi": [
+        "Thông tin bạn nhập vào công cụ: địa chỉ IP, tên miền, cổng, đường dẫn, văn bản, tệp nhật ký, chứng chỉ hoặc JSON/XML để xử lý trên thiết bị.",
+        "Hồ sơ máy chủ bạn lưu trong Hosts (tên, địa chỉ, cổng, tên người dùng, thẻ) và danh sách tên máy nội bộ, tuyến định tuyến bạn tự tạo.",
+        "Mật khẩu/token HTTP Basic/Bearer chỉ khi bạn bấm Lưu; được mã hóa bằng Android Keystore.",
+        "Kết quả chẩn đoán máy chủ chỉ khi bạn bấm Lưu quan sát; được mã hóa bằng Android Keystore.",
+        "Thông tin mạng cục bộ của thiết bị (giao diện, địa chỉ, tuyến, DNS đã cấu hình) chỉ khi bạn bấm Làm mới trong công cụ Network Interface Inspector.",
+        "Tệp bạn tự chọn qua trình chọn tài liệu của Android để đọc hoặc để lưu báo cáo."
+      ],
+      "data_access_en": [
+        "What you enter into a tool: IP addresses, domain names, ports, paths, text, log files, certificates or JSON/XML, processed on the device.",
+        "Host profiles you save in Hosts (name, address, port, username, tags) and the internal host-name list and routes you create.",
+        "HTTP Basic/Bearer passwords or tokens only when you press Save; encrypted with Android Keystore.",
+        "Host Diagnostics results only when you press Save observation; encrypted with Android Keystore.",
+        "The device's local network information (interfaces, addresses, routes, configured DNS) only when you press Refresh in Network Interface Inspector.",
+        "Files you pick yourself through the Android document picker, to read or to save a report."
+      ],
+      "purposes_vi": [
+        "Thực hiện đúng thao tác chẩn đoán hoặc tính toán bạn yêu cầu và hiển thị kết quả.",
+        "Lưu hồ sơ, tên máy nội bộ, mục yêu thích và cài đặt để bạn dùng lại.",
+        "Ghi lịch sử kết nối dạng siêu dữ liệu (công cụ, thời gian, kết quả) để bạn xem lại; có thể tắt.",
+        "So sánh hai lần chẩn đoán đã lưu (trước/sau một thay đổi)."
+      ],
+      "purposes_en": [
+        "Run exactly the diagnostic or calculation you request and show its result.",
+        "Keep profiles, internal host names, favorites and settings for reuse.",
+        "Record connection history as metadata (tool, time, outcome) for you to review; it can be turned off.",
+        "Compare two saved diagnostic runs (before/after a change)."
+      ],
+      "processing_vi": [
+        "Mọi tính toán, định dạng, băm và phân tích nhật ký diễn ra trên thiết bị. Các công cụ ngoại tuyến không dùng mạng.",
+        "Công cụ mạng chỉ gửi dữ liệu sau khi bạn xem lại và bấm Bắt đầu/Kết nối, và chỉ tới đích bạn nhập (ví dụ máy chủ, cổng, URL, máy chủ thời gian, địa chỉ broadcast Wake-on-LAN). Đích đó nhận dữ liệu giao thức cần thiết cho thao tác. HTTP thường (không TLS) chỉ được dùng khi bạn xác nhận riêng và không được mã hóa.",
+        "Tra cứu tên miền dùng bộ phân giải DNS của Android. Android, VPN, nhà mạng và hạ tầng mạng có thể xử lý lưu lượng độc lập với ứng dụng. Ứng dụng không gửi bất kỳ dữ liệu nào cho nhà phát triển và không tự kiểm tra cập nhật."
+      ],
+      "processing_en": [
+        "All calculation, formatting, hashing and log parsing happens on the device. Offline tools do not use the network.",
+        "Network tools send data only after you review and press Start/Connect, and only to the destination you entered (for example a server, port, URL, time server or Wake-on-LAN broadcast address). That destination receives the protocol data needed for the action. Plain HTTP (without TLS) is used only after a separate confirmation and is not encrypted.",
+        "Name lookups use Android's DNS resolver. Android, VPNs, carriers and network infrastructure can process traffic independently of the app. The app sends no data to the developer and performs no automatic update check."
+      ],
+      "sharing_vi": [
+        "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi, báo lỗi từ xa hay cấu hình từ xa; không bán dữ liệu.",
+        "Nhà phát triển không nhận dữ liệu công cụ, hồ sơ, lịch sử hay mật khẩu của bạn.",
+        "Máy chủ bạn chọn kết nối tới và nhà cung cấp tài liệu bạn chọn để lưu báo cáo hoạt động độc lập theo chính sách riêng của họ.",
+        "Báo cáo hoạt động JSON luôn ẩn địa chỉ đích và không chứa mật khẩu hay nội dung phiên."
+      ],
+      "sharing_en": [
+        "The app includes no advertising, behavioral analytics, remote crash-reporting or remote-configuration SDK and does not sell data.",
+        "The developer does not receive your tool data, profiles, history or passwords.",
+        "Servers you choose to contact and document providers you choose for saving reports operate independently under their own policies.",
+        "Activity JSON reports always hide peer addresses and never contain passwords or session content."
+      ],
+      "storage_vi": [
+        "Hồ sơ, tên máy nội bộ, tuyến, cài đặt và lịch sử kết nối được lưu trong vùng lưu trữ riêng của ứng dụng trên thiết bị.",
+        "Lịch sử kết nối mặc định được giữ 7 ngày; bạn có thể đổi thời hạn, tắt ghi mới hoặc xóa lịch sử trong ứng dụng.",
+        "Mật khẩu/token đã lưu và quan sát chẩn đoán đã lưu được giữ cho đến khi bạn xóa từng mục trong công cụ tương ứng, hoặc đặt lại/gỡ ứng dụng.",
+        "Cài đặt > Đặt lại yêu cầu Android xóa toàn bộ dữ liệu riêng của ứng dụng. Gỡ cài đặt cũng xóa dữ liệu này.",
+        "Tệp bạn đã xuất ra nơi khác không bị ứng dụng xóa."
+      ],
+      "storage_en": [
+        "Profiles, internal host names, routes, settings and connection history are stored in the app's private storage on the device.",
+        "Connection history is kept for 7 days by default; you can change the period, stop new recording or clear history in the app.",
+        "Saved passwords/tokens and saved diagnostic observations remain until you delete each item in its tool, or reset/uninstall the app.",
+        "Settings > Reset asks Android to remove all app-private data. Uninstalling also removes it.",
+        "Files you exported elsewhere are not removed by the app."
+      ],
+      "permissions_vi": [
+        "Internet: chỉ cho các công cụ mạng bạn chủ động chạy.",
+        "Mạng cục bộ (Android 17/API 37 trở lên): chỉ được yêu cầu khi bạn chạy thao tác tới địa chỉ trong mạng LAN; cấp quyền không tự khởi động thao tác nào.",
+        "Trạng thái mạng: đọc thông tin mạng cục bộ khi bạn bấm Làm mới và theo dõi tuyến mặc định trong lúc kế hoạch kiểm tra đang chạy; không quét mạng.",
+        "Ứng dụng không yêu cầu quyền vị trí, danh bạ, camera, micro, NFC, thông báo hoặc quyền đọc toàn bộ bộ nhớ."
+      ],
+      "permissions_en": [
+        "Internet: only for network tools you deliberately run.",
+        "Local network (Android 17/API 37 and later): requested only when you run an action to a LAN address; granting it never starts an action.",
+        "Network state: reads local network information when you press Refresh and observes the default route while a reviewed check plan runs; no scanning.",
+        "The app does not request location, contacts, camera, microphone, NFC, notification or broad storage permissions."
+      ],
+      "security_vi": [
+        "Mật khẩu/token và quan sát đã lưu được mã hóa AES-GCM bằng khóa Android Keystore, cần khóa màn hình an toàn và xác thực thiết bị gần đây; chúng được loại khỏi sao lưu và chuyển thiết bị.",
+        "Ứng dụng tắt sao lưu Android cho dữ liệu riêng. Kiểm tra TLS xác minh danh tính máy chủ bằng kho tin cậy của hệ thống và không tự tải URL thu hồi/cấp phát để sửa lỗi tin cậy."
+      ],
+      "security_en": [
+        "Saved passwords/tokens and observations are encrypted with AES-GCM using an Android Keystore key that requires a secure screen lock and recent device authentication; they are excluded from backup and device transfer.",
+        "The app disables Android backup of its private data. TLS checks verify server identity with the system trust store and never fetch issuer or revocation URLs to repair trust."
+      ],
+      "children_vi": [
+        "Ứng dụng dành cho quản trị viên hệ thống, không hướng tới trẻ em, không yêu cầu khai báo tuổi và không tạo tài khoản.",
+        "Ứng dụng không thu thập dữ liệu cá nhân cho nhà phát triển ở bất kỳ độ tuổi nào."
+      ],
+      "children_en": [
+        "The app is intended for system administrators, is not directed at children, asks for no age information and creates no accounts.",
+        "The app collects no personal data for the developer from users of any age."
+      ],
+      "rights_vi": [
+        "Bạn quyết định dữ liệu nào được nhập, lưu hoặc xuất, và có thể xóa hồ sơ, lịch sử, mật khẩu đã lưu và quan sát đã lưu trong ứng dụng hoặc xóa toàn bộ dữ liệu như mô tả ở mục 6.",
+        "Vì nhà phát triển không nhận dữ liệu của bạn, các yêu cầu truy cập hoặc xóa được thực hiện trực tiếp trên thiết bị. Câu hỏi về quyền riêng tư có thể gửi tới email ở mục 13."
+      ],
+      "rights_en": [
+        "You decide what is entered, saved or exported, and can delete profiles, history, saved passwords and saved observations in the app or remove all data as described in section 6.",
+        "Because the developer receives none of your data, access or deletion requests are fulfilled directly on the device. Privacy questions can be sent to the email in section 13."
+      ],
+      "website_vi": [
+        "Trang chính sách này là website tĩnh. Chúng tôi không thêm quảng cáo, công cụ phân tích, biểu mẫu hoặc mã theo dõi vào website.",
+        "Website lưu lựa chọn ngôn ngữ Việt/Anh trong bộ nhớ phiên của trình duyệt (sessionStorage) để duy trì ngôn ngữ khi bạn chuyển trang. Thông tin này không được mã website gửi cho nhà phát triển.",
+        "Khi trang được lưu trữ trên GitHub Pages, GitHub ghi nhận và lưu địa chỉ IP của khách truy cập vì mục đích bảo mật. Việc xử lý thông tin truy cập website của GitHub tuân theo chính sách của GitHub; đây là hoạt động riêng với ứng dụng SysAdmin Toolkit."
+      ],
+      "website_en": [
+        "This policy is a static website. We do not add advertising, analytics tools, forms, or tracking scripts to the website.",
+        "The website stores your Vietnamese/English language choice in your browser's session storage (sessionStorage) to keep the language consistent between pages. The website code does not send this preference to the developer.",
+        "When the site is hosted on GitHub Pages, GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles website visit information under its own privacy policy; this is separate from the SysAdmin Toolkit app."
+      ]
     }
   ]
 }
