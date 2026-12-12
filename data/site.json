@@ -137,12 +137,12 @@
     {
       "slug": "sysadmin-toolkit",
       "name": "SysAdmin Toolkit",
-      "effective_date": "2026-11-28",
+      "effective_date": "2026-12-12",
       "subtitle_vi": "Bộ công cụ chẩn đoán mạng và quản trị hệ thống chạy trên Android",
       "subtitle_en": "Network diagnostics and system administration toolkit for Android",
       "package_id": "com.sysadmintoolkit",
-      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán và quản trị mạng, hệ thống mà bạn được phép quản lý: tính toán mạng con, mã hóa/băm, định dạng dữ liệu, kiểm tra TCP, DNS, TLS, HTTP(S), ping ICMP, đồng bộ giờ SNTP, Wake-on-LAN, chẩn đoán máy chủ, danh sách tên máy nội bộ kèm VPN chỉ-DNS toàn máy tùy chọn, các client từ xa (SSH, SFTP, Telnet, FTP/FTPS, SMB, VNC, RDP) và công cụ thẻ NFC MIFARE Classic. Ứng dụng không cần tài khoản, không có máy chủ của nhà phát triển và chỉ kết nối mạng khi bạn chủ động bắt đầu một thao tác.",
-      "summary_en": "SysAdmin Toolkit helps you diagnose and administer networks and systems you are authorized to manage: subnet calculation, hashing/encoding, data formatting, TCP, DNS, TLS and HTTP(S) checks, ICMP ping, SNTP time checks, Wake-on-LAN, host diagnostics, a local list of internal host names with an optional whole-phone DNS-only VPN, remote clients (SSH, SFTP, Telnet, FTP/FTPS, SMB, VNC, RDP) and a MIFARE Classic NFC card tool. It needs no account, has no developer-operated server and uses the network only when you deliberately start an action.",
+      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán và quản trị mạng, hệ thống mà bạn được phép quản lý: tính toán mạng con, mã hóa/băm, định dạng dữ liệu, kiểm tra TCP, DNS, TLS, HTTP(S), ping ICMP, đồng bộ giờ SNTP, Wake-on-LAN, khảo sát Wi-Fi và lập kế hoạch kênh, chẩn đoán máy chủ, danh sách tên máy nội bộ kèm VPN chỉ-DNS toàn máy tùy chọn, các client từ xa (SSH, SFTP, Telnet, FTP/FTPS, SMB, VNC, RDP) và công cụ thẻ NFC MIFARE Classic. Ứng dụng không cần tài khoản, không có máy chủ của nhà phát triển và chỉ kết nối mạng khi bạn chủ động bắt đầu một thao tác.",
+      "summary_en": "SysAdmin Toolkit helps you diagnose and administer networks and systems you are authorized to manage: subnet calculation, hashing/encoding, data formatting, TCP, DNS, TLS and HTTP(S) checks, ICMP ping, SNTP time checks, Wake-on-LAN, Wi-Fi survey and channel planning, host diagnostics, a local list of internal host names with an optional whole-phone DNS-only VPN, remote clients (SSH, SFTP, Telnet, FTP/FTPS, SMB, VNC, RDP) and a MIFARE Classic NFC card tool. It needs no account, has no developer-operated server and uses the network only when you deliberately start an action.",
       "data_access_vi": [
         "Thông tin bạn nhập vào công cụ: địa chỉ IP, tên miền, cổng, đường dẫn, văn bản, tệp nhật ký, chứng chỉ hoặc JSON/XML để xử lý trên thiết bị.",
         "Hồ sơ máy chủ bạn lưu trong Hosts (tên, địa chỉ, cổng, tên người dùng, thẻ) và danh sách tên máy nội bộ, tuyến định tuyến bạn tự tạo.",
@@ -151,6 +151,7 @@
         "Kết quả chẩn đoán máy chủ chỉ khi bạn bấm Lưu quan sát; được mã hóa bằng Android Keystore.",
         "Nội dung và UID thẻ MIFARE Classic chỉ trong lúc công cụ thẻ đang mở và bạn đặt thẻ vào điện thoại; bộ khóa bạn lưu được mã hóa bằng Android Keystore.",
         "Thông tin mạng cục bộ của thiết bị (giao diện, địa chỉ, tuyến, DNS đã cấu hình) chỉ khi bạn bấm Làm mới trong công cụ Network Interface Inspector.",
+        "Danh sách điểm phát Wi-Fi xung quanh (tên mạng, BSSID, kênh, độ rộng kênh, mức tín hiệu) và kết nối Wi-Fi hiện tại chỉ khi bạn xem lại và bấm Bắt đầu quét trong công cụ Wi-Fi Survey; chỉ nằm trong bộ nhớ và bị xóa khi bạn rời công cụ.",
         "Tệp bạn tự chọn qua trình chọn tài liệu của Android để đọc hoặc để lưu báo cáo."
       ],
       "data_access_en": [
@@ -161,6 +162,7 @@
         "Host Diagnostics results only when you press Save observation; encrypted with Android Keystore.",
         "MIFARE Classic card contents and UID only while the card tool is open and you hold your card to the phone; key sets you save are encrypted with Android Keystore.",
         "The device's local network information (interfaces, addresses, routes, configured DNS) only when you press Refresh in Network Interface Inspector.",
+        "The list of nearby Wi-Fi access points (network name, BSSID, channel, channel width, signal level) and the current Wi-Fi connection only when you review and press Start scan in Wi-Fi Survey; kept in memory only and cleared when you leave the tool.",
         "Files you pick yourself through the Android document picker, to read or to save a report."
       ],
       "purposes_vi": [
@@ -182,14 +184,16 @@
         "Công cụ mạng và client từ xa chỉ gửi dữ liệu sau khi bạn xem lại và bấm Bắt đầu/Gửi/Kết nối, và chỉ tới đích bạn nhập (ví dụ máy chủ, cổng, URL, máy chủ thời gian, địa chỉ broadcast Wake-on-LAN). Đích đó nhận thông tin xác thực và dữ liệu giao thức cần thiết cho thao tác. Telnet, FTP, VNC trực tiếp và HTTP thường (không TLS) chỉ được dùng khi bạn xác nhận riêng và không được mã hóa; chúng không bao giờ tự thay thế khi kết nối an toàn thất bại.",
         "Chỉ khi bạn bật Toàn máy (Global) trong Local Hosts, xem lại và chấp nhận yêu cầu VPN của Android, ứng dụng mới chạy VPN chỉ-DNS trên thiết bị: tên trong danh sách của bạn được trả lời ngay trên điện thoại, mọi truy vấn DNS khác được chuyển nguyên vẹn qua UDP 53 tới máy chủ DNS bạn đã xác nhận, không có lưu lượng nào khác đi vào tunnel và truy vấn không được lưu hay ghi log. VPN dừng khi bạn bấm Dừng, bật Chế độ ngoại tuyến, bật VPN khác hoặc tắt trong cài đặt Android, và không bao giờ tự khởi động.",
         "Tra cứu tên miền dùng bộ phân giải DNS của Android. Android, VPN, nhà mạng và hạ tầng mạng có thể xử lý lưu lượng độc lập với ứng dụng. Ứng dụng không gửi bất kỳ dữ liệu nào cho nhà phát triển và không tự kiểm tra cập nhật.",
-        "Truy cập thẻ NFC là sóng vô tuyến tầm ngắn giữa điện thoại và thẻ của bạn, không phải thao tác mạng; dữ liệu thẻ chỉ rời thiết bị qua thao tác xuất dump do bạn bắt đầu."
+        "Truy cập thẻ NFC là sóng vô tuyến tầm ngắn giữa điện thoại và thẻ của bạn, không phải thao tác mạng; dữ liệu thẻ chỉ rời thiết bị qua thao tác xuất dump do bạn bắt đầu.",
+        "Khảo sát Wi-Fi: Android thực hiện việc quét sóng (có thể phát yêu cầu dò) mỗi lần bạn bấm Bắt đầu; phân tích kênh diễn ra trên thiết bị. Ứng dụng không kết nối hay đổi mạng Wi-Fi, không hỏi mật khẩu Wi-Fi, không đổi cài đặt router và không gửi kết quả quét đi đâu."
       ],
       "processing_en": [
         "All calculation, formatting, hashing and log parsing happens on the device. Offline tools do not use the network.",
         "Network tools and remote clients send data only after you review and press Start/Send/Connect, and only to the destination you entered (for example a server, port, URL, time server or Wake-on-LAN broadcast address). That destination receives the credential and protocol data needed for the action. Telnet, FTP, direct VNC and plain HTTP (without TLS) are used only after a separate confirmation and are not encrypted; they are never a fallback after a secure connection fails.",
         "Only when you turn on Whole phone (Global) in Local Hosts, review it and accept Android's VPN request, the app runs a DNS-only VPN on the device: names on your list are answered on the phone, all other DNS questions are forwarded unchanged over UDP 53 to the DNS server you confirmed, no other traffic enters the tunnel, and queries are not saved or logged. It stops when you tap Stop, enable Offline Mode, start another VPN or turn it off in Android settings, and never starts by itself.",
         "Name lookups use Android's DNS resolver. Android, VPNs, carriers and network infrastructure can process traffic independently of the app. The app sends no data to the developer and performs no automatic update check.",
-        "NFC card access is short-range radio between the phone and your card, not a network operation; card data leaves the device only through a dump export you start."
+        "NFC card access is short-range radio between the phone and your card, not a network operation; card data leaves the device only through a dump export you start.",
+        "Wi-Fi survey: Android performs the radio scan (and may transmit probe requests) each time you press Start; channel analysis runs on the device. The app does not join or change Wi-Fi networks, ask for Wi-Fi passwords, change router settings or send scan results anywhere."
       ],
       "sharing_vi": [
         "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi, báo lỗi từ xa hay cấu hình từ xa; không bán dữ liệu.",
@@ -225,7 +229,8 @@
         "Trạng thái mạng: đọc thông tin mạng cục bộ khi bạn bấm Làm mới và theo dõi tuyến mặc định trong lúc kế hoạch kiểm tra đang chạy; không quét mạng.",
         "NFC (tùy chọn): chỉ dùng khi bạn bật công cụ thẻ MIFARE Classic.",
         "Dịch vụ nền trước và thông báo: chỉ dùng trong lúc VPN DNS Local Hosts toàn máy do bạn bật đang chạy, để cho biết VPN đang hoạt động và để bạn dừng nó.",
-        "Ứng dụng không yêu cầu quyền vị trí, danh bạ, camera, micro hoặc quyền đọc toàn bộ bộ nhớ."
+        "Vị trí chính xác (và vị trí gần đúng đi kèm), trạng thái Wi-Fi và đổi trạng thái Wi-Fi: chỉ dùng cho công cụ Wi-Fi Survey, vì Android chỉ trả kết quả quét Wi-Fi cho ứng dụng có quyền vị trí chính xác. Quyền được hỏi trong công cụ; ứng dụng không đọc tọa độ GPS, không theo dõi vị trí và không dùng vị trí ở chế độ nền. Từ chối quyền chỉ ảnh hưởng tới công cụ này.",
+        "Ứng dụng không yêu cầu quyền vị trí nền, danh bạ, camera, micro hoặc quyền đọc toàn bộ bộ nhớ."
       ],
       "permissions_en": [
         "Internet: only for network tools you deliberately run.",
@@ -233,7 +238,8 @@
         "Network state: reads local network information when you press Refresh and observes the default route while a reviewed check plan runs; no scanning.",
         "NFC (optional): used only while you arm the MIFARE Classic card tool.",
         "Foreground service and notifications: used only while the whole-phone Local DNS VPN you started is running, to show that it is active and let you stop it.",
-        "The app does not request location, contacts, camera, microphone or broad storage permissions."
+        "Precise location (with the accompanying approximate location), Wi-Fi state and change Wi-Fi state: used only by Wi-Fi Survey, because Android returns Wi-Fi scan results only to apps with precise location permission. It is requested inside the tool; the app never reads GPS coordinates, tracks your location or uses location in the background. Denying it affects only this tool.",
+        "The app does not request background location, contacts, camera, microphone or broad storage permissions."
       ],
       "security_vi": [
         "Mật khẩu/token, bộ khóa MIFARE và quan sát đã lưu được mã hóa AES-GCM bằng khóa Android Keystore, cần khóa màn hình an toàn và xác thực thiết bị gần đây; chúng được loại khỏi sao lưu và chuyển thiết bị.",

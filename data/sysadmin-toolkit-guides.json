@@ -1,6 +1,6 @@
 {
-  "edition": "1.0.0",
-  "updated": "2026-11-28",
+  "edition": "1.0.1",
+  "updated": "2026-12-12",
   "scope": "full",
   "categories": {
     "shared": {
@@ -1760,6 +1760,173 @@
           "alt": "Màn hình Chẩn đoán máy chủ trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
           "width": 1080,
           "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "wifi-survey-channel-planner",
+      "category": "network",
+      "title": {
+        "vi": "Khảo sát Wi-Fi và chọn kênh",
+        "en": "Wi-Fi Survey & Channel Planner"
+      },
+      "purpose": {
+        "vi": "Quét các điểm phát Wi-Fi xung quanh khi bạn bấm Bắt đầu, xem kênh nào đang đông và nhận gợi ý giữ hay đổi kênh cho router của bạn.",
+        "en": "Scan nearby Wi-Fi access points when you press Start, see which channels are crowded and get a keep-or-change suggestion for your own router."
+      },
+      "before": [
+        {
+          "vi": "Chỉ khảo sát mạng bạn sở hữu hoặc được phép quản trị. Kết nối điện thoại vào mạng Wi-Fi đó và tắt Chế độ offline.",
+          "en": "Survey only networks you own or are authorized to administer. Connect the phone to that Wi-Fi network and turn off Offline Mode."
+        },
+        {
+          "vi": "Bật Wi-Fi và Vị trí (Location) của điện thoại. Android chỉ trả kết quả quét Wi-Fi khi Vị trí đang bật và ứng dụng có quyền vị trí chính xác; ứng dụng không đọc tọa độ GPS và không chạy nền.",
+          "en": "Turn on the phone’s Wi-Fi and Location. Android returns Wi-Fi scan results only while Location is on and the app holds precise location permission; the app reads no GPS coordinates and never runs in the background."
+        },
+        {
+          "vi": "Đứng tại chỗ đang bị chậm hoặc rớt mạng; đó là điểm đo.",
+          "en": "Stand where the connection is slow or drops; that is your measurement point."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Wi-Fi Survey & Channel Planner từ danh sách công cụ hoặc ô tìm kiếm. Mở công cụ không quét và không đọc gì.",
+          "en": "Open Wi-Fi Survey & Channel Planner from the tool list or search. Opening the tool scans and reads nothing."
+        },
+        {
+          "vi": "Nếu thấy thẻ yêu cầu (Wi-Fi tắt, Vị trí tắt, chưa có quyền, chỉ có vị trí gần đúng), bấm nút trên thẻ để mở đúng màn hình cài đặt. Chọn Yêu cầu quyền và chọn Vị trí chính xác trong hộp thoại của Android. Cấp quyền không tự bắt đầu quét.",
+          "en": "If a prerequisite card appears (Wi-Fi off, Location off, no permission, approximate location only), use its button to open the right settings screen. Choose Request permission and pick Precise location in Android’s dialog. Granting permission does not start a scan."
+        },
+        {
+          "vi": "Ở tab Khảo sát, nhập tên điểm đo (ví dụ Phòng họp / P01). Có thể bấm Kiểm tra kết nối hiện tại để xem SSID, kênh, độ rộng và tín hiệu của mạng đang kết nối.",
+          "en": "On the Survey tab, enter a measurement point name (for example Meeting room / P01). Optionally tap Check current connection to see the connected SSID, channel, width and signal."
+        },
+        {
+          "vi": "Bấm Xem lại lần quét. Đọc phương thức, thời gian chờ và giới hạn quét, đánh dấu ô xác nhận bạn được phép khảo sát mạng này rồi bấm Bắt đầu quét. Bấm Dừng nếu muốn hủy.",
+          "en": "Tap Review scan. Read the method, wait time and scan limit, tick the box confirming you are authorized to survey this network, then tap Start scan. Tap Stop to cancel."
+        },
+        {
+          "vi": "Xem biểu đồ kênh và bảng điểm phát. Mạng bạn đang kết nối luôn nằm đầu danh sách; dùng tìm kiếm hoặc Hiện tất cả để xem các hàng khác.",
+          "en": "Read the channel graph and the radio table. The network you are connected to is always listed first; use search or Show all to see other rows."
+        },
+        {
+          "vi": "Mở tab Kết luận & gợi ý. Ứng dụng tự nhận router của bạn và so sánh các kênh phổ biến (2,4 GHz: 1, 6, 11), rồi cho kết luận: giữ kênh, đổi sang kênh nào, hoặc cần quét thêm. Phần Tín hiệu/Băng tần/Độ rộng cho biết chậm có phải do vùng phủ sóng thay vì do kênh.",
+          "en": "Open the Verdict & advice tab. The app recognises your router, compares the common channels (2.4 GHz: 1, 6, 11) and gives a verdict: keep the channel, switch to a named channel, or scan more. The Signal/Band/Width lines tell you whether slowness is a coverage problem rather than a channel problem."
+        },
+        {
+          "vi": "Bấm Quét lại tại đây một hoặc hai lần để kết quả chắc chắn hơn. Chạm một kênh trong bảng so sánh để xem hình của router di chuyển trên biểu đồ; viền nét đứt là vị trí hiện tại.",
+          "en": "Tap Scan again here once or twice to make the result more reliable. Tap a channel in the comparison list to see your router’s shape move on the graph; the dashed outline is where it is now."
+        },
+        {
+          "vi": "Nếu ứng dụng không nhận ra router hoặc router chỉ cho phép một số kênh, mở Tùy chỉnh để tự chọn mạng của bạn, các kênh router cho phép và độ rộng. Giải thích thuật ngữ và các ví dụ minh họa nằm trong phần trợ giúp.",
+          "en": "If the app cannot recognise your router or the router allows only some channels, open Adjust to choose your network, the allowed channels and the width yourself. Terms explained and the worked examples are in the help section."
+        },
+        {
+          "vi": "Muốn đổi kênh: tự đổi trên router/controller, đợi thiết bị kết nối lại, đứng ở cùng điểm đo và quét lại để kiểm tra kết quả thật.",
+          "en": "To change the channel, change it yourself on the router/controller, wait for devices to reconnect, stand at the same point and scan again to check the real result."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Kết luận dựa trên mức tín hiệu đo được của các mạng lân cận, không phải đo tốc độ hay máy phân tích phổ. Ít dữ liệu thì ứng dụng ghi “chưa đủ dữ liệu” thay vì đoán.",
+          "en": "The verdict is based on measured neighbour signal levels; it is not a speed test or a spectrum analyzer. With too little data the app says “not enough data” instead of guessing."
+        },
+        {
+          "vi": "“Thử kênh” chỉ là minh họa trên điện thoại: không gửi gì tới router và không quét thêm.",
+          "en": "Channel trials are an on-phone illustration only: nothing is sent to the router and no extra scan runs."
+        },
+        {
+          "vi": "Ứng dụng gợi ý cho độ rộng 20, 40 và 80 MHz. Mạng 160 MHz vẫn được hiển thị nhưng chỉ được so sánh khi bạn chọn một trong các độ rộng đó.",
+          "en": "Recommendations cover 20, 40 and 80 MHz. A 160-MHz radio is still shown, but is compared only when you pick one of those widths."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Tên mạng hoặc BSSID hiện “Bị Android ẩn”: cấp quyền vị trí chính xác (không phải gần đúng) trong cài đặt quyền của ứng dụng.",
+          "en": "Network name or BSSID shows “Hidden by Android”: grant precise (not approximate) location in the app’s permission settings."
+        },
+        {
+          "vi": "Báo đã đạt giới hạn quét: Android giới hạn số lần quét; ứng dụng cho tối đa 4 lần mỗi 2 phút, cách nhau ít nhất 30 giây. Đợi số giây hiển thị rồi xem lại.",
+          "en": "Scan limit reached: Android limits scans; the app allows at most 4 per 2 minutes, at least 30 s apart. Wait for the displayed seconds, then review again."
+        },
+        {
+          "vi": "Chỉ có kết quả cũ (cached) hoặc Android từ chối quét: đợi một chút rồi quét lại cùng tên điểm đo; lần thử thất bại không chiếm chỗ của điểm đo.",
+          "en": "Only cached results or Android declined the scan: wait a moment and scan again with the same point name; failed attempts do not use up the point."
+        },
+        {
+          "vi": "Không nhận ra router: đến gần router hơn, đảm bảo điện thoại đang kết nối đúng băng tần, hoặc chọn mạng của bạn trong Tùy chỉnh.",
+          "en": "Router not recognised: move closer to it, make sure the phone is on the right band, or choose your network under Adjust."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Kết quả quét chỉ nằm trong bộ nhớ và bị xóa khi bạn rời công cụ hoặc ứng dụng chuyển nền lâu. Không có gì được lưu hay gửi đi.",
+          "en": "Scan results stay in memory only and are cleared when you leave the tool. Nothing is saved or sent anywhere."
+        },
+        {
+          "vi": "Nếu không cần nữa, bạn có thể thu hồi quyền vị trí trong cài đặt Android; các công cụ khác vẫn hoạt động.",
+          "en": "If you no longer need it, revoke location permission in Android settings; other tools keep working."
+        }
+      ],
+      "related": [
+        "network-interface",
+        "download-measurement",
+        "icmp-ping"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.1/en/wifi-survey-channel-planner/wf-open.png",
+          "locale": "en",
+          "step": "wf-open",
+          "caption": "Wi-Fi Survey when opened: nothing is scanned or read yet. Enter a point name, then tap Review scan.",
+          "alt": "Wi-Fi Survey opening screen with an empty measurement point field and the Review scan button.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.1/en/wifi-survey-channel-planner/wf-review.png",
+          "locale": "en",
+          "step": "wf-review",
+          "caption": "Review Wi-Fi scan: read the method and limits, tick the authorization box, then Start scan. Cancel scans nothing.",
+          "alt": "Review Wi-Fi scan dialog with the authorization checkbox unticked and Start scan disabled.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.1/en/wifi-survey-channel-planner/wf-verdict.png",
+          "locale": "en",
+          "step": "wf-verdict",
+          "caption": "Verdict & advice before any scan. After a scan it shows keep/switch advice, signal hints and a channel comparison.",
+          "alt": "Verdict and advice tab asking you to scan first, with the help section collapsed.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.1/vi/wifi-survey-channel-planner/wf-open.png",
+          "locale": "vi",
+          "step": "wf-open",
+          "caption": "Khảo sát Wi-Fi khi vừa mở: chưa quét và chưa đọc gì. Nhập tên điểm đo rồi bấm Xem lại lần quét.",
+          "alt": "Màn hình Khảo sát Wi-Fi khi mở, ô điểm đo trống và nút Xem lại lần quét.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.1/vi/wifi-survey-channel-planner/wf-review.png",
+          "locale": "vi",
+          "step": "wf-review",
+          "caption": "Xem lại lần quét Wi-Fi: đọc phương thức và giới hạn, đánh dấu ô xác nhận rồi bấm Bắt đầu quét. Hủy thì không quét.",
+          "alt": "Hộp thoại Xem lại lần quét Wi-Fi, ô xác nhận chưa đánh dấu và nút Bắt đầu quét đang tắt.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.1/vi/wifi-survey-channel-planner/wf-verdict.png",
+          "locale": "vi",
+          "step": "wf-verdict",
+          "caption": "Kết luận & gợi ý trước khi quét. Sau khi quét, tab này cho biết nên giữ hay đổi kênh, gợi ý về sóng và bảng so sánh kênh.",
+          "alt": "Tab Kết luận và gợi ý yêu cầu quét trước, phần trợ giúp đang thu gọn.",
+          "width": 1080,
+          "height": 2085
         }
       ]
     },
