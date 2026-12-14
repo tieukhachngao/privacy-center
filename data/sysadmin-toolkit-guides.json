@@ -1,6 +1,6 @@
 {
-  "edition": "1.0.1",
-  "updated": "2026-12-12",
+  "edition": "1.0.2",
+  "updated": "2026-12-14",
   "scope": "full",
   "categories": {
     "shared": {
@@ -96,6 +96,194 @@
           "alt": "Màn hình Thông tin giao diện mạng trong ứng dụng SysAdmin Toolkit, trước khi thao tác.",
           "width": 1080,
           "height": 2100
+        }
+      ]
+    },
+    {
+      "id": "lan-discovery",
+      "category": "network",
+      "title": {
+        "vi": "Quét LAN tìm máy và mở công cụ",
+        "en": "LAN Scan"
+      },
+      "purpose": {
+        "vi": "Tìm các máy trong mạng LAN/Wi-Fi bạn quản lý bằng cách thử kết nối TCP tới vài cổng, rồi mở ngay công cụ phù hợp (RDP, VNC, SSH, SFTP, Telnet, FTP, SMB, HTTP, TLS) với địa chỉ đã điền sẵn.",
+        "en": "Find hosts on a LAN/Wi-Fi network you manage by trying TCP connections to a few ports, then open the matching tool (RDP, VNC, SSH, SFTP, Telnet, FTP, SMB, HTTP, TLS) with the address already filled in."
+      },
+      "before": [
+        {
+          "vi": "Chỉ quét mạng bạn sở hữu hoặc được phép quản trị. Kết nối điện thoại vào Wi-Fi/LAN đó và tắt Chế độ offline.",
+          "en": "Scan only networks you own or are authorized to administer. Connect the phone to that Wi-Fi/LAN and turn off Offline Mode."
+        },
+        {
+          "vi": "Chỉ hỗ trợ mạng IPv4 riêng (10.x, 172.16–31.x, 192.168.x) từ /24 đến /32, tối đa 256 địa chỉ và 8 cổng mỗi lần.",
+          "en": "Only private IPv4 networks (10.x, 172.16–31.x, 192.168.x) from /24 to /32 are supported, at most 256 addresses and 8 ports per scan."
+        },
+        {
+          "vi": "Trên Android mới, cho phép truy cập mạng cục bộ khi ứng dụng hỏi.",
+          "en": "On newer Android, allow local-network access when the app asks."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Quét LAN (LAN Scan) từ danh sách công cụ hoặc ô tìm kiếm. Mở công cụ không gửi gì.",
+          "en": "Open LAN Scan from the tool list or search. Opening the tool sends nothing."
+        },
+        {
+          "vi": "Bấm Dùng mạng hiện tại để điền mạng của điện thoại (thu về /24), hoặc tự nhập, ví dụ 10.10.30.0/24.",
+          "en": "Tap Use current network to fill in the phone’s network (narrowed to /24), or type one, for example 10.10.30.0/24."
+        },
+        {
+          "vi": "Chọn bộ cổng: Dịch vụ của Toolkit (21, 22, 23, 80, 443, 445, 3389, 5900), Truy cập từ xa hoặc Tệp & web; hoặc tự nhập tối đa 8 cổng. Chọn thời gian chờ 1–5 giây.",
+          "en": "Pick a port set: Toolkit services (21, 22, 23, 80, 443, 445, 3389, 5900), Remote access or Files & web; or type up to 8 ports. Choose a 1–5 s timeout."
+        },
+        {
+          "vi": "Bấm Xem lại kế hoạch, đọc phạm vi, số lần thử và thời gian tối đa, rồi bấm Được phép — Bắt đầu.",
+          "en": "Tap Review plan, read the scope, attempts and maximum time, then tap Authorized — Start."
+        },
+        {
+          "vi": "Theo dõi khung tiến trình ở cuối màn hình. Bấm Dừng bất cứ lúc nào; kết quả đã có vẫn được giữ.",
+          "en": "Watch the progress panel at the bottom. Tap Stop at any time; results found so far are kept."
+        },
+        {
+          "vi": "Trong kết quả, bấm nút của công cụ cần dùng, ví dụ Điều khiển từ xa RDP (3389). Công cụ mở với địa chỉ và cổng đã điền; nhập thông tin đăng nhập và xem lại như bình thường.",
+          "en": "In the results, tap the tool you need, for example RDP Remote Desktop (3389). The tool opens with address and port filled in; enter credentials and review as usual."
+        },
+        {
+          "vi": "Bấm Quay lại để về Quét LAN; danh sách kết quả vẫn còn. Mở bằng… cho phép chọn công cụ khác cho cùng địa chỉ.",
+          "en": "Press Back to return to LAN Scan; the result list is still there. Open with… lets you pick another tool for the same address."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Mở: máy nhận kết nối TCP ở cổng đó. Đóng: máy trả lời nhưng từ chối cổng đó — máy vẫn đang hoạt động. Không phản hồi: hết thời gian chờ.",
+          "en": "Open: the host accepted a TCP connection on that port. Closed: the host answered but refused that port — the host is still alive. No answer: the timeout expired."
+        },
+        {
+          "vi": "Địa chỉ không phản hồi không chứng minh là không có máy: tường lửa có thể âm thầm chặn TCP. Ứng dụng không tra tên máy và không đọc banner dịch vụ.",
+          "en": "An address with no answer is not proof that nothing is there: firewalls can drop TCP silently. The app does not look up names or read service banners."
+        },
+        {
+          "vi": "Nút công cụ theo cổng mở: 3389 RDP, 5900 VNC, 22 SSH/SFTP, 23 Telnet, 21 FTP/FTPS, 445 SMB, 80 HTTP, 443 HTTP và TLS. Máy nào trả lời cũng có Ping, Kiểm tra kết nối TCP và Chẩn đoán máy chủ.",
+          "en": "Tool buttons follow the open ports: 3389 RDP, 5900 VNC, 22 SSH/SFTP, 23 Telnet, 21 FTP/FTPS, 445 SMB, 80 HTTP, 443 HTTP and TLS. Every answering host also gets Ping, TCP Reachability and Host Diagnostics."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Báo mạng không hợp lệ: chỉ dùng mạng IPv4 riêng từ /24 đến /32. Mạng lớn hơn (ví dụ /16) hãy chia thành từng /24.",
+          "en": "Invalid network: use a private IPv4 network from /24 to /32. Split a larger network (for example /16) into /24 blocks."
+        },
+        {
+          "vi": "Không có máy nào trả lời: kiểm tra điện thoại đúng Wi-Fi, mạng khách (guest) hoặc cách ly client có thể chặn kết nối giữa các máy.",
+          "en": "No host answers: check the phone is on the right Wi-Fi; guest networks or client isolation can block device-to-device traffic."
+        },
+        {
+          "vi": "Quét dừng trước khi xong: đổi mạng, bật Chế độ offline, chuyển ứng dụng xuống nền hoặc quá 120 giây đều dừng quét. Xem lại và bắt đầu lại.",
+          "en": "Scan stopped early: changing network, enabling Offline Mode, backgrounding the app or passing 120 s stops the scan. Review and start again."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Kết quả chỉ nằm trong bộ nhớ và mất khi đóng ứng dụng. Nhật ký hoạt động chỉ ghi địa chỉ mạng và số lần thử, không ghi danh sách máy.",
+          "en": "Results stay in memory only and are lost when the app closes. The activity log records only the network address and attempt count, not the host list."
+        }
+      ],
+      "related": [
+        "rdp-client",
+        "tcp-reachability",
+        "host-diagnostics",
+        "network-interface"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/en/lan-discovery/lan-open.png",
+          "locale": "en",
+          "step": "lan-open",
+          "caption": "LAN Scan after Use current network: the network field is filled and the Toolkit services port set is selected. Nothing has been sent yet.",
+          "alt": "LAN Scan screen with network 10.10.30.0/24 and 8 ports selected.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/en/lan-discovery/lan-review.png",
+          "locale": "en",
+          "step": "lan-review",
+          "caption": "Review LAN scan: scope, ports, attempts, limits and maximum time. Cancel scans nothing.",
+          "alt": "Review LAN scan dialog with Cancel and Authorized — Start buttons.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/en/lan-discovery/lan-progress.png",
+          "locale": "en",
+          "step": "lan-progress",
+          "caption": "Scanning: percent, attempts, hosts answered, elapsed time and the Stop button stay pinned at the bottom.",
+          "alt": "LAN scan progress panel with a progress bar and Stop button.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/en/lan-discovery/lan-results.png",
+          "locale": "en",
+          "step": "lan-results",
+          "caption": "Results: each answering host shows every port state and buttons for matching tools, for example RDP for port 3389.",
+          "alt": "Result card for one host with port 3389 open and RDP, Ping, TCP Reachability, Host Diagnostics and Open with buttons.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/en/lan-discovery/lan-rdp.png",
+          "locale": "en",
+          "step": "lan-rdp",
+          "caption": "After tapping RDP: address and port are prefilled and LAN scope is selected. The app does not connect by itself; enter credentials and connect as usual.",
+          "alt": "RDP screen with address 10.10.30.138 and port 3389 prefilled.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/vi/lan-discovery/lan-open.png",
+          "locale": "vi",
+          "step": "lan-open",
+          "caption": "Quét LAN sau khi bấm Dùng mạng hiện tại: ô mạng được điền sẵn, bộ cổng Dịch vụ của Toolkit đang chọn. Chưa có gì được gửi.",
+          "alt": "Màn hình Quét LAN với mạng 10.10.30.0/24 và 8 cổng đã chọn.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/vi/lan-discovery/lan-review.png",
+          "locale": "vi",
+          "step": "lan-review",
+          "caption": "Xem lại lần quét LAN: phạm vi, cổng, số lần thử, giới hạn và thời gian tối đa. Hủy thì không quét.",
+          "alt": "Hộp thoại Xem lại lần quét LAN với nút Hủy và Được phép — Bắt đầu.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/vi/lan-discovery/lan-progress.png",
+          "locale": "vi",
+          "step": "lan-progress",
+          "caption": "Đang quét: phần trăm, số lần thử, số máy đã trả lời, thời gian và nút Dừng luôn hiện ở cuối màn hình.",
+          "alt": "Khung tiến trình quét LAN với thanh tiến trình và nút Dừng.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/vi/lan-discovery/lan-results.png",
+          "locale": "vi",
+          "step": "lan-results",
+          "caption": "Kết quả: mỗi máy trả lời có trạng thái từng cổng và nút mở công cụ phù hợp, ví dụ RDP cho cổng 3389.",
+          "alt": "Thẻ kết quả của một máy với cổng 3389 mở và các nút RDP, Ping, Kiểm tra TCP, Chẩn đoán máy chủ, Mở bằng.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.2/vi/lan-discovery/lan-rdp.png",
+          "locale": "vi",
+          "step": "lan-rdp",
+          "caption": "Sau khi bấm nút RDP: địa chỉ và cổng được điền sẵn, chế độ LAN đã chọn. Ứng dụng không tự kết nối; bạn nhập thông tin đăng nhập và bấm Kết nối như bình thường.",
+          "alt": "Màn hình RDP với địa chỉ 10.10.30.138 và cổng 3389 đã điền sẵn.",
+          "width": 1080,
+          "height": 2085
         }
       ]
     },
