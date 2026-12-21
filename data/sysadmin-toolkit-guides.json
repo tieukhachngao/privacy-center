@@ -3329,6 +3329,126 @@
       ]
     },
     {
+      "id": "code-scanner",
+      "category": "hardware",
+      "title": {
+        "vi": "Quét mã QR & mã vạch",
+        "en": "Code Scanner"
+      },
+      "purpose": {
+        "vi": "Quét mã QR và mã vạch bằng camera hoặc từ ảnh, từng mã một hoặc hàng loạt, lưu vào danh sách trên điện thoại, đối chiếu với danh sách dự kiến và xuất CSV. Mọi việc giải mã diễn ra trên máy, không tra cứu trực tuyến.",
+        "en": "Scan QR codes and barcodes with the camera or from an image, one at a time or many in a sweep, into lists on the phone; compare them with an expected list and export CSV. Decoding happens on the phone with no online lookup."
+      },
+      "before": [
+        {
+          "vi": "Chỉ quét mã của bạn hoặc mã bạn được phép đọc. Mã có thể chứa mật khẩu Wi-Fi, khoá OTP, thông tin thanh toán hoặc giấy tờ tuỳ thân; không quét giấy tờ của người khác khi chưa được phép.",
+          "en": "Scan only your own codes or codes you are allowed to read. Codes can contain Wi-Fi passwords, OTP secrets, payment or identity data; do not scan another person's documents without permission."
+        },
+        {
+          "vi": "Camera chỉ được hỏi quyền khi bạn bấm Bật camera. Nếu từ chối, bạn vẫn dùng được Quét từ ảnh, danh sách và xuất CSV.",
+          "en": "The camera permission is requested only when you press Start camera. If you deny it, Scan from image, lists and CSV export still work."
+        },
+        {
+          "vi": "Công cụ không cần mạng. Mở liên kết, gọi số hay mở cài đặt Wi-Fi từ một mã luôn cần bạn xác nhận riêng.",
+          "en": "The tool needs no network. Opening a link, dialing a number or opening Wi-Fi settings from a code always needs a separate confirmation."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Quét mã QR & mã vạch (Code Scanner) từ danh sách công cụ hoặc ô tìm kiếm. Mở công cụ chưa bật camera.",
+          "en": "Open Code Scanner from the tool list or search. Opening the tool does not start the camera."
+        },
+        {
+          "vi": "Ở thẻ Quét, chọn danh sách trong Lưu vào danh sách (mặc định là Chung) hoặc bấm Danh sách mới để tạo danh sách riêng, ví dụ cho một đợt kiểm kê.",
+          "en": "On the Scan tab, choose a list in Save to list (General by default) or tap New list to create one, for example for a stock count."
+        },
+        {
+          "vi": "Chọn Quét từng mã để đọc một mã và xem kết quả ngay, hoặc Quét hàng loạt để lia camera chậm qua nhiều mã; mã mới được tự thêm và bộ đếm cập nhật trực tiếp.",
+          "en": "Choose Single scan to read one code and see the result at once, or Batch scan to sweep slowly over many codes; new codes are added automatically and the counter updates live."
+        },
+        {
+          "vi": "Bấm Bật camera và cho phép quyền camera khi Android hỏi. Giữ khoảng cách 20–40 cm; dùng nút đèn, thanh zoom, hoặc chạm vào khung hình để lấy nét. Để đọc mã trong ảnh có sẵn, bấm Quét từ ảnh và chọn ảnh trong trình chọn ảnh hệ thống.",
+          "en": "Tap Start camera and allow camera access when Android asks. Keep 20–40 cm away; use the torch button, the zoom slider, or tap the preview to focus. To read a code in an existing picture, tap Scan from image and pick it in the system photo picker."
+        },
+        {
+          "vi": "Với Quét từng mã: xem hộp Đã tìm thấy mã, rồi Sao chép, Chia sẻ, Mở (sau khi xác nhận) hoặc Quét tiếp. Với Quét hàng loạt: bấm Tạm dừng khi cần, rồi Kết thúc để xem tổng số đã thêm, đã có và bị loại.",
+          "en": "With Single scan: review the Code found sheet, then Copy, Share, Open (after confirmation) or Scan next. With Batch scan: tap Pause when needed, then Finish to see how many were added, already listed or rejected."
+        },
+        {
+          "vi": "Mở thẻ Danh sách để tìm, sắp xếp, xem chi tiết, thêm ghi chú hoặc xoá mã. Trong tuỳ chọn danh sách, chọn Mã không trùng hoặc Cho phép trùng và nhập Số mã dự kiến nếu có.",
+          "en": "Open the Lists tab to search, sort, view details, add notes or delete codes. In List options, choose Unique codes or Allow duplicates and enter the expected number of codes if you know it."
+        },
+        {
+          "vi": "Để kiểm kê, bấm Đối chiếu danh sách dự kiến, dán mã (mỗi dòng một mã hoặc CSV có cột đầu là mã) hoặc Nhập từ file, rồi bấm So sánh. Dùng Sao chép mã còn thiếu để lấy các mã chưa quét.",
+          "en": "For a stock count, tap Compare with expected list, paste codes (one per line or a CSV whose first column is the code) or Import file, then tap Compare. Use Copy missing codes to take the codes not yet scanned."
+        },
+        {
+          "vi": "Bấm Xuất CSV, xem trước số dòng và các cột, chọn tuỳ chọn nếu cần, rồi Chọn file để lưu qua trình chọn tệp của Android.",
+          "en": "Tap Export CSV, review the row count and columns, choose options if needed, then Choose file to save through the Android file picker."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Mỗi kết quả hiện giá trị đã quét, chuẩn mã (ví dụ QR Code, EAN-13) và loại nội dung: liên kết web, mạng Wi-Fi, danh bạ, OTP, thanh toán (EMVCo, VietQR…), mã sản phẩm GTIN, ISBN, dữ liệu GS1, CCCD và nhiều loại khác. Nhận dạng chỉ dựa trên nội dung mã, không tra cứu trực tuyến.",
+          "en": "Each result shows the scanned value, the symbology (for example QR Code, EAN-13) and the payload type: web link, Wi-Fi network, contact, OTP, payment (EMVCo, VietQR…), GTIN product number, ISBN, GS1 data, ID cards and more. Identification uses only the code content, with no online lookup."
+        },
+        {
+          "vi": "Giá trị nhạy cảm (mật khẩu Wi-Fi, khoá OTP, dữ liệu giấy tờ) được che; bấm Hiện để xem. Cảnh báo màu cho biết liên kết không phải https, dùng địa chỉ IP, link rút gọn, tên miền giả dạng hoặc số kiểm tra sai — hãy đọc trước khi mở.",
+          "en": "Sensitive values (Wi-Fi passwords, OTP secrets, identity data) are masked; tap Reveal to view them. Warnings flag non-https links, raw IP addresses, shortened links, look-alike domains or a wrong check digit — read them before opening anything."
+        },
+        {
+          "vi": "Đầu số GS1 “Cấp bởi” chỉ cho biết văn phòng GS1 cấp mã, không phải nhà sản xuất hay xuất xứ. Ở chế độ Mã không trùng, hai vật có cùng mã được tính là một; dùng Cho phép trùng hoặc đối chiếu dự kiến để đếm vật thật.",
+          "en": "The GS1 “Issued by” prefix shows only the GS1 office that issued the number, not the manufacturer or country of origin. In Unique codes mode two items with the same code count as one; use Allow duplicates or the expected list to count physical items."
+        },
+        {
+          "vi": "Kết quả đối chiếu cho biết số mã Đã tìm thấy, Còn thiếu và Đã quét nhưng không có trong dự kiến. Dòng lặp trong danh sách dự kiến được bỏ qua và được báo riêng.",
+          "en": "The comparison shows how many codes were Found, Missing and Scanned but not expected. Repeated lines in the expected list are ignored and reported separately."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Quyền camera bị chặn: bấm Mở cài đặt ứng dụng, cho phép Camera rồi bấm Bật camera. Không bật được camera: đóng ứng dụng khác đang dùng camera và thử lại.",
+          "en": "Camera access is blocked: tap Open app settings, allow Camera, then tap Start camera. The camera cannot start: close other apps using the camera and try again."
+        },
+        {
+          "vi": "Không đọc được mã: tăng ánh sáng hoặc bật đèn, nghiêng thẻ ép plastic để tránh lóa, lia chậm hơn, dùng zoom, hoặc bật Độ phân giải cao trong Cài đặt quét cho mã nhỏ.",
+          "en": "A code will not read: add light or use the torch, tilt laminated cards to avoid glare, sweep more slowly, use zoom, or turn on High resolution in Scanner settings for small codes."
+        },
+        {
+          "vi": "Loại mã đặc biệt không được nhận: bật loại đó trong Cài đặt quét › Loại mã (chỉ khi cần, vì dễ đọc sai), hoặc bấm Khôi phục mặc định. Một số loại như Han Xin, DotCode, MSI/Plessey hay mã thương hiệu không được hỗ trợ.",
+          "en": "A special code type is not recognised: turn it on in Scanner settings › Code types (only when needed, since it can cause wrong reads), or tap Restore defaults. Some types such as Han Xin, DotCode, MSI/Plessey or brand codes are not supported."
+        },
+        {
+          "vi": "Quét hàng loạt thêm chậm hoặc bỏ qua mã: mã chỉ được thêm khi đọc giống nhau ở số khung hình đã chọn; giảm số khung hình xác nhận trong Cài đặt quét. Mã đã có trong danh sách được tính vào “đã có”.",
+          "en": "Batch scan adds slowly or skips codes: a code is added only after it reads the same way in the chosen number of frames; lower Batch confirmation in Scanner settings. Codes already in the list count as “already listed”."
+        },
+        {
+          "vi": "Báo đã đạt giới hạn: tối đa 200 danh sách và 50.000 mã mỗi danh sách — xoá bớt hoặc tạo danh sách mới. Báo không giải mã được dữ liệu quét: khoá bảo mật Android không còn khả dụng (ví dụ sau khi khôi phục máy).",
+          "en": "A limit message appears: at most 200 lists and 50,000 codes per list — delete some or start a new list. Saved scans cannot be decrypted: the Android security key is no longer available (for example after a device restore)."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Tắt camera hoặc Kết thúc khi xong. Camera cũng dừng khi bạn rời công cụ hoặc đưa ứng dụng xuống nền. Khung hình và ảnh đã chọn không bao giờ được lưu thành tệp hay gửi đi.",
+          "en": "Tap Stop camera or Finish when done. The camera also stops when you leave the tool or send the app to the background. Frames and picked images are never saved as files or sent anywhere."
+        },
+        {
+          "vi": "Danh sách được mã hoá trên điện thoại và giữ đến khi bạn xoá. Dùng Xoá hết mã để làm trống một danh sách, hoặc xoá cả danh sách (danh sách Chung không xoá được).",
+          "en": "Lists are encrypted on the phone and kept until you delete them. Use Clear to empty a list, or delete the whole list (the General list cannot be deleted)."
+        },
+        {
+          "vi": "CSV mặc định che giá trị nhạy cảm. Chỉ bật Kèm giá trị nhạy cảm khi thật cần, và lưu file cẩn thận vì nó chứa dữ liệu ở dạng đọc được.",
+          "en": "CSV export masks sensitive values by default. Turn on Include sensitive values only when necessary, and store that file carefully because it holds readable data."
+        }
+      ],
+      "related": [
+        "tools-search-favorites",
+        "activity-export",
+        "settings",
+        "privacy-legal"
+      ]
+    },
+    {
       "id": "log-viewer",
       "category": "offline",
       "title": {
