@@ -137,12 +137,12 @@
     {
       "slug": "sysadmin-toolkit",
       "name": "SysAdmin Toolkit",
-      "effective_date": "2026-12-14",
+      "effective_date": "2026-12-21",
       "subtitle_vi": "Bộ công cụ chẩn đoán mạng và quản trị hệ thống chạy trên Android",
       "subtitle_en": "Network diagnostics and system administration toolkit for Android",
       "package_id": "com.sysadmintoolkit",
-      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán và quản trị mạng, hệ thống mà bạn được phép quản lý: tính toán mạng con, mã hóa/băm, định dạng dữ liệu, kiểm tra TCP, DNS, TLS, HTTP(S), ping ICMP, đồng bộ giờ SNTP, Wake-on-LAN, quét LAN tìm máy theo cổng TCP, khảo sát Wi-Fi và lập kế hoạch kênh, chẩn đoán máy chủ, danh sách tên máy nội bộ kèm VPN chỉ-DNS toàn máy tùy chọn, các client từ xa (SSH, SFTP, Telnet, FTP/FTPS, SMB, VNC, RDP) và công cụ thẻ NFC MIFARE Classic. Ứng dụng không cần tài khoản, không có máy chủ của nhà phát triển và chỉ kết nối mạng khi bạn chủ động bắt đầu một thao tác.",
-      "summary_en": "SysAdmin Toolkit helps you diagnose and administer networks and systems you are authorized to manage: subnet calculation, hashing/encoding, data formatting, TCP, DNS, TLS and HTTP(S) checks, ICMP ping, SNTP time checks, Wake-on-LAN, LAN scan for hosts by TCP port, Wi-Fi survey and channel planning, host diagnostics, a local list of internal host names with an optional whole-phone DNS-only VPN, remote clients (SSH, SFTP, Telnet, FTP/FTPS, SMB, VNC, RDP) and a MIFARE Classic NFC card tool. It needs no account, has no developer-operated server and uses the network only when you deliberately start an action.",
+      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán và quản trị các hệ thống, mạng và thẻ mà bạn được phép quản lý. Ứng dụng cung cấp tiện ích ngoại tuyến, công cụ chẩn đoán mạng, client từ xa, NFC và Local Hosts với chế độ DNS toàn điện thoại tùy chọn. Các phiên bản có Code Scanner còn hỗ trợ quét QR/mã vạch và danh sách mã trên thiết bị. Tính năng và quyền phụ thuộc vào phiên bản bạn cài đặt; bản 1.0.2 chưa có Code Scanner. Không cần đăng ký tài khoản và không có máy chủ trung gian của nhà phát triển.",
+      "summary_en": "SysAdmin Toolkit helps you diagnose and administer systems, networks and cards you are authorized to manage. It provides offline utilities, network diagnostics, remote clients, NFC and Local Hosts with optional whole-phone DNS. Versions that include Code Scanner also support on-device QR/barcode scanning and code lists. Features and permissions depend on the version installed; version 1.0.2 does not include Code Scanner. No registration or developer-operated intermediary server is required.",
       "data_access_vi": [
         "Thông tin bạn nhập vào công cụ: địa chỉ IP, tên miền, cổng, đường dẫn, văn bản, tệp nhật ký, chứng chỉ hoặc JSON/XML để xử lý trên thiết bị.",
         "Hồ sơ máy chủ bạn lưu trong Hosts (tên, địa chỉ, cổng, tên người dùng, thẻ) và danh sách tên máy nội bộ, tuyến định tuyến bạn tự tạo.",
@@ -152,7 +152,10 @@
         "Nội dung và UID thẻ MIFARE Classic chỉ trong lúc công cụ thẻ đang mở và bạn đặt thẻ vào điện thoại; bộ khóa bạn lưu được mã hóa bằng Android Keystore.",
         "Thông tin mạng cục bộ của thiết bị (giao diện, địa chỉ, tuyến, DNS đã cấu hình) chỉ khi bạn bấm Làm mới trong công cụ Network Interface Inspector.",
         "Danh sách điểm phát Wi-Fi xung quanh (tên mạng, BSSID, kênh, độ rộng kênh, mức tín hiệu) và kết nối Wi-Fi hiện tại chỉ khi bạn xem lại và bấm Bắt đầu quét trong công cụ Wi-Fi Survey; chỉ nằm trong bộ nhớ và bị xóa khi bạn rời công cụ.",
-        "Tệp bạn tự chọn qua trình chọn tài liệu của Android để đọc hoặc để lưu báo cáo."
+        "Tệp bạn tự chọn qua trình chọn tài liệu của Android để đọc hoặc để lưu báo cáo.",
+        "DNS toàn điện thoại, chỉ khi bạn bật: ứng dụng đọc tên miền, loại câu hỏi DNS và câu trả lời đi qua bộ phân giải DNS ảo của VPN, kể cả truy vấn do ứng dụng khác tạo. Tên miền có thể tiết lộ dịch vụ bạn sử dụng; ứng dụng không đọc nội dung trang web, mật khẩu của ứng dụng khác hay toàn bộ lưu lượng Internet qua chức năng này.",
+        "Ở phiên bản có Code Scanner: khung hình camera khi bạn bấm Bắt đầu camera, hoặc ảnh bạn chọn trong trình chọn ảnh hệ thống, để giải mã QR/mã vạch trên thiết bị. Khung hình và ảnh không được ứng dụng lưu thành tệp hay tải lên máy chủ.",
+        "Ở phiên bản có Code Scanner: nội dung mã đã giải mã, định dạng mã, loại nội dung, tên danh sách, ghi chú, thời điểm quét và số lần gặp mã. Mã có thể chứa địa chỉ web, dữ liệu liên hệ, thông tin thanh toán, mật khẩu Wi-Fi, bí mật OTP hoặc thông tin định danh. Bạn quyết định mã nào đưa vào công cụ; không quét tài liệu của người khác khi chưa được phép."
       ],
       "data_access_en": [
         "What you enter into a tool: IP addresses, domain names, ports, paths, text, log files, certificates or JSON/XML, processed on the device.",
@@ -163,67 +166,94 @@
         "MIFARE Classic card contents and UID only while the card tool is open and you hold your card to the phone; key sets you save are encrypted with Android Keystore.",
         "The device's local network information (interfaces, addresses, routes, configured DNS) only when you press Refresh in Network Interface Inspector.",
         "The list of nearby Wi-Fi access points (network name, BSSID, channel, channel width, signal level) and the current Wi-Fi connection only when you review and press Start scan in Wi-Fi Survey; kept in memory only and cleared when you leave the tool.",
-        "Files you pick yourself through the Android document picker, to read or to save a report."
+        "Files you pick yourself through the Android document picker, to read or to save a report.",
+        "Whole-phone DNS, only when enabled: the app reads domain names, DNS question types and replies passing through its virtual VPN resolver, including queries generated by other apps. Domains can reveal services you use; this feature does not read website contents, other apps' passwords or all Internet traffic.",
+        "In versions with Code Scanner: camera frames after you press Start camera, or an image you choose in the system photo picker, for on-device QR/barcode decoding. The app does not save frames or picked images as files or upload them to a server.",
+        "In versions with Code Scanner: decoded code values, symbology, payload type, list names, notes, scan timestamps and repeat counts. Codes can contain web addresses, contact or payment information, Wi-Fi passwords, OTP secrets or identity information. You choose what to scan; do not scan another person's documents without permission."
       ],
       "purposes_vi": [
         "Thực hiện đúng thao tác chẩn đoán hoặc tính toán bạn yêu cầu và hiển thị kết quả.",
         "Mở phiên từ xa (terminal, truyền tệp hoặc màn hình từ xa) bạn khởi động tới máy chủ bạn chọn, và đọc hoặc ghi các block thẻ MIFARE Classic bạn chọn.",
         "Lưu hồ sơ, tên máy nội bộ, mục yêu thích và cài đặt để bạn dùng lại.",
         "Ghi lịch sử kết nối dạng siêu dữ liệu (công cụ, thời gian, kết quả) để bạn xem lại; có thể tắt.",
-        "So sánh hai lần chẩn đoán đã lưu (trước/sau một thay đổi)."
+        "So sánh hai lần chẩn đoán đã lưu (trước/sau một thay đổi).",
+        "Khi bạn bật DNS toàn điện thoại: trả lời tên nội bộ từ danh sách Local Hosts và chuyển câu hỏi khác tới máy chủ DNS bạn xác nhận, để ứng dụng khác có thể dùng tên nội bộ.",
+        "Ở phiên bản có Code Scanner: giải mã và phân loại mã trên thiết bị, lưu vào danh sách đang chọn nếu bật lưu tự động hoặc khi bạn bấm Lưu, đối chiếu danh sách mong đợi và tạo CSV khi bạn yêu cầu."
       ],
       "purposes_en": [
         "Run exactly the diagnostic or calculation you request and show its result.",
         "Open the remote session (terminal, file transfer or remote desktop) you start to a server you choose, and read or write the MIFARE Classic card blocks you select.",
         "Keep profiles, internal host names, favorites and settings for reuse.",
         "Record connection history as metadata (tool, time, outcome) for you to review; it can be turned off.",
-        "Compare two saved diagnostic runs (before/after a change)."
+        "Compare two saved diagnostic runs (before/after a change).",
+        "When you enable whole-phone DNS: answer internal names from Local Hosts and forward other questions to your confirmed resolver so other apps can use internal names.",
+        "In versions with Code Scanner: decode and classify codes on-device, save to the active list when auto-save is enabled or when you press Save, reconcile expected values and create CSV files on request."
       ],
       "processing_vi": [
         "Mọi tính toán, định dạng, băm và phân tích nhật ký diễn ra trên thiết bị. Các công cụ ngoại tuyến không dùng mạng.",
         "Công cụ mạng và client từ xa chỉ gửi dữ liệu sau khi bạn xem lại và bấm Bắt đầu/Gửi/Kết nối, và chỉ tới đích bạn nhập (ví dụ máy chủ, cổng, URL, máy chủ thời gian, địa chỉ broadcast Wake-on-LAN). Đích đó nhận thông tin xác thực và dữ liệu giao thức cần thiết cho thao tác. Telnet, FTP, VNC trực tiếp và HTTP thường (không TLS) chỉ được dùng khi bạn xác nhận riêng và không được mã hóa; chúng không bao giờ tự thay thế khi kết nối an toàn thất bại.",
-        "Chỉ khi bạn bật Toàn máy (Global) trong Local Hosts, xem lại và chấp nhận yêu cầu VPN của Android, ứng dụng mới chạy VPN chỉ-DNS trên thiết bị: tên trong danh sách của bạn được trả lời ngay trên điện thoại, mọi truy vấn DNS khác được chuyển nguyên vẹn qua UDP 53 tới máy chủ DNS bạn đã xác nhận, không có lưu lượng nào khác đi vào tunnel và truy vấn không được lưu hay ghi log. VPN dừng khi bạn bấm Dừng, bật Chế độ ngoại tuyến, bật VPN khác hoặc tắt trong cài đặt Android, và không bao giờ tự khởi động.",
+        "Local Hosts — DNS toàn điện thoại (VpnService): đây là công cụ phân giải tên nội bộ tùy chọn. Chế độ Local chỉ áp dụng trong toolkit và không cần VPN. Chế độ Toàn điện thoại (Global) dùng API VpnService của Android để tạo giao diện DNS cục bộ; không kết nối tới máy chủ VPN từ xa do nhà phát triển vận hành.",
+        "Global chỉ bắt đầu khi bạn bật công tắc, xem lại máy chủ DNS được đề xuất từ mạng hiện tại hoặc do bạn nhập, bấm Bật và cấp quyền VPN của Android khi được hỏi. Khi phiên đang bật, các truy vấn DNS đi qua bộ phân giải ảo tiếp tục được xử lý, kể cả khi bạn chuyển sang ứng dụng khác. Tên đã bật trong Local Hosts được trả lời ngay trên điện thoại; câu hỏi khác được gửi tới một máy chủ DNS bạn đã xác nhận. Ứng dụng không tự chọn máy chủ DNS dự phòng.",
+        "Máy chủ DNS nhận các câu hỏi được chuyển tiếp và có thể thấy địa chỉ IP nguồn của kết nối mạng. Các câu hỏi này được gửi bằng UDP cổng 53 KHÔNG MÃ HÓA; nhà mạng và người có khả năng quan sát đường truyền có thể đọc chúng. Giao diện VPN cục bộ không tạo đường hầm Internet mã hóa tới máy chủ từ xa, không ẩn danh và không bảo vệ toàn bộ lưu lượng Internet. Lưu lượng ngoài DNS giữ đường đi thông thường.",
+        "Tên miền, nội dung câu hỏi và câu trả lời DNS không được ứng dụng lưu vào lịch sử, ghi log hoặc gửi cho nhà phát triển. Lịch sử kết nối, nếu bật, ghi siêu dữ liệu phiên như thời điểm, thời lượng, máy chủ DNS và kết quả. Không dùng chức năng VPN để chèn quảng cáo, chuyển hướng quảng cáo, bán dữ liệu hay kiếm tiền từ lưu lượng của ứng dụng khác.",
+        "Bạn có thể dừng Global trong Local Hosts, qua nút Dừng của thông báo khi thông báo được phép hiển thị, hoặc trong cài đặt VPN của Android. Chế độ ngoại tuyến, thu hồi quyền VPN hoặc VPN khác thay thế cũng dừng phiên; ứng dụng không tự khởi động lại VPN sau khi khởi động lại máy. DNS riêng/DoH do hệ thống hoặc ứng dụng khác sử dụng có thể bỏ qua danh sách, và Android chỉ cho một VPN hoạt động cùng lúc.",
         "Tra cứu tên miền dùng bộ phân giải DNS của Android. Android, VPN, nhà mạng và hạ tầng mạng có thể xử lý lưu lượng độc lập với ứng dụng. Ứng dụng không gửi bất kỳ dữ liệu nào cho nhà phát triển và không tự kiểm tra cập nhật.",
         "Truy cập thẻ NFC là sóng vô tuyến tầm ngắn giữa điện thoại và thẻ của bạn, không phải thao tác mạng; dữ liệu thẻ chỉ rời thiết bị qua thao tác xuất dump do bạn bắt đầu.",
         "Khảo sát Wi-Fi: Android thực hiện việc quét sóng (có thể phát yêu cầu dò) mỗi lần bạn bấm Bắt đầu; phân tích kênh diễn ra trên thiết bị. Ứng dụng không kết nối hay đổi mạng Wi-Fi, không hỏi mật khẩu Wi-Fi, không đổi cài đặt router và không gửi kết quả quét đi đâu.",
-        "Quét LAN: chỉ sau khi bạn xem lại phạm vi và bấm Bắt đầu, ứng dụng thử kết nối TCP (không gửi dữ liệu, không đăng nhập, không tra tên máy) tới các địa chỉ của một mạng IPv4 riêng bạn nhập (tối đa 256 địa chỉ, 8 cổng, 2.048 lần thử, 120 giây). Kết quả chỉ nằm trong bộ nhớ; nhật ký hoạt động chỉ ghi địa chỉ mạng. Nút mở công cụ chỉ điền sẵn địa chỉ và cổng, không tự kết nối."
+        "Quét LAN: chỉ sau khi bạn xem lại phạm vi và bấm Bắt đầu, ứng dụng thử kết nối TCP (không gửi dữ liệu, không đăng nhập, không tra tên máy) tới các địa chỉ của một mạng IPv4 riêng bạn nhập (tối đa 256 địa chỉ, 8 cổng, 2.048 lần thử, 120 giây). Kết quả chỉ nằm trong bộ nhớ; nhật ký hoạt động chỉ ghi địa chỉ mạng. Nút mở công cụ chỉ điền sẵn địa chỉ và cổng, không tự kết nối.",
+        "Code Scanner, nếu có trong phiên bản của bạn: việc giải mã và phân loại dùng thư viện đi kèm trên thiết bị, không dùng dịch vụ nhận dạng, tra cứu sản phẩm hay kiểm tra danh tiếng URL trực tuyến. Camera chỉ được yêu cầu sau Bắt đầu camera và dừng khi bạn dừng hoặc rời công cụ/đưa ứng dụng xuống nền. Ảnh đã chọn được xử lý trong bộ nhớ.",
+        "Quét mã không tự mở URL, gọi điện, gửi tin nhắn, thanh toán hay kết nối Wi-Fi. Các nút Mở, Sao chép, Chia sẻ và Xuất là hành động riêng do bạn chọn. Khi bạn xác nhận mở liên kết hoặc chọn ứng dụng nhận chia sẻ, trình duyệt/ứng dụng đó xử lý nội dung theo chính sách riêng; thao tác này có thể tạo kết nối mạng. Trình chọn ảnh hoặc tài liệu có thể cung cấp tệp từ dịch vụ đám mây do bạn chọn."
       ],
       "processing_en": [
         "All calculation, formatting, hashing and log parsing happens on the device. Offline tools do not use the network.",
         "Network tools and remote clients send data only after you review and press Start/Send/Connect, and only to the destination you entered (for example a server, port, URL, time server or Wake-on-LAN broadcast address). That destination receives the credential and protocol data needed for the action. Telnet, FTP, direct VNC and plain HTTP (without TLS) are used only after a separate confirmation and are not encrypted; they are never a fallback after a secure connection fails.",
-        "Only when you turn on Whole phone (Global) in Local Hosts, review it and accept Android's VPN request, the app runs a DNS-only VPN on the device: names on your list are answered on the phone, all other DNS questions are forwarded unchanged over UDP 53 to the DNS server you confirmed, no other traffic enters the tunnel, and queries are not saved or logged. It stops when you tap Stop, enable Offline Mode, start another VPN or turn it off in Android settings, and never starts by itself.",
+        "Local Hosts — whole-phone DNS (VpnService): this is an optional internal-name resolution tool. Local mode applies only inside the toolkit and requires no VPN. Whole phone (Global) uses Android's VpnService API to create a local DNS interface; it does not connect to a remote developer-operated VPN server.",
+        "Global starts only after you turn on its switch, review the DNS server proposed from the current network or entered by you, press Start and grant Android's VPN permission when prompted. While the session is on, queries passing through the virtual resolver continue to be processed, including while you use other apps. Enabled Local Hosts names are answered on the phone; other questions go to the one DNS server you confirmed. The app does not select a fallback resolver.",
+        "The DNS server receives forwarded questions and can see the source IP address of the network connection. These questions use UNENCRYPTED UDP port 53; your network operator and others able to observe that network path may read them. The local VPN interface does not create an encrypted Internet tunnel to a remote server, provide anonymity or protect all Internet traffic. Non-DNS traffic keeps its normal path.",
+        "The app does not save domain names, DNS question contents or replies in history, log them or send them to the developer. Connection history, when enabled, records session metadata such as start time, duration, DNS server and outcome. VPN functionality is not used to insert ads, redirect advertising, sell data or monetize other apps' traffic.",
+        "You can stop Global in Local Hosts, through the notification's Stop action when notifications are allowed, or in Android VPN settings. Offline Mode, VPN permission revocation or replacement by another VPN also ends the session; the app does not restart the VPN after reboot. System or app-specific private DNS/DoH may bypass the list, and Android permits only one active VPN at a time.",
         "Name lookups use Android's DNS resolver. Android, VPNs, carriers and network infrastructure can process traffic independently of the app. The app sends no data to the developer and performs no automatic update check.",
         "NFC card access is short-range radio between the phone and your card, not a network operation; card data leaves the device only through a dump export you start.",
         "Wi-Fi survey: Android performs the radio scan (and may transmit probe requests) each time you press Start; channel analysis runs on the device. The app does not join or change Wi-Fi networks, ask for Wi-Fi passwords, change router settings or send scan results anywhere.",
-        "LAN Scan: only after you review the scope and press Start, the app tries TCP connections (no data sent, no login, no name lookup) to the addresses of one private IPv4 network you enter (at most 256 addresses, 8 ports, 2,048 attempts, 120 seconds). Results stay in memory; the activity log records only the network address. Tool buttons only prefill the address and port and never connect by themselves."
+        "LAN Scan: only after you review the scope and press Start, the app tries TCP connections (no data sent, no login, no name lookup) to the addresses of one private IPv4 network you enter (at most 256 addresses, 8 ports, 2,048 attempts, 120 seconds). Results stay in memory; the activity log records only the network address. Tool buttons only prefill the address and port and never connect by themselves.",
+        "Code Scanner, where included in your version: decoding and classification use bundled on-device libraries, with no online recognition, product lookup or URL reputation service. Camera access is requested only after Start camera and ends when you stop or leave the tool/background the app. Picked images are processed in memory.",
+        "Scanning does not automatically open a URL, call, send a message, make a payment or join Wi-Fi. Open, Copy, Share and Export are separate actions you choose. After you confirm opening a link or select a share recipient, that browser/app handles the content under its own policy and may make network connections. Photo and document pickers may offer files from a cloud provider you choose."
       ],
       "sharing_vi": [
         "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi, báo lỗi từ xa hay cấu hình từ xa; không bán dữ liệu.",
-        "Nhà phát triển không nhận dữ liệu công cụ, hồ sơ, lịch sử hay mật khẩu của bạn.",
+        "Ứng dụng không tự gửi dữ liệu công cụ, truy vấn DNS, nội dung quét, hồ sơ, lịch sử hoặc mật khẩu cho nhà phát triển. Việc một máy chủ hoặc dịch vụ do bạn chọn nhận dữ liệu vẫn được mô tả riêng trong chính sách này.",
         "Máy chủ bạn chọn kết nối tới và nhà cung cấp tài liệu bạn chọn để lưu báo cáo hoạt động độc lập theo chính sách riêng của họ.",
         "Báo cáo hoạt động JSON luôn ẩn địa chỉ đích và không chứa mật khẩu hay nội dung phiên.",
-        "Tệp dump MIFARE xuất ra đã che khóa nhưng vẫn nhận diện được thẻ và có thể chứa dữ liệu cá nhân hoặc số dư; hãy xem bản xem trước trước khi lưu hoặc chia sẻ."
+        "Tệp dump MIFARE xuất ra đã che khóa nhưng vẫn nhận diện được thẻ và có thể chứa dữ liệu cá nhân hoặc số dư; hãy xem bản xem trước trước khi lưu hoặc chia sẻ.",
+        "CSV của Scanner không được mã hóa. Nội dung nhận diện là nhạy cảm được che trong bản xuất mặc định; tùy chọn Bao gồm dữ liệu nhạy cảm có thể đưa giá trị đầy đủ vào tệp. Việc nhận diện không bao phủ mọi loại dữ liệu cá nhân; tên danh sách và ghi chú có thể xuất nguyên văn. Hãy kiểm tra tùy chọn và nội dung trước mỗi lần xuất, sao chép hay chia sẻ.",
+        "Nếu bạn chủ động gửi email hỗ trợ, nhà phát triển nhận địa chỉ email, nội dung và tệp đính kèm bạn gửi để phản hồi. Chỉ gửi dữ liệu cần thiết; không gửi mật khẩu, bí mật OTP hay bản quét giấy tờ định danh. Thư được giữ trong thời gian cần thiết để xử lý yêu cầu và nghĩa vụ áp dụng; bạn có thể yêu cầu xem xét hoặc xóa qua địa chỉ ở mục Liên hệ."
       ],
       "sharing_en": [
         "The app includes no advertising, behavioral analytics, remote crash-reporting or remote-configuration SDK and does not sell data.",
-        "The developer does not receive your tool data, profiles, history or passwords.",
+        "The app does not automatically send tool data, DNS queries, scanned content, profiles, history or passwords to the developer. Data received by a server or service you choose is described separately in this policy.",
         "Servers you choose to contact and document providers you choose for saving reports operate independently under their own policies.",
         "Activity JSON reports always hide peer addresses and never contain passwords or session content.",
-        "MIFARE dump exports mask keys, but identify the card and may contain personal or balance data; review the preview before saving or sharing one."
+        "MIFARE dump exports mask keys, but identify the card and may contain personal or balance data; review the preview before saving or sharing one.",
+        "Scanner CSV files are not encrypted. Recognized sensitive values are redacted in the default export; Include sensitive values can put full values in the file. Classification does not identify every kind of personal data; list names and notes may be exported verbatim. Review options and contents before every export, copy or share.",
+        "If you voluntarily send support email, the developer receives the email address, message and attachments you send to respond to your request. Send only what is necessary, without passwords, OTP secrets or identity-document scans. Messages are retained as needed to address the request and applicable obligations; you can request review or deletion through the Contact address."
       ],
       "storage_vi": [
         "Hồ sơ, tên máy nội bộ, tuyến, cài đặt và lịch sử kết nối được lưu trong vùng lưu trữ riêng của ứng dụng trên thiết bị.",
         "Lịch sử kết nối mặc định được giữ 7 ngày; bạn có thể đổi thời hạn, tắt ghi mới hoặc xóa lịch sử trong ứng dụng.",
         "Mật khẩu/token, bộ khóa MIFARE và quan sát chẩn đoán đã lưu được giữ cho đến khi bạn xóa từng mục trong công cụ tương ứng, dùng Xóa tất cả mật khẩu trong client SSH (xóa mọi bản ghi trong kho và khóa của kho), hoặc đặt lại/gỡ ứng dụng. Danh tính máy chủ đã ghim được giữ đến khi đặt lại/gỡ ứng dụng để vẫn phát hiện được khóa máy chủ bị thay đổi.",
         "Cài đặt > Đặt lại yêu cầu Android xóa toàn bộ dữ liệu riêng của ứng dụng. Gỡ cài đặt cũng xóa dữ liệu này.",
-        "Tệp bạn đã xuất ra nơi khác không bị ứng dụng xóa."
+        "Tệp bạn đã xuất ra nơi khác không bị ứng dụng xóa.",
+        "Ở phiên bản có Code Scanner, danh sách và mã đã lưu tồn tại trên thiết bị cho tới khi bạn xóa mục, xóa danh sách, xóa nội dung General hoặc đặt lại/gỡ ứng dụng. Thời hạn 7 ngày của lịch sử kết nối không áp dụng cho danh sách quét. Lệnh xóa tất cả mật khẩu trong SSH không xóa cơ sở dữ liệu Scanner riêng. Giá trị mã và ghi chú được mã hóa; tên danh sách, định dạng mã, loại nội dung, thời điểm và số lần quét là siêu dữ liệu cục bộ không được mã hóa ở cấp trường.",
+        "Che giá trị trên màn hình không xóa dữ liệu gốc. Sao chép có thể đưa đầy đủ giá trị vào clipboard; hệ điều hành và ứng dụng nhận có thể xử lý bản sao ngoài quyền kiểm soát của toolkit. Xóa dữ liệu trong toolkit không xóa clipboard, tệp xuất, bản chia sẻ hay bản sao do dịch vụ bên ngoài giữ."
       ],
       "storage_en": [
         "Profiles, internal host names, routes, settings and connection history are stored in the app's private storage on the device.",
         "Connection history is kept for 7 days by default; you can change the period, stop new recording or clear history in the app.",
         "Saved passwords/tokens, MIFARE key sets and saved diagnostic observations remain until you delete each item in its tool, use Delete all saved passwords in the SSH client (which removes every vault record and the vault key), or reset/uninstall the app. Pinned server identities stay until reset/uninstall so a changed server key is still detected.",
         "Settings > Reset asks Android to remove all app-private data. Uninstalling also removes it.",
-        "Files you exported elsewhere are not removed by the app."
+        "Files you exported elsewhere are not removed by the app.",
+        "In versions with Code Scanner, lists and saved codes remain on-device until you delete entries/lists, clear General or reset/uninstall the app. The connection-history seven-day period does not apply to scan lists. SSH's Delete all saved passwords does not delete the separate Scanner database. Code values and notes are encrypted; list names, symbology, payload type, timestamps and counts are local metadata without field-level encryption.",
+        "Masking a value on-screen does not remove the underlying data. Copy can put the full value on the clipboard; the system and receiving apps may handle that copy outside the toolkit's control. Deleting toolkit data does not delete clipboard contents, exports, shared copies or copies retained by external services."
       ],
       "permissions_vi": [
         "Internet: chỉ cho các công cụ mạng bạn chủ động chạy.",
@@ -232,7 +262,8 @@
         "NFC (tùy chọn): chỉ dùng khi bạn bật công cụ thẻ MIFARE Classic.",
         "Dịch vụ nền trước và thông báo: chỉ dùng trong lúc VPN DNS Local Hosts toàn máy do bạn bật đang chạy, để cho biết VPN đang hoạt động và để bạn dừng nó.",
         "Vị trí chính xác (và vị trí gần đúng đi kèm), trạng thái Wi-Fi và đổi trạng thái Wi-Fi: chỉ dùng cho công cụ Wi-Fi Survey, vì Android chỉ trả kết quả quét Wi-Fi cho ứng dụng có quyền vị trí chính xác. Quyền được hỏi trong công cụ; ứng dụng không đọc tọa độ GPS, không theo dõi vị trí và không dùng vị trí ở chế độ nền. Từ chối quyền chỉ ảnh hưởng tới công cụ này.",
-        "Ứng dụng không yêu cầu quyền vị trí nền, danh bạ, camera, micro hoặc quyền đọc toàn bộ bộ nhớ."
+        "Ứng dụng không yêu cầu quyền vị trí nền, danh bạ, micro hoặc quyền đọc toàn bộ bộ nhớ.",
+        "Camera (chỉ phiên bản có Code Scanner): chỉ hỏi trong công cụ sau Bắt đầu camera, để đọc QR/mã vạch; không ghi ảnh/video. Từ chối quyền không ngăn dùng công cụ khác hoặc danh sách đã lưu. Bản 1.0.2 không có chức năng/quyền camera này. Chọn ảnh dùng trình chọn ảnh hệ thống, không xin quyền đọc toàn bộ thư viện."
       ],
       "permissions_en": [
         "Internet: only for network tools you deliberately run.",
@@ -241,33 +272,38 @@
         "NFC (optional): used only while you arm the MIFARE Classic card tool.",
         "Foreground service and notifications: used only while the whole-phone Local DNS VPN you started is running, to show that it is active and let you stop it.",
         "Precise location (with the accompanying approximate location), Wi-Fi state and change Wi-Fi state: used only by Wi-Fi Survey, because Android returns Wi-Fi scan results only to apps with precise location permission. It is requested inside the tool; the app never reads GPS coordinates, tracks your location or uses location in the background. Denying it affects only this tool.",
-        "The app does not request background location, contacts, camera, microphone or broad storage permissions."
+        "The app does not request background location, contacts, microphone or broad storage permissions.",
+        "Camera (only in versions with Code Scanner): requested inside the tool after Start camera, to read QR/barcodes without recording photos/video. Denial does not block other tools or saved lists. Version 1.0.2 does not include this camera feature/permission. Image selection uses the system photo picker without broad photo-library permission."
       ],
       "security_vi": [
         "Mật khẩu/token, bộ khóa MIFARE và quan sát đã lưu được mã hóa AES-GCM bằng khóa Android Keystore, cần khóa màn hình an toàn và xác thực thiết bị gần đây; chúng được loại khỏi sao lưu và chuyển thiết bị.",
         "Ứng dụng tắt sao lưu Android cho dữ liệu riêng. Kiểm tra TLS xác minh danh tính máy chủ bằng kho tin cậy của hệ thống và không tự tải URL thu hồi/cấp phát để sửa lỗi tin cậy.",
-        "Client từ xa hiển thị chế độ bảo mật trước khi kết nối; host key SSH hoặc chứng thư FTPS/VNC/RDP đã ghim bị thay đổi sẽ dừng kết nối. Ghi block 0 của thẻ cần hai lựa chọn bật riêng trên một thẻ đã quét và ghi được, và bị từ chối với UID toàn số 0."
+        "Client từ xa hiển thị chế độ bảo mật trước khi kết nối; host key SSH hoặc chứng thư FTPS/VNC/RDP đã ghim bị thay đổi sẽ dừng kết nối. Ghi block 0 của thẻ cần hai lựa chọn bật riêng trên một thẻ đã quét và ghi được, và bị từ chối với UID toàn số 0.",
+        "Khóa mã hóa Scanner tách biệt với kho mật khẩu: dùng Android Keystore AES-GCM nhưng không yêu cầu xác thực PIN/sinh trắc học mới cho mỗi lần quét hoặc đọc danh sách. Không coi mã hóa tại chỗ hay che màn hình là bảo đảm an toàn tuyệt đối; bảo vệ thiết bị và kiểm tra dữ liệu trước khi đưa ra ngoài.",
+        "Ứng dụng không tuyên bố mọi giao thức đều được mã hóa. DNS Global dùng UDP 53 không mã hóa như mô tả ở mục 4; Telnet, FTP, HTTP thường và chế độ VNC trực tiếp cũng có giới hạn bảo mật riêng."
       ],
       "security_en": [
         "Saved passwords/tokens, MIFARE key sets and observations are encrypted with AES-GCM using an Android Keystore key that requires a secure screen lock and recent device authentication; they are excluded from backup and device transfer.",
         "The app disables Android backup of its private data. TLS checks verify server identity with the system trust store and never fetch issuer or revocation URLs to repair trust.",
-        "Remote clients show their security mode before connecting; a changed pinned SSH host key or FTPS/VNC/RDP certificate stops the connection. Writing card block 0 requires two separate opt-ins on a scanned writable card and is refused for an all-zero UID."
+        "Remote clients show their security mode before connecting; a changed pinned SSH host key or FTPS/VNC/RDP certificate stops the connection. Writing card block 0 requires two separate opt-ins on a scanned writable card and is refused for an all-zero UID.",
+        "Scanner encryption keys are separate from the password vault: they use Android Keystore AES-GCM without requiring fresh PIN/biometric authentication for each scan or list read. At-rest encryption and screen masking are not guarantees of complete protection; secure your device and review data before taking it outside the app.",
+        "The app does not claim all transports are encrypted. Global DNS uses unencrypted UDP 53 as described in section 4; Telnet, FTP, plain HTTP and direct VNC also have their own security limits."
       ],
       "children_vi": [
         "Ứng dụng dành cho quản trị viên hệ thống, không hướng tới trẻ em, không yêu cầu khai báo tuổi và không tạo tài khoản.",
-        "Ứng dụng không thu thập dữ liệu cá nhân cho nhà phát triển ở bất kỳ độ tuổi nào."
+        "Ứng dụng không tự gửi dữ liệu cá nhân của người dùng cho nhà phát triển. Nếu người giám hộ cho rằng trẻ đã gửi thông tin qua email hỗ trợ, vui lòng liên hệ để yêu cầu xem xét hoặc xóa dữ liệu thư do nhà phát triển quản lý."
       ],
       "children_en": [
         "The app is intended for system administrators, is not directed at children, asks for no age information and creates no accounts.",
-        "The app collects no personal data for the developer from users of any age."
+        "The app does not automatically transmit users' personal data to the developer. If a guardian believes a child sent information through support email, contact us to request review or deletion of message data under the developer's control."
       ],
       "rights_vi": [
-        "Bạn quyết định dữ liệu nào được nhập, lưu hoặc xuất, và có thể xóa hồ sơ, lịch sử, mật khẩu đã lưu, bộ khóa MIFARE và quan sát đã lưu trong ứng dụng hoặc xóa toàn bộ dữ liệu như mô tả ở mục 6.",
-        "Vì nhà phát triển không nhận dữ liệu của bạn, các yêu cầu truy cập hoặc xóa được thực hiện trực tiếp trên thiết bị. Câu hỏi về quyền riêng tư có thể gửi tới email ở mục 13."
+        "Bạn có thể dừng VPN, thu hồi quyền camera/vị trí/thông báo trong cài đặt Android, xóa dữ liệu trong từng công cụ hoặc yêu cầu Android xóa dữ liệu ứng dụng. Với phiên bản có Scanner, có thể xóa mã hoặc danh sách riêng; General có thể xóa nội dung nhưng vẫn tồn tại.",
+        "Nhà phát triển không truy cập từ xa dữ liệu chỉ nằm trên điện thoại. Với thông tin bạn đã gửi trực tiếp qua email hỗ trợ, bạn có thể yêu cầu truy cập, sửa hoặc xóa bằng email ở mục 13. Đối với bản sao do máy chủ, trình duyệt, ứng dụng nhận hay nhà cung cấp tệp bạn chọn giữ, hãy dùng công cụ/quy trình của bên đó."
       ],
       "rights_en": [
-        "You decide what is entered, saved or exported, and can delete profiles, history, saved passwords, MIFARE key sets and saved observations in the app or remove all data as described in section 6.",
-        "Because the developer receives none of your data, access or deletion requests are fulfilled directly on the device. Privacy questions can be sent to the email in section 13."
+        "You can stop the VPN, revoke camera/location/notification permissions in Android settings, delete data in individual tools or ask Android to clear app data. In versions with Scanner, codes and custom lists can be deleted separately; General can be cleared and remains available.",
+        "The developer cannot remotely access data stored only on your phone. For information you sent directly through support email, request access, correction or deletion at the section 13 address. For copies held by servers, browsers, receiving apps or file providers you selected, use those services' controls and procedures."
       ],
       "website_vi": [
         "Trang chính sách này là website tĩnh. Chúng tôi không thêm quảng cáo, công cụ phân tích, biểu mẫu hoặc mã theo dõi vào website.",
