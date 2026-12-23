@@ -332,6 +332,7 @@
         "Cài đặt: ngôn ngữ, kiểu bàn cờ và quân cờ, âm thanh, rung, luật chơi.",
         "Tệp bạn tự chọn: tệp PGN để nhập hoặc xuất ván cờ và tệp sao lưu của LocChess.",
         "Khi chơi qua Wi-Fi: tên hiển thị (mặc định là tên thiết bị trong cài đặt Android hoặc mẫu máy, bạn đổi được), một mã ngẫu nhiên do ứng dụng tạo, địa chỉ của thiết bị trong mạng nội bộ và nước đi của ván đang chơi.",
+        "Khi dùng Sàn đấu AI: tên chương trình và tên model của mỗi AI, nước đi, lời bình do AI gửi, và địa chỉ của điện thoại trong mạng nội bộ. Ứng dụng không hỏi và không lưu mật khẩu hay khóa API.",
         "Địa chỉ email và nội dung thư nếu bạn chủ động liên hệ với nhà phát triển."
       ],
       "data_access_en": [
@@ -340,83 +341,94 @@
         "Settings: language, board and piece style, sound, vibration and playing rules.",
         "Files you choose: PGN files for importing or exporting games, and LocChess backup files.",
         "When you play over Wi-Fi: a display name (by default the device name from Android settings or the phone model; you can change it), a random identifier created by the app, the device's address on the local network, and the moves of the current game.",
+        "When you use the AI Arena: the program and model name of each AI, the moves, any comments the AI sends, and the phone's address on the local network. The app does not ask for or store passwords or API keys.",
         "Your email address and message if you choose to contact the developer."
       ],
       "purposes_vi": [
         "Lưu, chơi tiếp, xem lại và phân tích ván cờ.",
         "Tính hệ số, chọn câu đố và gợi ý bài học phù hợp với bạn.",
         "Tìm thiết bị khác trong cùng mạng và chơi giữa hai máy khi bạn mở màn hình Chơi qua Wi-Fi.",
-        "Sao lưu, khôi phục, nhập và xuất ván cờ theo yêu cầu của bạn.",
+        "Cho hai AI trên máy tính của bạn đấu với nhau, và hiện trận đấu trên điện thoại và trong trình duyệt máy tính.",
+        "Sao lưu, khôi phục, nhập, xuất và tạo video ván cờ theo yêu cầu của bạn.",
         "Trả lời khi bạn liên hệ qua email."
       ],
       "purposes_en": [
         "Save, resume, replay and review your games.",
         "Calculate ratings, choose puzzles and suggest suitable lessons.",
         "Find another device on the same network and play between two devices when you open the Play over Wi-Fi screen.",
-        "Back up, restore, import and export games when you ask for it.",
+        "Let two AIs on your computer play each other, and show the match on the phone and in the computer's browser.",
+        "Back up, restore, import and export games, and make videos of them, when you ask for it.",
         "Answer you when you contact us by email."
       ],
       "processing_vi": [
         "Máy chơi cờ, phân tích ván, câu đố và bài học đều chạy trên thiết bị của bạn. Ứng dụng dùng được khi không có mạng.",
         "Chơi qua Wi-Fi: chỉ khi bạn mở màn hình này, ứng dụng mới thông báo tên hiển thị và mã ngẫu nhiên trong mạng nội bộ để máy khác tìm thấy. Khi chơi, hai máy kết nối trực tiếp với nhau và trao đổi tên, mã ngẫu nhiên, phiên bản ứng dụng, thông tin ván và nước đi. Dữ liệu không đi qua máy chủ của nhà phát triển.",
         "Kết nối giữa hai máy không được mã hóa, nên người có quyền theo dõi cùng mạng có thể đọc được. Hãy chơi trên mạng bạn tin tưởng và không đặt thông tin riêng tư làm tên hiển thị.",
-        "Ứng dụng có sẵn chức năng tải gói bổ sung tùy chọn, nhưng phiên bản 1.0.0 chưa cấu hình địa chỉ tải nên không hiển thị mục này và không kết nối tới máy chủ tải nào.",
+        "Sàn đấu AI: chỉ khi bạn mở màn hình này, điện thoại mới nhận kết nối từ các thiết bị trong mạng nội bộ. Trang thiết lập cần mã 6 số hiện trên điện thoại, và mỗi AI dùng một địa chỉ riêng cho trận đó. Kết nối này không được mã hóa, nên hãy dùng mạng bạn tin tưởng. Khi bạn rời màn hình, điện thoại ngừng nhận kết nối.",
+        "Các AI không nằm trong LocChess. Chúng là chương trình bạn tự chạy trên máy tính bằng tài khoản của mình, và có thể gửi thế cờ, nước đi tới nhà cung cấp của chúng theo chính sách của nhà cung cấp đó.",
+        "Ứng dụng có sẵn chức năng tải gói bổ sung tùy chọn, nhưng các phiên bản đến 1.1.0 chưa cấu hình địa chỉ tải nên không hiển thị mục này và không kết nối tới máy chủ tải nào.",
         "Một số nút mở trang web trong trình duyệt, ví dụ ván gốc của câu đố trên lichess.org, mã nguồn mở trên GitHub hoặc chính sách này. Khi bạn bấm, trang đó áp dụng chính sách riêng của họ."
       ],
       "processing_en": [
         "The chess engine, game review, puzzles and lessons all run on your device. The app works without a network.",
         "Play over Wi-Fi: only while you have this screen open does the app announce your display name and random identifier on the local network so another device can find it. During play the two devices connect directly and exchange names, random identifiers, the app version, game details and moves. This data does not pass through a developer-operated server.",
         "The connection between the two devices is not encrypted, so somebody able to monitor the same network could read it. Play on a network you trust and do not use private information as your display name.",
-        "The app contains a feature for optional extra downloads, but version 1.0.0 has no download address configured, so it does not show this section and does not contact any download server.",
+        "AI Arena: only while you have this screen open does the phone accept connections from devices on the local network. The setup page needs the 6-digit code shown on the phone, and each AI uses its own address for that match. This connection is not encrypted, so use a network you trust. When you leave the screen, the phone stops accepting connections.",
+        "The AIs are not part of LocChess. They are programs you run on your computer with your own accounts, and they can send positions and moves to their providers under those providers' policies.",
+        "The app contains a feature for optional extra downloads, but versions up to 1.1.0 have no download address configured, so it does not show this section and does not contact any download server.",
         "Some buttons open a web page in your browser, such as a puzzle's original game on lichess.org, the open-source code on GitHub, or this policy. When you tap one, that site's own policy applies."
       ],
       "sharing_vi": [
         "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi hoặc báo lỗi từ xa, không bán dữ liệu và không tự gửi ván cờ hay thống kê cho nhà phát triển.",
         "Người chơi ở máy kia nhận tên hiển thị, mã ngẫu nhiên, phiên bản ứng dụng và nước đi khi hai bạn chơi qua Wi-Fi, và ván cờ được lưu trên cả hai máy.",
-        "Khi bạn chia sẻ PGN, sao chép thế cờ hoặc lưu tệp, ứng dụng hoặc dịch vụ bạn chọn sẽ nhận nội dung đó, có thể gồm tên người chơi và ngày chơi.",
+        "Khi dùng Sàn đấu AI, các chương trình AI trên máy tính của bạn nhận thế cờ và nước đi, và trình duyệt đã nhập đúng mã nhận trận đấu trực tiếp.",
+        "Khi bạn chia sẻ PGN hoặc video, sao chép thế cờ hoặc lưu tệp, ứng dụng hoặc dịch vụ bạn chọn sẽ nhận nội dung đó, có thể gồm tên người chơi và ngày chơi.",
         "Nếu bật sao lưu của Android, hệ thống có thể lưu dữ liệu ứng dụng vào tài khoản Google của bạn hoặc chuyển sang thiết bị mới. Google xử lý bản sao đó; nhà phát triển không truy cập được.",
         "Google Play có thể cung cấp cho nhà phát triển số liệu cài đặt và báo cáo lỗi theo cài đặt thiết bị và chính sách của Google. Việc này do Google Play thực hiện, không phải do mã của LocChess gửi."
       ],
       "sharing_en": [
         "The app includes no advertising, behavioral analytics or remote crash-reporting SDK, does not sell data, and does not send games or statistics to the developer.",
         "The player on the other device receives your display name, random identifier, app version and moves when you play over Wi-Fi, and the game is saved on both devices.",
-        "When you share a PGN, copy a position or save a file, the app or service you choose receives that content, which can include player names and the date of the game.",
+        "When you use the AI Arena, the AI programs on your computer receive the position and moves, and a browser that has entered the right code receives the live match.",
+        "When you share a PGN or a video, copy a position or save a file, the app or service you choose receives that content, which can include player names and the date of the game.",
         "If Android backup is turned on, the system may save app data to your Google account or transfer it to a new device. Google handles that copy; the developer cannot access it.",
         "Google Play may give the developer installation figures and crash reports, depending on your device settings and Google's policies. Google Play does this; it is not sent by LocChess code."
       ],
       "storage_vi": [
         "Ván cờ, hệ số, tiến độ và cài đặt được lưu trong vùng riêng của ứng dụng trên thiết bị và không tự xóa theo thời hạn.",
         "Bạn có thể xóa từng ván trong Ván cờ của tôi. Để xóa toàn bộ, chọn Xóa bộ nhớ (Xóa dữ liệu) trong phần thông tin ứng dụng của Android hoặc gỡ cài đặt.",
-        "Các thao tác trên không xóa tệp PGN hay tệp sao lưu bạn đã lưu ở nơi khác, ván cờ trên máy của người chơi kia, hoặc bản sao lưu của Android. Hãy quản lý bản sao lưu trong tài khoản Google của bạn.",
+        "Video ván cờ chỉ được tạo khi bạn chọn, và lưu trong thư mục Movies/LocChess của thiết bị, nơi các ứng dụng có quyền xem video có thể thấy. Video vẫn còn sau khi gỡ ứng dụng; bạn xóa bằng ứng dụng thư viện hoặc quản lý tệp.",
+        "Xóa ván cờ hoặc dữ liệu ứng dụng không xóa video, tệp PGN hay tệp sao lưu bạn đã lưu ở nơi khác, ván cờ trên máy của người chơi kia, hoặc bản sao lưu của Android. Hãy quản lý bản sao lưu trong tài khoản Google của bạn.",
         "Tệp sao lưu của LocChess chứa ván cờ, tiến độ và cài đặt, và không được mã hóa. Hãy lưu ở nơi bạn tin tưởng.",
         "Thư hỗ trợ có thể được giữ trong hộp thư để xử lý yêu cầu; bạn có thể yêu cầu xóa."
       ],
       "storage_en": [
         "Games, ratings, progress and settings are stored in the app's private storage on your device, with no automatic deletion period.",
         "You can delete individual games in My games. To delete everything, choose Clear storage (Clear data) in Android's app settings or uninstall the app.",
-        "This does not delete PGN or backup files you saved elsewhere, games on the other player's device, or Android backups. Manage backups in your own Google account.",
+        "Game videos are made only when you choose to, and are saved in the device's Movies/LocChess folder, where apps allowed to see your videos can find them. They stay after you uninstall the app; delete them in your gallery or file manager.",
+        "Deleting games or app data does not delete videos, PGN or backup files you saved elsewhere, games on the other player's device, or Android backups. Manage backups in your own Google account.",
         "A LocChess backup file contains your games, progress and settings, and is not encrypted. Keep it somewhere you trust.",
         "Support emails may be kept in the mailbox to handle your request; you can ask for them to be deleted."
       ],
       "permissions_vi": [
-        "Mạng (INTERNET): Android yêu cầu quyền này để hai máy kết nối trực tiếp trong mạng nội bộ và cho chức năng tải gói tùy chọn nêu ở mục 4.",
-        "Mạng cục bộ (ACCESS_LOCAL_NETWORK): trên phiên bản Android có quyền này, ứng dụng chỉ hỏi ở màn hình Chơi qua Wi-Fi. Bạn có thể từ chối và vẫn dùng mọi chức năng khác.",
-        "Tệp: dùng trình chọn tệp của Android; ứng dụng chỉ mở hoặc ghi tệp bạn chọn.",
+        "Mạng (INTERNET): Android yêu cầu quyền này để hai máy kết nối trực tiếp trong mạng nội bộ, để máy tính của bạn kết nối tới Sàn đấu AI và cho chức năng tải gói tùy chọn nêu ở mục 4.",
+        "Mạng cục bộ (ACCESS_LOCAL_NETWORK): trên phiên bản Android có quyền này, ứng dụng chỉ hỏi ở màn hình Chơi qua Wi-Fi và Sàn đấu AI. Bạn có thể từ chối và vẫn dùng mọi chức năng khác.",
+        "Tệp: dùng trình chọn tệp của Android; ứng dụng chỉ mở hoặc ghi tệp bạn chọn, và ghi video ván cờ do bạn tạo.",
         "Ứng dụng không yêu cầu quyền vị trí, danh bạ, camera, micro, thông báo hoặc đọc toàn bộ bộ nhớ."
       ],
       "permissions_en": [
-        "Network (INTERNET): Android requires this permission for the direct connection between two devices on the local network and for the optional download feature described in section 4.",
-        "Local network (ACCESS_LOCAL_NETWORK): on Android versions that have this permission, the app asks only on the Play over Wi-Fi screen. You can refuse and still use everything else.",
-        "Files: the app uses Android's file picker and only opens or writes files you choose.",
+        "Network (INTERNET): Android requires this permission for the direct connection between two devices on the local network, for connections from your computer to the AI Arena, and for the optional download feature described in section 4.",
+        "Local network (ACCESS_LOCAL_NETWORK): on Android versions that have this permission, the app asks only on the Play over Wi-Fi and AI Arena screens. You can refuse and still use everything else.",
+        "Files: the app uses Android's file picker and only opens or writes files you choose, and writes the game videos you make.",
         "The app does not request location, contacts, camera, microphone, notification or full storage permissions."
       ],
       "security_vi": [
         "Dữ liệu trong ứng dụng nằm trong vùng lưu trữ riêng do Android bảo vệ. Ứng dụng không có mật khẩu riêng hoặc lớp mã hóa riêng.",
-        "Kết nối Wi-Fi giữa hai máy và tệp sao lưu không được mã hóa, như nêu ở mục 4 và 6. Không có biện pháp nào bảo đảm an toàn tuyệt đối."
+        "Kết nối Wi-Fi giữa hai máy, kết nối của Sàn đấu AI và tệp sao lưu không được mã hóa, như nêu ở mục 4 và 6. Không có biện pháp nào bảo đảm an toàn tuyệt đối."
       ],
       "security_en": [
         "Data in the app is kept in private storage protected by Android. The app has no separate password or encryption of its own.",
-        "The Wi-Fi connection between two devices and backup files are not encrypted, as described in sections 4 and 6. No measure guarantees absolute security."
+        "The Wi-Fi connection between two devices, the AI Arena connection and backup files are not encrypted, as described in sections 4 and 6. No measure guarantees absolute security."
       ],
       "children_vi": [
         "Ứng dụng không hỏi tuổi, không tạo tài khoản và không thu thập hồ sơ trẻ em. Người lớn nên giúp trẻ chọn tên hiển thị không chứa thông tin riêng khi chơi qua Wi-Fi.",

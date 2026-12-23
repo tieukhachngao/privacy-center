@@ -21,9 +21,16 @@ def title(item):
 def images(item, lang):
     out = ''
     for name in item['images']:
-        path = f'assets/locchess/guides/{version}/{lang}/{name}.png'
+        # A screen that has not changed keeps its picture from the newest older version.
+        folders = sorted((ROOT / 'assets/locchess/guides').iterdir(), key=lambda p: [int(n) for n in p.name.split('.')] if p.name[0].isdigit() else [0], reverse=True)
+        path = next(p for p in (f'assets/locchess/guides/{f.name}/{lang}/{name}.png' for f in folders) if (ROOT / p).is_file())
         width, height = struct.unpack('>II', (ROOT / path).read_bytes()[16:24])
-        out += f'<figure><img src="../../{path}" width="{width}" height="{height}" loading="lazy" alt="LocChess: {e(item["title_" + lang])}"></figure>'
+        # Pictures of a computer screen take the full width; every picture opens in its real size.
+        wide = ' style="flex:1 1 100%;width:100%;max-width:100%;grid-column:1/-1"' if width > height else ''
+        big = ' style="width:100%;max-width:100%;height:auto"' if wide else ''
+        caption = item.get(f'captions_{lang}', {}).get(name, '')
+        out += (f'<figure{wide}><a href="../../{path}" target="_blank" rel="noopener"><img src="../../{path}" width="{width}" height="{height}"{big} loading="lazy" '
+                f'alt="LocChess: {e(caption or item["title_" + lang])}"></a>{f"<figcaption>{e(caption)}</figcaption>" if caption else ""}</figure>')
     return f'<div class="screenshots">{out}</div>' if out else ''
 
 def links(item, lang):

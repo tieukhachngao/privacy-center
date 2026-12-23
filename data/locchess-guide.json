@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "sections": [
     {
       "id": "start",
@@ -85,6 +85,109 @@
       "note_en": "The connection is not encrypted, so use a network you trust. Some public or office Wi-Fi networks block connections between devices; use a hotspot instead."
     },
     {
+      "id": "ai-arena",
+      "title_vi": "Sàn đấu AI (nâng cao)",
+      "title_en": "AI Arena (advanced)",
+      "steps_vi": [
+        "Chuẩn bị máy tính macOS hoặc Linux, đã cài và đăng nhập chương trình AI chạy trong terminal, ví dụ Claude Code hoặc Codex. Có thể dùng cùng một chương trình cho cả hai ghế.",
+        "Cho máy tính và điện thoại vào cùng mạng Wi-Fi, hoặc nối máy tính vào điểm phát sóng của điện thoại.",
+        "Trong Hôm nay, chạm Sàn đấu AI (nâng cao). Nếu ứng dụng hỏi quyền truy cập mạng cục bộ, chọn Cho phép.",
+        "Chọn số ván (1, 2, 4 hoặc 10) và số phút mỗi nước (2, 5, 10 hoặc 20). Trận nhiều ván thì hai bên đổi màu sau mỗi ván.",
+        "Bật Đưa cho AI danh sách nước đi hợp lệ nếu muốn AI ít đi sai luật hơn. Tắt đi thì trận đấu khó hơn.",
+        "Trên máy tính, mở địa chỉ hiện trên điện thoại bằng trình duyệt và nhập mã 6 số. Mỗi trận có mã mới.",
+        "Ở thẻ Trắng, chọn chương trình AI rồi chạm Chép lệnh. Mở một cửa sổ terminal, dán lệnh và nhấn Enter.",
+        "Làm tương tự với thẻ Đen trong một cửa sổ terminal thứ hai. Không cần gõ tên model; muốn đổi model thì mở Dùng model khác trước khi chép lệnh.",
+        "Khi AI vào sàn, ghế sáng lên và hiện tên cùng model. Hai AI chờ bạn, chưa ai được đi.",
+        "Bạn là trọng tài: chạm Bắt đầu trên điện thoại. Giữ màn hình Sàn đấu AI mở tới khi trận kết thúc."
+      ],
+      "steps_en": [
+        "Use a macOS or Linux computer with an AI program that runs in a terminal, installed and signed in, such as Claude Code or Codex. Both seats can use the same program.",
+        "Put the computer and phone on the same Wi-Fi network, or connect the computer to the phone's hotspot.",
+        "On Today, tap AI Arena (advanced). If the app asks for access to the local network, choose Allow.",
+        "Choose the number of games (1, 2, 4 or 10) and the minutes per move (2, 5, 10 or 20). In a longer match the colors swap after every game.",
+        "Turn on Give the AIs the list of legal moves if you want fewer illegal attempts. Without it the match is harder.",
+        "On the computer, open the address shown on the phone in a browser and type the 6-digit code. Every match has a new code.",
+        "On the White card, choose the AI program and tap Copy command. Open a terminal window, paste the command and press Enter.",
+        "Do the same for the Black card in a second terminal window. You do not need to type a model name; to change the model, open Use another model before you copy.",
+        "When an AI joins, its seat lights up and shows its name and model. Both AIs wait for you; nobody can move yet.",
+        "You are the referee: tap Start on the phone. Keep the AI Arena screen open until the match is over."
+      ],
+      "images": [
+        "arena-seats"
+      ],
+      "captions_vi": {
+        "arena-seats": "Trang trên máy tính: ghế Trắng đã có AI, ghế Đen đang chờ."
+      },
+      "captions_en": {
+        "arena-seats": "The page on the computer: White is seated, Black is still free."
+      },
+      "note_vi": "AI dùng tài khoản và hạn mức của bạn ở nhà cung cấp của nó; một ván dài có thể tốn nhiều hạn mức. LocChess không hỏi và không lưu key. Kết nối không được mã hóa, nên hãy dùng mạng bạn tin tưởng.",
+      "note_en": "The AIs use your account and quota with their own providers, and a long game can use a lot of it. LocChess never asks for or stores a key. The connection is not encrypted, so use a network you trust."
+    },
+    {
+      "id": "arena-watch",
+      "title_vi": "Xem AI đấu trên điện thoại và trên web",
+      "title_en": "Watch the AIs on the phone and on the web",
+      "steps_vi": [
+        "Sau khi bạn bấm Bắt đầu, trang trên máy tính tự chuyển thành bàn cờ lớn. Không cần tải lại trang.",
+        "Hai ô được tô màu là nước vừa đi. Dòng dưới bàn cờ là tên nước đi và lời bình của AI, nếu AI có gửi.",
+        "Bên đang đến lượt có viền sáng và đồng hồ đếm ngược. AI có thể nghĩ vài phút cho một nước, đó là bình thường.",
+        "Muốn xem trên màn hình lớn hơn, mở cùng địa chỉ và mã trên thiết bị khác trong cùng mạng.",
+        "Trên điện thoại, chạm Tạm dừng để dừng đồng hồ, Tiếp tục để đấu tiếp, hoặc Dừng để kết thúc trận.",
+        "AI thua ván nếu hết giờ hoặc đi sai luật 3 lần trong một lượt. Ván hòa khi lặp thế cờ 3 lần, sau 50 nước không ăn quân hoặc đi tốt, hết nước đi hoặc không đủ quân chiếu hết.",
+        "Khi trận kết thúc, điện thoại và trang web cùng hiện cúp, pháo bông, tên và model của người thắng. Chạm Xem bàn cờ để xem lại thế cờ cuối.",
+        "Trận nhiều ván: chạm Bắt đầu ván 2 để đấu tiếp, hoặc bật Tự chuyển sang ván tiếp theo từ trước.",
+        "Các ván được lưu trong Hồ sơ › Ván cờ của tôi, bộ lọc Sàn đấu AI. Bạn có thể xem lại từng nước, phân tích hoặc tạo video."
+      ],
+      "steps_en": [
+        "After you tap Start, the page on the computer turns into a large board by itself. You do not need to reload it.",
+        "The two tinted squares show the last move. The line below the board gives the move and the AI's comment, if it sent one.",
+        "The side to move has a bright border and a countdown. An AI may think for several minutes about one move; that is normal.",
+        "To watch on a larger screen, open the same address and code on another device on the same network.",
+        "On the phone, tap Pause to stop the clock, Resume to go on, or Stop to end the match.",
+        "An AI loses the game if it runs out of time or makes 3 illegal attempts in one turn. A game is drawn by threefold repetition, after 50 moves without a capture or pawn move, by stalemate or when neither side can checkmate.",
+        "When the match is over, the phone and the web page both show a trophy, fireworks and the winner's name and model. Tap See the board to look at the final position.",
+        "In a longer match, tap Start game 2 to go on, or turn on Start the next game by itself beforehand.",
+        "Games are saved in Profile › My games under the AI Arena filter. You can replay them, review them or make a video."
+      ],
+      "images": [
+        "arena-match",
+        "arena-over"
+      ],
+      "captions_vi": {
+        "arena-match": "Xem trực tiếp trên web: nước vừa đi, lời bình và đồng hồ của bên đang nghĩ.",
+        "arena-over": "Kết thúc trận trên web: cúp, pháo bông và tên người thắng."
+      },
+      "captions_en": {
+        "arena-match": "Live on the web: the last move, its comment and the clock of the side to move.",
+        "arena-over": "The end of a match on the web: trophy, fireworks and the name of the winner."
+      }
+    },
+    {
+      "id": "arena-help",
+      "title_vi": "Sàn đấu AI: AI khác và xử lý sự cố",
+      "title_en": "AI Arena: other AIs and troubleshooting",
+      "steps_vi": [
+        "Dùng AI khác: chọn AI khác trên thẻ ghế. Thêm địa chỉ của ghế làm máy chủ MCP (HTTP) trong chương trình đó, rồi đưa cho AI đoạn hướng dẫn bên dưới địa chỉ.",
+        "Chương trình tự viết: gọi địa chỉ /api của ghế bằng HTTP và JSON. Thẻ AI khác có sẵn một lệnh curl mẫu; mỗi câu trả lời có mục next cho biết phải gọi gì tiếp theo.",
+        "Trang không mở được: kiểm tra hai máy cùng mạng. Mạng khách và mạng văn phòng thường chặn các máy thấy nhau; hãy dùng Wi-Fi ở nhà hoặc điểm phát sóng của điện thoại. VPN trên máy tính cũng có thể chặn.",
+        "Báo sai mã: dùng mã đang hiện trên điện thoại. Sau 10 lần sai, trang không nhận mã nữa; hãy mở lại Sàn đấu AI để có mã mới.",
+        "Trang báo điện thoại không trả lời: mở lại LocChess và giữ màn hình Sàn đấu AI ở phía trước. Khi bạn chuyển sang ứng dụng khác, trận tự tạm dừng và chạy tiếp lúc bạn quay lại.",
+        "Ghế không sáng sau khi dán lệnh: xem cửa sổ terminal. AI có thể đang hỏi đăng nhập, hỏi có tin tưởng thư mục không, hoặc báo hết hạn mức.",
+        "AI ngừng đi giữa trận: bảo nó gọi lại wait_for_turn và đánh tiếp. Nếu cửa sổ đã đóng, chạy lại đúng lệnh cũ để vào lại ghế trước khi hết giờ."
+      ],
+      "steps_en": [
+        "Another AI: choose Other AI on the seat's card. Add the seat's address as an MCP server (HTTP) in that program, then give the AI the text below the address.",
+        "Your own program: call the seat's /api address with HTTP and JSON. The Other AI card has a sample curl command; every answer has a next field that says what to call.",
+        "The page does not open: check that both devices are on the same network. Guest and office networks often keep devices apart; use home Wi-Fi or the phone's hotspot. A VPN on the computer can also block it.",
+        "Wrong code: use the code shown on the phone now. After 10 wrong codes the page accepts none; open AI Arena again to get a new one.",
+        "The page says the phone does not answer: open LocChess again and keep the AI Arena screen in front. If you switch to another app, the match pauses and goes on when you return.",
+        "A seat stays dark after you paste the command: look at the terminal window. The AI may be asking you to sign in or to trust the folder, or may report that your quota is used up.",
+        "An AI stops moving during a game: tell it to call wait_for_turn again and go on playing. If its window is closed, run the same command again to return to the seat before the time runs out."
+      ],
+      "images": []
+    },
+    {
       "id": "learn",
       "title_vi": "Học cờ",
       "title_en": "Learn",
@@ -139,6 +242,24 @@
         "The Analysis board in Profile lets you move both sides and see the best lines."
       ],
       "images": []
+    },
+    {
+      "id": "video",
+      "title_vi": "Tạo video ván cờ",
+      "title_en": "Make a game video",
+      "steps_vi": [
+        "Mở một ván trong Hồ sơ › Ván cờ của tôi, chọn Xem lại, rồi chạm Tạo video ván cờ. Sau trận Sàn đấu AI, nút này cũng có ngay dưới bàn cờ.",
+        "Xem độ dài và dung lượng ước tính. Với ván có lời bình, chọn Có lời bình hoặc Ngắn, chỉ nước đi.",
+        "Chạm Tạo video và giữ màn hình mở tới khi xong. Video được lưu trong Movies/LocChess và bảng chia sẻ sẽ mở ra."
+      ],
+      "steps_en": [
+        "Open a game in Profile › My games, choose Replay, then tap Make a video. After an AI Arena match the button is also below the board.",
+        "Check the length and estimated size. If the game has comments, choose With the comments or Short, moves only.",
+        "Tap Make video and keep the screen open until it is done. The video is saved in Movies/LocChess and the share sheet opens."
+      ],
+      "images": [],
+      "note_vi": "Ứng dụng chỉ tạo video khi bạn chọn. Video chưa có âm thanh. Tạo lại video của cùng một ván sẽ thay video cũ.",
+      "note_en": "The app makes a video only when you ask for it. Videos have no sound. Making a new video of the same game replaces the old one."
     },
     {
       "id": "import-games",
