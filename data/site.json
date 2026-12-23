@@ -138,11 +138,11 @@
       "slug": "sysadmin-toolkit",
       "name": "SysAdmin Toolkit",
       "effective_date": "2026-12-21",
-      "subtitle_vi": "Bộ công cụ chẩn đoán mạng và quản trị hệ thống chạy trên Android",
-      "subtitle_en": "Network diagnostics and system administration toolkit for Android",
+      "subtitle_vi": "Chẩn đoán mạng, quản trị hệ thống và quét mã QR/mã vạch trên Android",
+      "subtitle_en": "Network diagnostics, system administration and QR/barcode scanning for Android",
       "package_id": "com.sysadmintoolkit",
-      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán và quản trị các hệ thống, mạng và thẻ mà bạn được phép quản lý. Ứng dụng cung cấp tiện ích ngoại tuyến, công cụ chẩn đoán mạng, client từ xa, NFC và Local Hosts với chế độ DNS toàn điện thoại tùy chọn. Các phiên bản có Code Scanner còn hỗ trợ quét QR/mã vạch và danh sách mã trên thiết bị. Tính năng và quyền phụ thuộc vào phiên bản bạn cài đặt; bản 1.0.2 chưa có Code Scanner. Không cần đăng ký tài khoản và không có máy chủ trung gian của nhà phát triển.",
-      "summary_en": "SysAdmin Toolkit helps you diagnose and administer systems, networks and cards you are authorized to manage. It provides offline utilities, network diagnostics, remote clients, NFC and Local Hosts with optional whole-phone DNS. Versions that include Code Scanner also support on-device QR/barcode scanning and code lists. Features and permissions depend on the version installed; version 1.0.2 does not include Code Scanner. No registration or developer-operated intermediary server is required.",
+      "summary_vi": "SysAdmin Toolkit giúp bạn chẩn đoán và quản trị các hệ thống, mạng và thẻ mà bạn được phép quản lý. Ứng dụng cung cấp tiện ích ngoại tuyến, công cụ chẩn đoán mạng, client từ xa, NFC và Local Hosts với chế độ DNS toàn điện thoại tùy chọn. Từ bản 1.0.3, ứng dụng có thêm Code Scanner để quét QR/mã vạch và lưu danh sách mã trên thiết bị. Tính năng và quyền phụ thuộc vào phiên bản bạn cài đặt. Không cần đăng ký tài khoản và không có máy chủ trung gian của nhà phát triển.",
+      "summary_en": "SysAdmin Toolkit helps you diagnose and administer systems, networks and cards you are authorized to manage. It provides offline utilities, network diagnostics, remote clients, NFC and Local Hosts with optional whole-phone DNS. Since version 1.0.3, the app also includes Code Scanner for on-device QR/barcode scanning and code lists. Features and permissions depend on the version installed. No registration or developer-operated intermediary server is required.",
       "data_access_vi": [
         "Thông tin bạn nhập vào công cụ: địa chỉ IP, tên miền, cổng, đường dẫn, văn bản, tệp nhật ký, chứng chỉ hoặc JSON/XML để xử lý trên thiết bị.",
         "Hồ sơ máy chủ bạn lưu trong Hosts (tên, địa chỉ, cổng, tên người dùng, thẻ) và danh sách tên máy nội bộ, tuyến định tuyến bạn tự tạo.",
@@ -263,7 +263,7 @@
         "Dịch vụ nền trước và thông báo: chỉ dùng trong lúc VPN DNS Local Hosts toàn máy do bạn bật đang chạy, để cho biết VPN đang hoạt động và để bạn dừng nó.",
         "Vị trí chính xác (và vị trí gần đúng đi kèm), trạng thái Wi-Fi và đổi trạng thái Wi-Fi: chỉ dùng cho công cụ Wi-Fi Survey, vì Android chỉ trả kết quả quét Wi-Fi cho ứng dụng có quyền vị trí chính xác. Quyền được hỏi trong công cụ; ứng dụng không đọc tọa độ GPS, không theo dõi vị trí và không dùng vị trí ở chế độ nền. Từ chối quyền chỉ ảnh hưởng tới công cụ này.",
         "Ứng dụng không yêu cầu quyền vị trí nền, danh bạ, micro hoặc quyền đọc toàn bộ bộ nhớ.",
-        "Camera (chỉ phiên bản có Code Scanner): chỉ hỏi trong công cụ sau Bắt đầu camera, để đọc QR/mã vạch; không ghi ảnh/video. Từ chối quyền không ngăn dùng công cụ khác hoặc danh sách đã lưu. Bản 1.0.2 không có chức năng/quyền camera này. Chọn ảnh dùng trình chọn ảnh hệ thống, không xin quyền đọc toàn bộ thư viện."
+        "Camera (Code Scanner, từ bản 1.0.3): chỉ hỏi trong công cụ sau Bắt đầu camera, để đọc QR/mã vạch; không ghi ảnh/video. Từ chối quyền không ngăn dùng công cụ khác hoặc danh sách đã lưu. Các bản trước 1.0.3 không có chức năng/quyền camera này. Chọn ảnh dùng trình chọn ảnh hệ thống, không xin quyền đọc toàn bộ thư viện."
       ],
       "permissions_en": [
         "Internet: only for network tools you deliberately run.",
@@ -273,7 +273,7 @@
         "Foreground service and notifications: used only while the whole-phone Local DNS VPN you started is running, to show that it is active and let you stop it.",
         "Precise location (with the accompanying approximate location), Wi-Fi state and change Wi-Fi state: used only by Wi-Fi Survey, because Android returns Wi-Fi scan results only to apps with precise location permission. It is requested inside the tool; the app never reads GPS coordinates, tracks your location or uses location in the background. Denying it affects only this tool.",
         "The app does not request background location, contacts, microphone or broad storage permissions.",
-        "Camera (only in versions with Code Scanner): requested inside the tool after Start camera, to read QR/barcodes without recording photos/video. Denial does not block other tools or saved lists. Version 1.0.2 does not include this camera feature/permission. Image selection uses the system photo picker without broad photo-library permission."
+        "Camera (Code Scanner, version 1.0.3 and later): requested inside the tool after Start camera, to read QR/barcodes without recording photos/video. Denial does not block other tools or saved lists. Versions before 1.0.3 do not include this camera feature/permission. Image selection uses the system photo picker without broad photo-library permission."
       ],
       "security_vi": [
         "Mật khẩu/token, bộ khóa MIFARE và quan sát đã lưu được mã hóa AES-GCM bằng khóa Android Keystore, cần khóa màn hình an toàn và xác thực thiết bị gần đây; chúng được loại khỏi sao lưu và chuyển thiết bị.",

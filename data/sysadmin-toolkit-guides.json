@@ -1,6 +1,26 @@
 {
-  "edition": "1.0.2",
-  "updated": "2026-12-14",
+  "edition": "1.0.3",
+  "updated": "2026-12-23",
+  "whats_new": [
+    {
+      "version": "1.0.3",
+      "page": "code-scanner",
+      "vi": "Quét mã QR và mã vạch bằng camera hoặc từ ảnh, từng mã hoặc hàng loạt; lưu vào danh sách trên điện thoại, đối chiếu danh sách dự kiến và xuất CSV.",
+      "en": "Scan QR codes and barcodes with the camera or from an image, one at a time or in a batch; save them to lists on the phone, compare with an expected list and export CSV."
+    },
+    {
+      "version": "1.0.2",
+      "page": "lan-discovery",
+      "vi": "Tìm máy trong mạng LAN/Wi-Fi bạn quản lý rồi mở công cụ phù hợp với địa chỉ đã điền sẵn.",
+      "en": "Find hosts on a LAN/Wi-Fi network you manage, then open the matching tool with the address filled in."
+    },
+    {
+      "version": "1.0.1",
+      "page": "wifi-survey-channel-planner",
+      "vi": "Xem các điểm phát Wi-Fi xung quanh và nhận gợi ý giữ hay đổi kênh cho router của bạn.",
+      "en": "See nearby Wi-Fi access points and get a keep-or-change channel suggestion for your router."
+    }
+  ],
   "scope": "full",
   "categories": {
     "shared": {
@@ -20,8 +40,8 @@
       "en": "Offline calculation and data tools"
     },
     "hardware": {
-      "vi": "Phần cứng và NFC",
-      "en": "Hardware and NFC"
+      "vi": "Camera, phần cứng và NFC",
+      "en": "Camera, hardware and NFC"
     }
   },
   "pages": [
@@ -3563,8 +3583,8 @@
       ],
       "results": [
         {
-          "vi": "Các công cụ có phạm vi khác nhau: offline tính cục bộ; mạng chỉ gửi sau duyệt/Start; NFC là radio cục bộ. Chức năng cần server/hardware không được bảo đảm chỉ vì có trong menu.",
-          "en": "Tools have different scopes: offline computation is local, network actions need review/Start and NFC uses local radio. A menu entry alone does not guarantee server/hardware compatibility."
+          "vi": "Các công cụ có phạm vi khác nhau: offline tính cục bộ; mạng chỉ gửi sau duyệt/Start; NFC là radio cục bộ; Code Scanner chỉ dùng camera sau khi bạn bấm Bật camera và giải mã trên máy. Chức năng cần server/hardware không được bảo đảm chỉ vì có trong menu.",
+          "en": "Tools have different scopes: offline computation is local, network actions need review/Start, NFC uses local radio, and Code Scanner uses the camera only after you press Start camera and decodes on the phone. A menu entry alone does not guarantee server/hardware compatibility."
         }
       ],
       "troubleshooting": [
@@ -3911,8 +3931,8 @@
           "en": "Open Settings and select Privacy/Network transparency."
         },
         {
-          "vi": "Đọc lưu trữ/credential, đích mạng, permission, retention, xóa dữ liệu và các chế độ plaintext/VPN/NFC tương ứng bản cài.",
-          "en": "Read storage/credentials, network destinations, permissions, retention, deletion and plaintext/VPN/NFC modes applicable to your build."
+          "vi": "Đọc lưu trữ/credential, đích mạng, permission, retention, xóa dữ liệu và các chế độ plaintext/VPN/NFC/camera tương ứng bản cài.",
+          "en": "Read storage/credentials, network destinations, permissions, retention, deletion and plaintext/VPN/NFC/camera modes applicable to your build."
         },
         {
           "vi": "Mở Legal/Licenses để xem thư viện và thông báo được đóng gói.",
