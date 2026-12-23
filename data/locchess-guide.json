@@ -1,0 +1,196 @@
+{
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "start",
+      "title_vi": "Bắt đầu",
+      "title_en": "Getting started",
+      "steps_vi": [
+        "Mở LocChess. Bốn mục ở cuối màn hình là Hôm nay, Học, Câu đố và Hồ sơ.",
+        "Trong Hôm nay, chạm Tìm trình độ của bạn để có hệ số khởi điểm, hoặc bỏ qua: các ván đầu tiên sẽ tự điều chỉnh.",
+        "Kế hoạch hôm nay gợi ý bài học, câu đố và ván cờ. Đây chỉ là gợi ý, mọi chức năng luôn mở.",
+        "Đổi ngôn ngữ bằng biểu tượng bánh răng ở góc trên của Hôm nay, hoặc Hồ sơ › Cài đặt."
+      ],
+      "steps_en": [
+        "Open LocChess. The four tabs at the bottom are Today, Learn, Puzzles and Profile.",
+        "On Today, tap Find your level to get a starting rating, or skip it: your first games will adjust it.",
+        "Your plan for today suggests lessons, puzzles and games. These are only suggestions; everything is always open.",
+        "Change the language with the gear icon at the top of Today, or in Profile › Settings."
+      ],
+      "images": [
+        "today"
+      ]
+    },
+    {
+      "id": "computer",
+      "title_vi": "Chơi với máy",
+      "title_en": "Play the computer",
+      "steps_vi": [
+        "Trong Hôm nay, chạm Chơi với máy.",
+        "Chọn một trong 19 cấp, màu quân và thời gian. Ngang sức giúp máy tự mạnh lên hoặc yếu đi theo kết quả của bạn.",
+        "Nếu muốn được cảnh báo và gợi ý, bật Huấn luyện viên. Ván đó không tính điểm.",
+        "Chạm Bắt đầu. Đi quân bằng cách kéo, hoặc chạm quân rồi chạm ô đến.",
+        "Xin thua hoặc Cầu hòa nằm dưới bàn cờ. Ván cờ được lưu tự động; chạm Tiếp tục ván cờ để chơi tiếp."
+      ],
+      "steps_en": [
+        "On Today, tap Play the computer.",
+        "Choose one of 19 levels, your color and the time control. Even match makes the computer stronger or weaker according to your results.",
+        "Turn on Coach if you want warnings and hints. That game is unrated.",
+        "Tap Start. Move by dragging a piece, or tap the piece and then the target square.",
+        "Resign and Offer draw are below the board. Games are saved automatically; tap Continue game to go on later."
+      ],
+      "images": [
+        "new-game",
+        "game"
+      ]
+    },
+    {
+      "id": "friend",
+      "title_vi": "Hai người trên một máy",
+      "title_en": "Two players on one device",
+      "steps_vi": [
+        "Trong Hôm nay, chạm Hai người chơi rồi chọn đồng hồ nếu cần.",
+        "Chuyền tay thì bàn cờ xoay theo lượt; ngồi đối diện thì nửa trên quay về phía người kia. Chọn kiểu ngồi trong Cài đặt.",
+        "Đi lại và cầu hòa cần người kia đồng ý."
+      ],
+      "steps_en": [
+        "On Today, tap Two players and choose a clock if you want one.",
+        "With pass and play the board turns each move; face to face, the top half turns toward the other player. Choose the seating in Settings.",
+        "Takebacks and draws need the other player's agreement."
+      ],
+      "images": []
+    },
+    {
+      "id": "wifi",
+      "title_vi": "Chơi qua Wi-Fi",
+      "title_en": "Play over Wi-Fi",
+      "steps_vi": [
+        "Kết nối hai máy vào cùng mạng Wi-Fi hoặc điểm phát sóng của một máy.",
+        "Trên cả hai máy, chạm Hai máy cùng mạng Wi-Fi. Nếu Android hỏi quyền truy cập mạng cục bộ, chọn Cho phép.",
+        "Đặt Tên của bạn trên mạng. Người trong cùng mạng nhìn thấy tên này.",
+        "Chạm Thách đấu cạnh tên máy kia. Máy kia chấp nhận để bắt đầu.",
+        "Không thấy máy kia: mở Không thấy trong danh sách? Dùng mã, nhập mã của máy kia rồi chạm Kết nối.",
+        "Nếu mất kết nối, đồng hồ dừng và ứng dụng tự kết nối lại. Bạn cũng có thể chơi tiếp ván trên máy này."
+      ],
+      "steps_en": [
+        "Connect both devices to the same Wi-Fi network, or to a hotspot from one of them.",
+        "On both devices tap Two devices on the same Wi-Fi. If Android asks for access to the local network, choose Allow.",
+        "Set Your name on the network. People on the same network can see it.",
+        "Tap Challenge next to the other device. The other player accepts to begin.",
+        "If the device is missing, open Not in the list? Use a code, enter the other device's code and tap Connect.",
+        "If the connection drops, the clocks stop and the app reconnects. You can also continue the game on this device."
+      ],
+      "images": [],
+      "note_vi": "Kết nối không được mã hóa. Chỉ chơi trên mạng bạn tin tưởng. Một số Wi-Fi công cộng hoặc văn phòng chặn kết nối giữa các máy; hãy dùng điểm phát sóng.",
+      "note_en": "The connection is not encrypted, so use a network you trust. Some public or office Wi-Fi networks block connections between devices; use a hotspot instead."
+    },
+    {
+      "id": "learn",
+      "title_vi": "Học cờ",
+      "title_en": "Learn",
+      "steps_vi": [
+        "Mở mục Học và chọn chương, hoặc tìm theo tên bài.",
+        "Làm theo từng bước trên bàn cờ. Chạm Gợi ý khi cần; ít lỗi và gợi ý hơn thì được nhiều sao hơn.",
+        "Sổ tay có luật, ký hiệu và thuật ngữ. Khai cuộc có tên, ý tưởng và phần luyện biến chính."
+      ],
+      "steps_en": [
+        "Open Learn and choose a chapter, or search for a lesson.",
+        "Follow the steps on the board. Tap Hint when you need it; fewer mistakes and hints earn more stars.",
+        "The Handbook has rules, notation and terms. Openings has names, ideas and practice of main lines."
+      ],
+      "images": [
+        "learn"
+      ]
+    },
+    {
+      "id": "puzzles",
+      "title_vi": "Giải câu đố",
+      "title_en": "Puzzles",
+      "steps_vi": [
+        "Luyện tính điểm chọn câu đố quanh hệ số của bạn.",
+        "Sổ lỗi sai đưa lại những câu bạn đã sai theo lịch ôn tập.",
+        "Tốc độ: giải nhiều câu nhất trong 3 phút, dừng khi sai 3 lần.",
+        "Chọn một Chủ đề để luyện riêng một đòn chiến thuật."
+      ],
+      "steps_en": [
+        "Rated training chooses puzzles near your rating.",
+        "Mistake notebook brings back missed puzzles on a review schedule.",
+        "Rush: solve as many as you can in 3 minutes, ending after 3 mistakes.",
+        "Pick a Theme to practise one tactic."
+      ],
+      "images": [
+        "puzzles"
+      ]
+    },
+    {
+      "id": "review",
+      "title_vi": "Phân tích ván cờ",
+      "title_en": "Review a game",
+      "steps_vi": [
+        "Sau ván cờ, chạm Phân tích ván này. Có thể mở ván cũ trong Hồ sơ › Ván cờ của tôi.",
+        "Xem độ chính xác, biểu đồ và các Khoảnh khắc quyết định.",
+        "Chạm Thử lại từ đây để tự tìm nước tốt hơn.",
+        "Bàn phân tích trong Hồ sơ cho phép đi quân cả hai bên và xem các biến tốt nhất."
+      ],
+      "steps_en": [
+        "After a game, tap Review this game. Older games are in Profile › My games.",
+        "See your accuracy, the chart and the Key moments.",
+        "Tap Retry from here to look for a better move yourself.",
+        "The Analysis board in Profile lets you move both sides and see the best lines."
+      ],
+      "images": []
+    },
+    {
+      "id": "data",
+      "title_vi": "Lưu, nhập và khôi phục",
+      "title_en": "Save, import and restore",
+      "steps_vi": [
+        "Trong Ván cờ của tôi, nhập ván cờ PGN hoặc lưu các ván đang hiển thị thành tệp PGN.",
+        "Trong Cài đặt › Sao lưu, chạm Lưu bản sao lưu và chọn nơi lưu tệp.",
+        "Trên máy mới, chạm Khôi phục và chọn tệp đó. Dữ liệu hiện có trong ứng dụng sẽ bị thay thế."
+      ],
+      "steps_en": [
+        "In My games, import PGN games or save the listed games as a PGN file.",
+        "In Settings › Backup, tap Save backup and choose where to keep the file.",
+        "On a new device, tap Restore and choose that file. It replaces the data currently in the app."
+      ],
+      "images": [],
+      "note_vi": "Tệp sao lưu không được mã hóa. Hãy giữ ở nơi bạn tin tưởng.",
+      "note_en": "Backup files are not encrypted. Keep them somewhere you trust."
+    },
+    {
+      "id": "settings",
+      "title_vi": "Cài đặt bàn cờ",
+      "title_en": "Board settings",
+      "steps_vi": [
+        "Chọn kiểu bàn cờ và quân cờ. Tương phản cao và quân phẳng dễ nhìn nhất.",
+        "Bật tắt tọa độ, nước đi hợp lệ, âm thanh, rung và nước đi trước.",
+        "Chọn ký hiệu quốc tế, tiếng Việt hoặc hình quân."
+      ],
+      "steps_en": [
+        "Choose the board and piece style. High contrast and flat pieces are the easiest to see.",
+        "Turn coordinates, legal moves, sounds, vibration and premoves on or off.",
+        "Choose international, Vietnamese or figurine notation."
+      ],
+      "images": [
+        "settings"
+      ]
+    },
+    {
+      "id": "help",
+      "title_vi": "Khi cần trợ giúp",
+      "title_en": "Getting help",
+      "steps_vi": [
+        "Không có tiếng: kiểm tra Âm thanh và Âm lượng trong Cài đặt, rồi âm lượng của điện thoại.",
+        "Muốn gỡ ứng dụng hoặc đổi máy: lưu bản sao lưu trước.",
+        "Gửi email cho nhà phát triển ở cuối trang, kèm phiên bản trong Giới thiệu và giấy phép, mẫu máy và các bước gây lỗi."
+      ],
+      "steps_en": [
+        "No sound: check Sounds and Volume in Settings, then the phone's volume.",
+        "Before you uninstall the app or change phones, save a backup.",
+        "Email the developer using the address at the bottom of this page. Include the version from About and licenses, your phone model and the steps that cause the problem."
+      ],
+      "images": []
+    }
+  ]
+}

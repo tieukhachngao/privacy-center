@@ -316,6 +316,135 @@
         "When the site is hosted on GitHub Pages, GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles website visit information under its own privacy policy; this is separate from the SysAdmin Toolkit app."
       ],
       "guide_path": "guides/sysadmin-toolkit/index.html"
+    },
+    {
+      "slug": "locchess",
+      "name": "LocChess",
+      "effective_date": "2026-12-23",
+      "subtitle_vi": "Học và chơi cờ vua ngoại tuyến trên Android",
+      "subtitle_en": "Learn and play chess offline on Android",
+      "package_id": "com.locchess",
+      "summary_vi": "LocChess là ứng dụng học và chơi cờ vua: đấu với máy, hai người chơi, giải câu đố, học bài và phân tích ván cờ. Ứng dụng không cần tài khoản, không có quảng cáo, không theo dõi và không có máy chủ của nhà phát triển nhận dữ liệu của bạn.",
+      "summary_en": "LocChess is an app for learning and playing chess: games against the computer, two-player games, puzzles, lessons and game review. The app needs no account, has no advertising and no tracking, and no developer-operated server receives your data.",
+      "data_access_vi": [
+        "Ván cờ: nước đi, kết quả, thời gian, cấp độ máy, tên người chơi bạn nhập và kết quả phân tích.",
+        "Quá trình học: hệ số ván cờ và câu đố, câu đố đã giải hoặc giải sai, bài học đã hoàn thành.",
+        "Cài đặt: ngôn ngữ, kiểu bàn cờ và quân cờ, âm thanh, rung, luật chơi.",
+        "Tệp bạn tự chọn: tệp PGN để nhập hoặc xuất ván cờ và tệp sao lưu của LocChess.",
+        "Khi chơi qua Wi-Fi: tên hiển thị (mặc định là tên thiết bị trong cài đặt Android hoặc mẫu máy, bạn đổi được), một mã ngẫu nhiên do ứng dụng tạo, địa chỉ của thiết bị trong mạng nội bộ và nước đi của ván đang chơi.",
+        "Địa chỉ email và nội dung thư nếu bạn chủ động liên hệ với nhà phát triển."
+      ],
+      "data_access_en": [
+        "Games: moves, results, clock times, computer level, player names you type and review results.",
+        "Learning progress: game and puzzle ratings, puzzles solved or missed, and lessons completed.",
+        "Settings: language, board and piece style, sound, vibration and playing rules.",
+        "Files you choose: PGN files for importing or exporting games, and LocChess backup files.",
+        "When you play over Wi-Fi: a display name (by default the device name from Android settings or the phone model; you can change it), a random identifier created by the app, the device's address on the local network, and the moves of the current game.",
+        "Your email address and message if you choose to contact the developer."
+      ],
+      "purposes_vi": [
+        "Lưu, chơi tiếp, xem lại và phân tích ván cờ.",
+        "Tính hệ số, chọn câu đố và gợi ý bài học phù hợp với bạn.",
+        "Tìm thiết bị khác trong cùng mạng và chơi giữa hai máy khi bạn mở màn hình Chơi qua Wi-Fi.",
+        "Sao lưu, khôi phục, nhập và xuất ván cờ theo yêu cầu của bạn.",
+        "Trả lời khi bạn liên hệ qua email."
+      ],
+      "purposes_en": [
+        "Save, resume, replay and review your games.",
+        "Calculate ratings, choose puzzles and suggest suitable lessons.",
+        "Find another device on the same network and play between two devices when you open the Play over Wi-Fi screen.",
+        "Back up, restore, import and export games when you ask for it.",
+        "Answer you when you contact us by email."
+      ],
+      "processing_vi": [
+        "Máy chơi cờ, phân tích ván, câu đố và bài học đều chạy trên thiết bị của bạn. Ứng dụng dùng được khi không có mạng.",
+        "Chơi qua Wi-Fi: chỉ khi bạn mở màn hình này, ứng dụng mới thông báo tên hiển thị và mã ngẫu nhiên trong mạng nội bộ để máy khác tìm thấy. Khi chơi, hai máy kết nối trực tiếp với nhau và trao đổi tên, mã ngẫu nhiên, phiên bản ứng dụng, thông tin ván và nước đi. Dữ liệu không đi qua máy chủ của nhà phát triển.",
+        "Kết nối giữa hai máy không được mã hóa, nên người có quyền theo dõi cùng mạng có thể đọc được. Hãy chơi trên mạng bạn tin tưởng và không đặt thông tin riêng tư làm tên hiển thị.",
+        "Ứng dụng có sẵn chức năng tải gói bổ sung tùy chọn, nhưng phiên bản 1.0.0 chưa cấu hình địa chỉ tải nên không hiển thị mục này và không kết nối tới máy chủ tải nào.",
+        "Một số nút mở trang web trong trình duyệt, ví dụ ván gốc của câu đố trên lichess.org, mã nguồn mở trên GitHub hoặc chính sách này. Khi bạn bấm, trang đó áp dụng chính sách riêng của họ."
+      ],
+      "processing_en": [
+        "The chess engine, game review, puzzles and lessons all run on your device. The app works without a network.",
+        "Play over Wi-Fi: only while you have this screen open does the app announce your display name and random identifier on the local network so another device can find it. During play the two devices connect directly and exchange names, random identifiers, the app version, game details and moves. This data does not pass through a developer-operated server.",
+        "The connection between the two devices is not encrypted, so somebody able to monitor the same network could read it. Play on a network you trust and do not use private information as your display name.",
+        "The app contains a feature for optional extra downloads, but version 1.0.0 has no download address configured, so it does not show this section and does not contact any download server.",
+        "Some buttons open a web page in your browser, such as a puzzle's original game on lichess.org, the open-source code on GitHub, or this policy. When you tap one, that site's own policy applies."
+      ],
+      "sharing_vi": [
+        "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi hoặc báo lỗi từ xa, không bán dữ liệu và không tự gửi ván cờ hay thống kê cho nhà phát triển.",
+        "Người chơi ở máy kia nhận tên hiển thị, mã ngẫu nhiên, phiên bản ứng dụng và nước đi khi hai bạn chơi qua Wi-Fi, và ván cờ được lưu trên cả hai máy.",
+        "Khi bạn chia sẻ PGN, sao chép thế cờ hoặc lưu tệp, ứng dụng hoặc dịch vụ bạn chọn sẽ nhận nội dung đó, có thể gồm tên người chơi và ngày chơi.",
+        "Nếu bật sao lưu của Android, hệ thống có thể lưu dữ liệu ứng dụng vào tài khoản Google của bạn hoặc chuyển sang thiết bị mới. Google xử lý bản sao đó; nhà phát triển không truy cập được.",
+        "Google Play có thể cung cấp cho nhà phát triển số liệu cài đặt và báo cáo lỗi theo cài đặt thiết bị và chính sách của Google. Việc này do Google Play thực hiện, không phải do mã của LocChess gửi."
+      ],
+      "sharing_en": [
+        "The app includes no advertising, behavioral analytics or remote crash-reporting SDK, does not sell data, and does not send games or statistics to the developer.",
+        "The player on the other device receives your display name, random identifier, app version and moves when you play over Wi-Fi, and the game is saved on both devices.",
+        "When you share a PGN, copy a position or save a file, the app or service you choose receives that content, which can include player names and the date of the game.",
+        "If Android backup is turned on, the system may save app data to your Google account or transfer it to a new device. Google handles that copy; the developer cannot access it.",
+        "Google Play may give the developer installation figures and crash reports, depending on your device settings and Google's policies. Google Play does this; it is not sent by LocChess code."
+      ],
+      "storage_vi": [
+        "Ván cờ, hệ số, tiến độ và cài đặt được lưu trong vùng riêng của ứng dụng trên thiết bị và không tự xóa theo thời hạn.",
+        "Bạn có thể xóa từng ván trong Ván cờ của tôi. Để xóa toàn bộ, chọn Xóa bộ nhớ (Xóa dữ liệu) trong phần thông tin ứng dụng của Android hoặc gỡ cài đặt.",
+        "Các thao tác trên không xóa tệp PGN hay tệp sao lưu bạn đã lưu ở nơi khác, ván cờ trên máy của người chơi kia, hoặc bản sao lưu của Android. Hãy quản lý bản sao lưu trong tài khoản Google của bạn.",
+        "Tệp sao lưu của LocChess chứa ván cờ, tiến độ và cài đặt, và không được mã hóa. Hãy lưu ở nơi bạn tin tưởng.",
+        "Thư hỗ trợ có thể được giữ trong hộp thư để xử lý yêu cầu; bạn có thể yêu cầu xóa."
+      ],
+      "storage_en": [
+        "Games, ratings, progress and settings are stored in the app's private storage on your device, with no automatic deletion period.",
+        "You can delete individual games in My games. To delete everything, choose Clear storage (Clear data) in Android's app settings or uninstall the app.",
+        "This does not delete PGN or backup files you saved elsewhere, games on the other player's device, or Android backups. Manage backups in your own Google account.",
+        "A LocChess backup file contains your games, progress and settings, and is not encrypted. Keep it somewhere you trust.",
+        "Support emails may be kept in the mailbox to handle your request; you can ask for them to be deleted."
+      ],
+      "permissions_vi": [
+        "Mạng (INTERNET): Android yêu cầu quyền này để hai máy kết nối trực tiếp trong mạng nội bộ và cho chức năng tải gói tùy chọn nêu ở mục 4.",
+        "Mạng cục bộ (ACCESS_LOCAL_NETWORK): trên phiên bản Android có quyền này, ứng dụng chỉ hỏi ở màn hình Chơi qua Wi-Fi. Bạn có thể từ chối và vẫn dùng mọi chức năng khác.",
+        "Tệp: dùng trình chọn tệp của Android; ứng dụng chỉ mở hoặc ghi tệp bạn chọn.",
+        "Ứng dụng không yêu cầu quyền vị trí, danh bạ, camera, micro, thông báo hoặc đọc toàn bộ bộ nhớ."
+      ],
+      "permissions_en": [
+        "Network (INTERNET): Android requires this permission for the direct connection between two devices on the local network and for the optional download feature described in section 4.",
+        "Local network (ACCESS_LOCAL_NETWORK): on Android versions that have this permission, the app asks only on the Play over Wi-Fi screen. You can refuse and still use everything else.",
+        "Files: the app uses Android's file picker and only opens or writes files you choose.",
+        "The app does not request location, contacts, camera, microphone, notification or full storage permissions."
+      ],
+      "security_vi": [
+        "Dữ liệu trong ứng dụng nằm trong vùng lưu trữ riêng do Android bảo vệ. Ứng dụng không có mật khẩu riêng hoặc lớp mã hóa riêng.",
+        "Kết nối Wi-Fi giữa hai máy và tệp sao lưu không được mã hóa, như nêu ở mục 4 và 6. Không có biện pháp nào bảo đảm an toàn tuyệt đối."
+      ],
+      "security_en": [
+        "Data in the app is kept in private storage protected by Android. The app has no separate password or encryption of its own.",
+        "The Wi-Fi connection between two devices and backup files are not encrypted, as described in sections 4 and 6. No measure guarantees absolute security."
+      ],
+      "children_vi": [
+        "Ứng dụng không hỏi tuổi, không tạo tài khoản và không thu thập hồ sơ trẻ em. Người lớn nên giúp trẻ chọn tên hiển thị không chứa thông tin riêng khi chơi qua Wi-Fi.",
+        "Nếu cho rằng trẻ đã gửi thông tin cá nhân qua email hỗ trợ, cha mẹ hoặc người giám hộ có thể liên hệ để yêu cầu xóa."
+      ],
+      "children_en": [
+        "The app does not ask for age, create accounts or collect child profiles. Adults should help children choose a display name without private information for Wi-Fi play.",
+        "A parent or guardian who believes a child has sent personal information by support email can contact us to request its deletion."
+      ],
+      "rights_vi": [
+        "Bạn có thể xem, xuất và xóa dữ liệu ngay trong ứng dụng và cài đặt Android như mô tả ở mục 6. Nhà phát triển không giữ bản sao và không thể truy cập hoặc xóa từ xa dữ liệu trên thiết bị của bạn.",
+        "Để hỏi, sửa hoặc xóa thông tin đã gửi qua email hỗ trợ, hãy dùng địa chỉ ở mục Liên hệ."
+      ],
+      "rights_en": [
+        "You can view, export and delete your data in the app and in Android settings as described in section 6. The developer holds no copy and cannot remotely access or delete data on your device.",
+        "To ask about, correct or delete information you sent by support email, use the address in the Contact section."
+      ],
+      "website_vi": [
+        "Trang chính sách này là website tĩnh. Chúng tôi không thêm quảng cáo, công cụ phân tích, biểu mẫu tải tài liệu hoặc mã theo dõi vào website.",
+        "Website lưu lựa chọn ngôn ngữ Việt/Anh trong bộ nhớ phiên của trình duyệt (sessionStorage) để duy trì ngôn ngữ khi bạn chuyển trang. Thông tin này không được mã website gửi cho nhà phát triển.",
+        "Khi trang được lưu trữ trên GitHub Pages, GitHub ghi nhận và lưu địa chỉ IP của khách truy cập vì mục đích bảo mật. Việc xử lý thông tin truy cập website của GitHub tuân theo chính sách của GitHub; đây là hoạt động riêng với việc sử dụng ứng dụng."
+      ],
+      "website_en": [
+        "This policy is a static website. We do not add advertising, analytics tools, document upload forms, or tracking scripts to the website.",
+        "The website stores your Vietnamese/English language choice in your browser's session storage (sessionStorage) to keep the language consistent between pages. The website code does not send this preference to the developer.",
+        "When the site is hosted on GitHub Pages, GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles website visit information under its own privacy policy; this is separate from using the app."
+      ],
+      "guide_path": "guides/locchess/index.html"
     }
   ]
 }
