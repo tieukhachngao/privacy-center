@@ -26,12 +26,16 @@ def images(item, lang):
         out += f'<figure><img src="../../{path}" width="{width}" height="{height}" loading="lazy" alt="LocChess: {e(item["title_" + lang])}"></figure>'
     return f'<div class="screenshots">{out}</div>' if out else ''
 
+def links(item, lang):
+    rows = ''.join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["name"])}</a>: {e(x[lang])}</li>' for x in item.get('links', []))
+    return f'<ul>{rows}</ul>' if rows else ''
+
 def section(item):
     body = ''
     for lang in ('vi', 'en'):
         steps = ''.join(f'<li>{e(step)}</li>' for step in item[f'steps_{lang}'])
         note = f'<p class="manual-note">{e(item[f"note_{lang}"])}</p>' if f'note_{lang}' in item else ''
-        body += f'<div data-lang="{lang}" lang="{lang}"><ol class="steps">{steps}</ol>{note}{images(item, lang)}</div>'
+        body += f'<div data-lang="{lang}" lang="{lang}"><ol class="steps">{steps}</ol>{links(item, lang)}{note}{images(item, lang)}</div>'
     return f'<section id="{e(item["id"])}" class="guide-section"><h2>{title(item)}</h2>{body}</section>'
 
 contents = ''.join(f'<li><a href="#{e(s["id"])}">{title(s)}</a></li>' for s in sections)

@@ -141,6 +141,50 @@
       "images": []
     },
     {
+      "id": "import-games",
+      "title_vi": "Tìm và nhập ván cờ (PGN)",
+      "title_en": "Find and import games (PGN)",
+      "steps_vi": [
+        "PGN là tệp văn bản ghi lại các nước đi của một hoặc nhiều ván cờ. Nhiều trang cờ vua cho tải miễn phí, kể cả ván của các giải mới.",
+        "Mở một trang trong danh sách bên dưới bằng trình duyệt và tải tệp .pgn về máy. Ví dụ trên Lichess: mở giải đấu, chọn mục chia sẻ, rồi tải PGN của ván hoặc vòng đấu.",
+        "Nếu tệp có đuôi .zip, mở ứng dụng quản lý tệp của điện thoại và giải nén để lấy tệp .pgn bên trong.",
+        "Trong LocChess, mở Hồ sơ › Ván cờ của tôi, chạm dấu + ở góc trên, rồi chạm Mở tệp và chọn tệp .pgn.",
+        "Tệp có một ván: nội dung hiện trong ô, chạm OK để nhập. Tệp có nhiều ván: ứng dụng nhập ngay và báo số ván đã nhập.",
+        "Chạm một ván trong danh sách để xem lại từng nước. Bộ lọc giúp bạn tìm các ván đã nhập."
+      ],
+      "steps_en": [
+        "PGN is a text file that records the moves of one or more chess games. Many chess sites offer it free, including games from new tournaments.",
+        "Open one of the sites below in your browser and download a .pgn file. On Lichess, for example: open a tournament, choose the share section, then download the PGN of a game or round.",
+        "If the file ends in .zip, open your phone's file manager and extract it to get the .pgn file inside.",
+        "In LocChess, open Profile › My games, tap + at the top, then tap Open file and choose the .pgn file.",
+        "One game in the file: its text appears in the box; tap OK to import it. Several games: the app imports them at once and tells you how many.",
+        "Tap a game in the list to replay it move by move. The filters help you find imported games."
+      ],
+      "links": [
+        {
+          "url": "https://lichess.org/broadcast",
+          "name": "Lichess Broadcasts",
+          "vi": "các giải đấu mới và đang diễn ra.",
+          "en": "new and ongoing tournaments."
+        },
+        {
+          "url": "https://theweekinchess.com/twic",
+          "name": "The Week in Chess",
+          "vi": "ván quốc tế mới mỗi tuần, tệp .zip với hàng nghìn ván.",
+          "en": "new international games every week, in a .zip file with thousands of games."
+        },
+        {
+          "url": "https://www.pgnmentor.com/files.html",
+          "name": "PGN Mentor",
+          "vi": "ván kinh điển, xếp theo giải đấu và kỳ thủ.",
+          "en": "classic games, by event and player."
+        }
+      ],
+      "images": [],
+      "note_vi": "Các trang này không thuộc LocChess và có điều khoản riêng. LocChess chỉ đọc cờ vua chuẩn và giữ biến chính của ván. Nên bắt đầu với tệp nhỏ; nhập lại cùng một tệp sẽ tạo ván trùng.",
+      "note_en": "These sites are not part of LocChess and have their own terms. LocChess reads standard chess only and keeps the main line of each game. Start with a small file; importing the same file again creates duplicates."
+    },
+    {
       "id": "data",
       "title_vi": "Lưu, nhập và khôi phục",
       "title_en": "Save, import and restore",
