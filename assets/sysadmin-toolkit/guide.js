@@ -37,4 +37,10 @@
   document.querySelectorAll('[data-set-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.setLang)));
   input?.addEventListener('input', search);
   setLanguage(language);
+  // Switching the language changes the page height and cancels the browser's own jump to the #section of the link.
+  function showLinkedSection() {
+    if (location.hash.length > 1) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
+  }
+  showLinkedSection();
+  if (document.readyState !== 'complete') addEventListener('load', showLinkedSection, { once: true });
 })();
