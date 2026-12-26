@@ -457,6 +457,143 @@
         "When the site is hosted on GitHub Pages, GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles website visit information under its own privacy policy; this is separate from using the app."
       ],
       "guide_path": "guides/locchess/index.html"
+    },
+    {
+      "slug": "locxiangqi",
+      "name": "LocXiangqi",
+      "effective_date": "2026-12-26",
+      "subtitle_vi": "Học và chơi cờ tướng ngoại tuyến trên Android",
+      "subtitle_en": "Learn and play Xiangqi (Chinese chess) offline on Android",
+      "package_id": "com.locxiangqi",
+      "summary_vi": "LocXiangqi là ứng dụng học và chơi cờ tướng: đấu với máy, hai người chơi, giải thế cờ, học bài và phân tích ván cờ. Ứng dụng không cần tài khoản, không có quảng cáo, không theo dõi và không có máy chủ của nhà phát triển nhận dữ liệu của bạn.",
+      "summary_en": "LocXiangqi is an app for learning and playing Xiangqi (Chinese chess): games against the computer, two-player games, puzzles, lessons and game review. The app needs no account, has no advertising and no tracking, and no developer-operated server receives your data.",
+      "data_access_vi": [
+        "Ván cờ: nước đi, kết quả, thời gian, cấp độ máy, tên người chơi và kết quả phân tích.",
+        "Quá trình học: Elo ván cờ và thế cờ, thế cờ đã giải hoặc giải sai, thế cờ và bài học đã đánh dấu, bài học đã hoàn thành.",
+        "Cài đặt: ngôn ngữ, giao diện, kiểu bàn cờ, ký hiệu nước đi, âm thanh, rung, cách chơi và luật đã chọn cho ván đấu với AI.",
+        "Tệp bạn tự chọn: tệp ván cờ LocXiangqi để nhập hoặc xuất.",
+        "Khi chơi giữa hai máy qua Wi-Fi: tên hiển thị (mặc định là tên thiết bị trong cài đặt Android hoặc mẫu máy, bạn đổi được), một mã ngẫu nhiên do ứng dụng tạo, phiên bản ứng dụng, địa chỉ của thiết bị trong mạng nội bộ và nước đi của ván đang chơi.",
+        "Khi dùng AI đấu AI hoặc Người đấu AI: tên chương trình và tên model của mỗi AI, nước đi, lời bình do AI gửi, và địa chỉ của điện thoại trong mạng nội bộ. Ứng dụng không hỏi và không lưu mật khẩu hay khóa API.",
+        "Địa chỉ email và nội dung thư nếu bạn chủ động liên hệ với nhà phát triển."
+      ],
+      "data_access_en": [
+        "Games: moves, results, clock times, computer level, player names and review results.",
+        "Learning progress: game and puzzle ratings, puzzles solved or missed, puzzles and lessons you marked, and lessons completed.",
+        "Settings: language, theme, board style, move notation, sound, vibration, playing options and the rules chosen for games with an AI.",
+        "Files you choose: LocXiangqi game files to import or export.",
+        "When you play between two phones over Wi-Fi: a display name (by default the device name from Android settings or the phone model; you can change it), a random identifier created by the app, the app version, the device's address on the local network, and the moves of the current game.",
+        "When you use AI against AI or Human vs AI: the program and model name of each AI, the moves, any comments the AI sends, and the phone's address on the local network. The app does not ask for or store passwords or API keys.",
+        "Your email address and message if you choose to contact the developer."
+      ],
+      "purposes_vi": [
+        "Lưu, chơi tiếp, xem lại và phân tích ván cờ.",
+        "Tính Elo, chọn thế cờ và gợi ý bài học phù hợp với bạn.",
+        "Tìm thiết bị khác trong cùng mạng và chơi giữa hai máy khi bạn mở màn hình Hai máy qua Wi-Fi.",
+        "Cho hai AI trên máy tính của bạn đấu với nhau hoặc cho bạn đấu với một AI, và hiện trận đấu trên điện thoại và trong trình duyệt máy tính.",
+        "Nhập, xuất và tạo video ván cờ theo yêu cầu của bạn.",
+        "Trả lời khi bạn liên hệ qua email."
+      ],
+      "purposes_en": [
+        "Save, resume, replay and review your games.",
+        "Calculate ratings, choose puzzles and suggest suitable lessons.",
+        "Find another device on the same network and play between two phones when you open the Two phones over Wi-Fi screen.",
+        "Let two AIs on your computer play each other, or let you play against one, and show the match on the phone and in the computer's browser.",
+        "Import and export games, and make videos of them, when you ask for it.",
+        "Answer you when you contact us by email."
+      ],
+      "processing_vi": [
+        "Máy chơi cờ, phân tích ván, thế cờ và bài học đều chạy trên thiết bị của bạn. Ứng dụng dùng được khi không có mạng và không tải thêm nội dung nào.",
+        "Hai máy qua Wi-Fi: chỉ khi bạn mở màn hình này, ứng dụng mới thông báo tên hiển thị và mã ngẫu nhiên trong mạng nội bộ để máy khác tìm thấy. Khi chơi, hai máy kết nối trực tiếp với nhau và trao đổi tên, mã ngẫu nhiên, phiên bản ứng dụng, thông tin ván và nước đi. Dữ liệu không đi qua máy chủ của nhà phát triển.",
+        "Kết nối giữa hai máy không được mã hóa, nên người có quyền theo dõi cùng mạng có thể đọc được. Hãy chơi trên mạng bạn tin tưởng và không đặt thông tin riêng tư làm tên hiển thị.",
+        "AI đấu AI và Người đấu AI: chỉ khi bạn mở các màn hình này, điện thoại mới nhận kết nối từ các thiết bị trong mạng nội bộ. Trang thiết lập cần mã 6 số hiện trên điện thoại, và mỗi AI dùng một địa chỉ riêng cho trận đó. Kết nối này không được mã hóa, nên hãy dùng mạng bạn tin tưởng. Khi bạn rời màn hình, điện thoại ngừng nhận kết nối.",
+        "Các AI không nằm trong LocXiangqi. Chúng là chương trình bạn tự chạy trên máy tính bằng tài khoản của mình, và có thể gửi thế cờ, nước đi tới nhà cung cấp của chúng theo chính sách của nhà cung cấp đó.",
+        "Hai nút trong mục Giới thiệu mở trang web trong trình duyệt: chính sách này và mã nguồn mở trên GitHub. Khi bạn bấm, trang đó áp dụng chính sách riêng của họ."
+      ],
+      "processing_en": [
+        "The Xiangqi engine, game review, puzzles and lessons all run on your device. The app works without a network and downloads no extra content.",
+        "Two phones over Wi-Fi: only while you have this screen open does the app announce your display name and random identifier on the local network so another device can find it. During play the two phones connect directly and exchange names, random identifiers, the app version, game details and moves. This data does not pass through a developer-operated server.",
+        "The connection between the two phones is not encrypted, so somebody able to monitor the same network could read it. Play on a network you trust and do not use private information as your display name.",
+        "AI against AI and Human vs AI: only while you have one of these screens open does the phone accept connections from devices on the local network. The setup page needs the 6-digit code shown on the phone, and each AI uses its own address for that match. This connection is not encrypted, so use a network you trust. When you leave the screen, the phone stops accepting connections.",
+        "The AIs are not part of LocXiangqi. They are programs you run on your computer with your own accounts, and they can send positions and moves to their providers under those providers' policies.",
+        "Two buttons on the About screen open a web page in your browser: this policy and the open-source code on GitHub. When you tap one, that site's own policy applies."
+      ],
+      "sharing_vi": [
+        "Ứng dụng không tích hợp SDK quảng cáo, phân tích hành vi hoặc báo lỗi từ xa, không bán dữ liệu và không tự gửi ván cờ hay thống kê cho nhà phát triển.",
+        "Người chơi ở máy kia nhận tên hiển thị, mã ngẫu nhiên, phiên bản ứng dụng và nước đi khi hai bạn chơi qua Wi-Fi, và ván cờ được lưu trên cả hai máy.",
+        "Khi có AI trong trận, các chương trình AI trên máy tính của bạn nhận thế cờ và nước đi, và trình duyệt đã nhập đúng mã nhận trận đấu trực tiếp.",
+        "Khi bạn chia sẻ video hoặc xuất tệp ván cờ, ứng dụng hoặc dịch vụ bạn chọn sẽ nhận nội dung đó, có thể gồm tên người chơi và ngày chơi.",
+        "Nếu bật sao lưu của Android, hệ thống có thể lưu dữ liệu ứng dụng vào tài khoản Google của bạn hoặc chuyển sang thiết bị mới. Google xử lý bản sao đó; nhà phát triển không truy cập được.",
+        "Google Play có thể cung cấp cho nhà phát triển số liệu cài đặt và báo cáo lỗi theo cài đặt thiết bị và chính sách của Google. Việc này do Google Play thực hiện, không phải do mã của LocXiangqi gửi."
+      ],
+      "sharing_en": [
+        "The app includes no advertising, behavioral analytics or remote crash-reporting SDK, does not sell data, and does not send games or statistics to the developer.",
+        "The player on the other phone receives your display name, random identifier, app version and moves when you play over Wi-Fi, and the game is saved on both devices.",
+        "When an AI takes part, the AI programs on your computer receive the position and moves, and a browser that has entered the right code receives the live match.",
+        "When you share a video or export a game file, the app or service you choose receives that content, which can include player names and the date of the game.",
+        "If Android backup is turned on, the system may save app data to your Google account or transfer it to a new device. Google handles that copy; the developer cannot access it.",
+        "Google Play may give the developer installation figures and crash reports, depending on your device settings and Google's policies. Google Play does this; it is not sent by LocXiangqi code."
+      ],
+      "storage_vi": [
+        "Ván cờ, Elo, tiến độ và cài đặt được lưu trong vùng riêng của ứng dụng trên thiết bị và không tự xóa theo thời hạn.",
+        "Bạn có thể xóa từng ván trong Sử ký chiến trận. Để xóa toàn bộ, chọn Xóa bộ nhớ (Xóa dữ liệu) trong phần thông tin ứng dụng của Android hoặc gỡ cài đặt.",
+        "Video ván cờ chỉ được tạo khi bạn chọn, và lưu trong thư mục Movies/LocXiangqi của thiết bị, nơi các ứng dụng có quyền xem video có thể thấy. Video vẫn còn sau khi gỡ ứng dụng; bạn xóa bằng ứng dụng thư viện hoặc quản lý tệp.",
+        "Xóa ván cờ hoặc dữ liệu ứng dụng không xóa video hay tệp ván cờ bạn đã lưu ở nơi khác, ván cờ trên máy của người chơi kia, hoặc bản sao lưu của Android. Hãy quản lý bản sao lưu trong tài khoản Google của bạn.",
+        "Thư hỗ trợ có thể được giữ trong hộp thư để xử lý yêu cầu; bạn có thể yêu cầu xóa."
+      ],
+      "storage_en": [
+        "Games, ratings, progress and settings are stored in the app's private storage on your device, with no automatic deletion period.",
+        "You can delete individual games in the Chronicle of battles. To delete everything, choose Clear storage (Clear data) in Android's app settings or uninstall the app.",
+        "Game videos are made only when you choose to, and are saved in the device's Movies/LocXiangqi folder, where apps allowed to see your videos can find them. They stay after you uninstall the app; delete them in your gallery or file manager.",
+        "Deleting games or app data does not delete videos or game files you saved elsewhere, games on the other player's device, or Android backups. Manage backups in your own Google account.",
+        "Support emails may be kept in the mailbox to handle your request; you can ask for them to be deleted."
+      ],
+      "permissions_vi": [
+        "Mạng (INTERNET): Android yêu cầu quyền này để hai máy kết nối trực tiếp trong mạng nội bộ và để máy tính của bạn kết nối tới trận đấu có AI. Ứng dụng không dùng quyền này để kết nối tới máy chủ trên internet.",
+        "Mạng cục bộ (ACCESS_LOCAL_NETWORK): trên phiên bản Android có quyền này, ứng dụng chỉ hỏi ở các màn hình Hai máy qua Wi-Fi, AI đấu AI và Người đấu AI. Bạn có thể từ chối và vẫn dùng mọi chức năng khác.",
+        "Tệp: dùng trình chọn tệp của Android; ứng dụng chỉ mở hoặc ghi tệp bạn chọn, và ghi video ván cờ do bạn tạo.",
+        "Ứng dụng không yêu cầu quyền vị trí, danh bạ, camera, micro, thông báo hoặc đọc toàn bộ bộ nhớ."
+      ],
+      "permissions_en": [
+        "Network (INTERNET): Android requires this permission for the direct connection between two phones on the local network and for connections from your computer to a match with an AI. The app does not use it to contact a server on the internet.",
+        "Local network (ACCESS_LOCAL_NETWORK): on Android versions that have this permission, the app asks only on the Two phones over Wi-Fi, AI against AI and Human vs AI screens. You can refuse and still use everything else.",
+        "Files: the app uses Android's file picker and only opens or writes files you choose, and writes the game videos you make.",
+        "The app does not request location, contacts, camera, microphone, notification or full storage permissions."
+      ],
+      "security_vi": [
+        "Dữ liệu trong ứng dụng nằm trong vùng lưu trữ riêng do Android bảo vệ. Ứng dụng không có mật khẩu riêng hoặc lớp mã hóa riêng.",
+        "Kết nối Wi-Fi giữa hai máy, kết nối của trận đấu có AI và tệp ván cờ đã xuất không được mã hóa. Không có biện pháp nào bảo đảm an toàn tuyệt đối."
+      ],
+      "security_en": [
+        "Data in the app is kept in private storage protected by Android. The app has no separate password or encryption of its own.",
+        "The Wi-Fi connection between two phones, the connection of a match with an AI and exported game files are not encrypted. No measure guarantees absolute security."
+      ],
+      "children_vi": [
+        "Ứng dụng không hỏi tuổi, không tạo tài khoản và không thu thập hồ sơ trẻ em. Người lớn nên giúp trẻ chọn tên hiển thị không chứa thông tin riêng khi chơi qua Wi-Fi.",
+        "Nếu cho rằng trẻ đã gửi thông tin cá nhân qua email hỗ trợ, cha mẹ hoặc người giám hộ có thể liên hệ để yêu cầu xóa."
+      ],
+      "children_en": [
+        "The app does not ask for age, create accounts or collect child profiles. Adults should help children choose a display name without private information for Wi-Fi play.",
+        "A parent or guardian who believes a child has sent personal information by support email can contact us to request its deletion."
+      ],
+      "rights_vi": [
+        "Bạn có thể xem, xuất và xóa dữ liệu ngay trong ứng dụng và cài đặt Android như mô tả ở mục 6. Nhà phát triển không giữ bản sao và không thể truy cập hoặc xóa từ xa dữ liệu trên thiết bị của bạn.",
+        "Để hỏi, sửa hoặc xóa thông tin đã gửi qua email hỗ trợ, hãy dùng địa chỉ ở mục Liên hệ."
+      ],
+      "rights_en": [
+        "You can view, export and delete your data in the app and in Android settings as described in section 6. The developer holds no copy and cannot remotely access or delete data on your device.",
+        "To ask about, correct or delete information you sent by support email, use the address in the Contact section."
+      ],
+      "website_vi": [
+        "Trang chính sách này là website tĩnh. Chúng tôi không thêm quảng cáo, công cụ phân tích, biểu mẫu tải tài liệu hoặc mã theo dõi vào website.",
+        "Website lưu lựa chọn ngôn ngữ Việt/Anh trong bộ nhớ phiên của trình duyệt (sessionStorage) để duy trì ngôn ngữ khi bạn chuyển trang. Thông tin này không được mã website gửi cho nhà phát triển.",
+        "Khi trang được lưu trữ trên GitHub Pages, GitHub ghi nhận và lưu địa chỉ IP của khách truy cập vì mục đích bảo mật. Việc xử lý thông tin truy cập website của GitHub tuân theo chính sách của GitHub; đây là hoạt động riêng với việc sử dụng ứng dụng."
+      ],
+      "website_en": [
+        "This policy is a static website. We do not add advertising, analytics tools, document upload forms, or tracking scripts to the website.",
+        "The website stores your Vietnamese/English language choice in your browser's session storage (sessionStorage) to keep the language consistent between pages. The website code does not send this preference to the developer.",
+        "When the site is hosted on GitHub Pages, GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles website visit information under its own privacy policy; this is separate from using the app."
+      ],
+      "guide_path": "guides/locxiangqi/index.html"
     }
   ]
 }
