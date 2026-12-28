@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "sections": [
     {
       "id": "start",
@@ -8,14 +8,16 @@
       "steps_vi": [
         "Mở LocXiangqi. Bốn mục ở cuối màn hình là Doanh trại, Binh pháp, Phá trận và Quân cơ.",
         "Trong Doanh trại, Quân lệnh hôm nay gợi ý bài học, thế cờ và ván đấu. Đây chỉ là gợi ý, mọi chức năng luôn mở.",
-        "Hai biểu tượng ở góc trên của Doanh trại mở Công trạng (Elo và thống kê) và Cài đặt.",
-        "Đổi ngôn ngữ Việt/Anh trong Cài đặt › Ngôn ngữ."
+        "Ở góc trên của Doanh trại, biểu tượng hình người mở Công trạng (Elo và thống kê), bánh răng mở Cài đặt.",
+        "Đổi ngôn ngữ Việt/Anh trong Cài đặt › Ngôn ngữ.",
+        "Từ phiên bản 1.0.1, chạm biểu tượng ? ở góc trên để mở phần hướng dẫn của màn hình đang xem. Trong ván cờ, bài học và thế cờ không có nút này."
       ],
       "steps_en": [
         "Open LocXiangqi. The four tabs at the bottom are Camp, Strategy, Trials and War room.",
         "On Camp, Orders of the day suggests a lesson, puzzles and a game. These are only suggestions; everything is always open.",
-        "The two icons at the top of Camp open the Record of deeds (ratings and statistics) and Settings.",
-        "Change between English and Vietnamese in Settings › Language."
+        "At the top of Camp, the person icon opens the Record of deeds (ratings and statistics) and the gear opens Settings.",
+        "Change between English and Vietnamese in Settings › Language.",
+        "From version 1.0.1, tap the ? icon at the top to open the part of this guide about the current screen. Games, lessons and puzzles in progress do not have it."
       ],
       "images": [
         "today"
@@ -294,8 +296,8 @@
         "To delete all data, choose Clear storage in Android's app settings."
       ],
       "images": [],
-      "note_vi": "Phiên bản 1.0.0 chưa có tệp sao lưu toàn bộ. Nếu bạn bật sao lưu của Android, hệ thống có thể giữ dữ liệu ứng dụng trong tài khoản Google của bạn.",
-      "note_en": "Version 1.0.0 has no backup file for everything. If Android backup is on, the system may keep the app's data in your Google account."
+      "note_vi": "Ứng dụng chưa có tệp sao lưu toàn bộ. Nếu bạn bật sao lưu của Android, hệ thống có thể giữ dữ liệu ứng dụng trong tài khoản Google của bạn.",
+      "note_en": "The app has no backup file for everything. If Android backup is on, the system may keep the app's data in your Google account."
     },
     {
       "id": "rules",
