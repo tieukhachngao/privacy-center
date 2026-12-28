@@ -1,7 +1,13 @@
 {
-  "edition": "1.0.3",
-  "updated": "2026-12-23",
+  "edition": "1.0.4",
+  "updated": "2026-12-28",
   "whats_new": [
+    {
+      "version": "1.0.4",
+      "page": "led-panel",
+      "vi": "Gửi một hoặc hai dòng chữ, có dấu tiếng Việt, lên bảng LED dùng bộ điều khiển tương thích HD-W60 qua Wi-Fi, có xem trước trên điện thoại.",
+      "en": "Send one or two lines of text, Vietnamese included, to an LED panel with a compatible HD-W60 controller over Wi-Fi, with a preview on the phone."
+    },
     {
       "version": "1.0.3",
       "page": "code-scanner",
@@ -40,8 +46,8 @@
       "en": "Offline calculation and data tools"
     },
     "hardware": {
-      "vi": "Camera, phần cứng và NFC",
-      "en": "Camera, hardware and NFC"
+      "vi": "Camera, phần cứng, bảng LED và NFC",
+      "en": "Camera, hardware, LED panels and NFC"
     }
   },
   "pages": [
@@ -3466,6 +3472,268 @@
         "activity-export",
         "settings",
         "privacy-legal"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/code-scanner/sc-open.png",
+          "locale": "en",
+          "step": "sc-open",
+          "caption": "Code Scanner when opened: the camera is off. Choose a list and Single scan, then tap Start camera or Scan from image.",
+          "alt": "Code Scanner Scan tab with Single scan selected and the Start camera button.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/code-scanner/sc-batch.png",
+          "locale": "en",
+          "step": "sc-batch",
+          "caption": "Batch scan: sweep slowly over many codes. New codes are added automatically.",
+          "alt": "Code Scanner Scan tab with Batch scan selected.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/code-scanner/sc-lists.png",
+          "locale": "en",
+          "step": "sc-lists",
+          "caption": "The Lists tab holds your scan lists. Tap a list to open it, or New list to create one.",
+          "alt": "Code Scanner Lists tab with the empty General list.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/code-scanner/sc-settings.png",
+          "locale": "en",
+          "step": "sc-settings",
+          "caption": "Scanner settings: auto-save, vibration, resolution, batch confirmation and code types.",
+          "alt": "Scanner settings dialog with switches and code type checkboxes.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/code-scanner/sc-open.png",
+          "locale": "vi",
+          "step": "sc-open",
+          "caption": "Quét mã QR & mã vạch khi vừa mở: camera đang tắt. Chọn danh sách và Quét từng mã, rồi bấm Bật camera hoặc Quét từ ảnh.",
+          "alt": "Thẻ Quét với chế độ Quét từng mã và nút Bật camera.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/code-scanner/sc-batch.png",
+          "locale": "vi",
+          "step": "sc-batch",
+          "caption": "Quét hàng loạt: lia chậm qua nhiều mã. Mã mới được tự thêm vào danh sách.",
+          "alt": "Thẻ Quét với chế độ Quét hàng loạt đang chọn.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/code-scanner/sc-lists.png",
+          "locale": "vi",
+          "step": "sc-lists",
+          "caption": "Thẻ Danh sách chứa các danh sách mã. Chạm một danh sách để mở, hoặc bấm Danh sách mới.",
+          "alt": "Thẻ Danh sách với danh sách Chung đang trống.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/code-scanner/sc-settings.png",
+          "locale": "vi",
+          "step": "sc-settings",
+          "caption": "Cài đặt quét: tự động lưu, rung, độ phân giải, số khung hình xác nhận và loại mã.",
+          "alt": "Hộp thoại Cài đặt quét với các công tắc và ô chọn loại mã.",
+          "width": 1080,
+          "height": 2085
+        }
+      ]
+    },
+    {
+      "id": "led-panel",
+      "category": "hardware",
+      "title": {
+        "vi": "Bảng LED",
+        "en": "LED Panel"
+      },
+      "purpose": {
+        "vi": "Gửi một hoặc hai dòng chữ, có dấu tiếng Việt, lên bảng LED dùng bộ điều khiển tương thích HD-W60 qua Wi-Fi. Xem trước từng điểm sáng trên điện thoại trước khi gửi.",
+        "en": "Send one or two lines of text, Vietnamese included, to an LED panel with a compatible HD-W60 controller over Wi-Fi. Preview every dot on the phone before sending."
+      },
+      "before": [
+        {
+          "vi": "Chỉ dùng với bảng LED của bạn hoặc bảng bạn được phép điều khiển. Công cụ chỉ hỗ trợ bộ điều khiển HD-W60; model khác bị từ chối và không nhận nội dung nào. Đây là công cụ tương thích, không phải ứng dụng chính thức của hãng sản xuất bộ điều khiển.",
+          "en": "Use it only with your own panel or one you are allowed to control. Only the HD-W60 controller is supported; other reported models are refused and receive no text. This is a compatible tool, not an official app of the controller manufacturer."
+        },
+        {
+          "vi": "Cần biết: tên và mật khẩu Wi-Fi của bảng, địa chỉ IP của bộ điều khiển (thường là 192.168.4.1) và mật khẩu thiết bị nếu bảng có đặt. Mật khẩu thiết bị khác với mật khẩu Wi-Fi.",
+          "en": "You need the panel’s Wi-Fi name and password, the controller’s IP address (often 192.168.4.1) and its device password if one is set. The device password is not the Wi-Fi password."
+        },
+        {
+          "vi": "Gửi chữ sẽ thay toàn bộ nội dung đang hiện trên bảng và ứng dụng không khôi phục lại được. Nếu cần nội dung cũ, hãy giữ sẵn bản gốc trong phần mềm đã tạo ra nó.",
+          "en": "Sending replaces everything now showing on the panel, and the app cannot restore it. If you need the old content, keep the original in the software that made it."
+        },
+        {
+          "vi": "Giao thức của bảng không mã hóa nội dung chữ: người khác trên cùng Wi-Fi có thể đọc được. Không gửi mật khẩu hay thông tin riêng tư lên bảng.",
+          "en": "The panel’s protocol does not encrypt the text: other people on the same Wi-Fi can read it. Do not send passwords or private information to a panel."
+        }
+      ],
+      "steps": [
+        {
+          "vi": "Mở Bảng LED (LED Panel) trong nhóm Phần cứng hoặc bằng ô tìm kiếm. Mở công cụ chưa gửi gì.",
+          "en": "Open LED Panel from the Hardware group or with search. Opening the tool sends nothing."
+        },
+        {
+          "vi": "Bấm Mở cài đặt Wi-Fi và vào Wi-Fi của bảng. Nếu Android báo Wi-Fi này không có Internet, hãy chọn giữ kết nối. Sau đó quay lại ứng dụng.",
+          "en": "Tap Open Wi-Fi settings and join the panel’s Wi-Fi. If Android says this Wi-Fi has no internet, choose to stay connected. Then return to the app."
+        },
+        {
+          "vi": "Nhập Địa chỉ IP của bộ điều khiển và Mật khẩu thiết bị (nếu có). Muốn dùng lại lần sau, bấm Lưu mật khẩu; lần tới bấm Nạp mật khẩu đã lưu.",
+          "en": "Enter the Controller IP address and the Device password, if any. To reuse it, tap Save password; next time tap Load saved password."
+        },
+        {
+          "vi": "Bấm Kết nối, kiểm tra địa chỉ trong hộp xác nhận rồi đồng ý. Trên Android 17 trở lên, cấp quyền mạng cục bộ khi được hỏi. Bước này chỉ đăng nhập và đọc thông tin bảng, chưa thay đổi bảng.",
+          "en": "Tap Connect, check the address in the review and confirm. On Android 17 and later, allow local network access when asked. This step only logs in and reads the panel information; the panel does not change."
+        },
+        {
+          "vi": "Nhập Nội dung, bấm Enter để xuống dòng thứ hai. Chọn Chuyển động: Đứng yên, Chạy trái hoặc Chạy phải; chữ chạy có thêm Tốc độ Chậm, Vừa, Nhanh.",
+          "en": "Enter the Text; press Enter for a second line. Choose a Movement: Static, Left or Right; moving text also has a Slow, Normal or Fast Speed."
+        },
+        {
+          "vi": "Chọn Màu chữ, Kiểu chữ (LED, LED đậm hoặc Phông điện thoại) và Cỡ chữ. Xem khung Xem trước bảng; chữ đứng yên quá dài sẽ được chia thành nhiều trang, mỗi trang 3 giây.",
+          "en": "Choose the Colour, Font (LED, LED bold or Phone font) and Letter size. Check the Panel preview; static text that is too long is split into pages of 3 seconds each."
+        },
+        {
+          "vi": "Bấm Gửi và xác nhận thay nội dung. Ứng dụng chỉ hỏi một lần cho mỗi lần kết nối. Nhìn bảng LED để kiểm tra kết quả.",
+          "en": "Tap Send and confirm replacing the content. The app asks once per connection. Look at the LED panel to check the result."
+        },
+        {
+          "vi": "Muốn sửa nội dung đã gửi, bấm Lấy về để nạp lại nội dung cuối gửi từ điện thoại này, sửa rồi bấm Gửi.",
+          "en": "To edit what you sent, tap Get to load the last message sent from this phone, change it and tap Send again."
+        },
+        {
+          "vi": "Xong việc, bấm Ngắt kết nối để thiết bị khác dùng được bảng.",
+          "en": "When finished, tap Disconnect so another device can use the panel."
+        }
+      ],
+      "results": [
+        {
+          "vi": "Sau khi kết nối, ứng dụng hiện kích thước bảng, số màu, model, firmware và số chương trình. Nếu bộ điều khiển không báo model, ứng dụng nói rõ điều đó; hãy tự kiểm tra bộ điều khiển là HD-W60 trước khi gửi.",
+          "en": "After connecting, the app shows the panel size, colours, model, firmware and number of programs. If the controller does not report its model, the app says so; check yourself that it is an HD-W60 before sending."
+        },
+        {
+          "vi": "“Bộ điều khiển đã nhận nội dung” nghĩa là bảng đã chấp nhận dữ liệu. Điện thoại không nhìn thấy bảng, nên hãy luôn kiểm tra bằng mắt.",
+          "en": "“The controller accepted the text” means the panel took the data. The phone cannot see the panel, so always check it by eye."
+        },
+        {
+          "vi": "Khung xem trước vẽ từ đúng các điểm ảnh được gửi. Tốc độ chữ chạy trên bảng có thể hơi khác. Màu thật phụ thuộc bóng LED: bảng chỉ có LED đỏ không hiện được màu khác, dù bộ điều khiển báo hai màu; hãy chọn Đỏ.",
+          "en": "The preview is drawn from the same pixels that are sent. Scrolling speed on the panel may differ slightly. Real colour depends on the LEDs: a red-only panel cannot show other colours even when its controller reports two; choose Red."
+        },
+        {
+          "vi": "Lấy về không đọc ngược chữ từ bảng. Nếu thiết bị khác đã gửi sau đó, bảng đang hiện nội dung khác với nội dung được nạp.",
+          "en": "Get does not read text back from the panel. If another device has sent text since then, the panel shows something other than the loaded message."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "vi": "Điện thoại chưa vào Wi-Fi hoặc Wi-Fi này không tới được bảng: vào lại Wi-Fi của bảng và kiểm tra địa chỉ IP. Có thể để bật dữ liệu di động; công cụ chỉ gửi qua Wi-Fi.",
+          "en": "The phone is not on Wi-Fi, or this Wi-Fi cannot reach the panel: join the panel’s Wi-Fi again and check the IP address. Mobile data can stay on; the tool sends only over Wi-Fi."
+        },
+        {
+          "vi": "Bảng không trả lời trên UDP 6101: kiểm tra nguồn của bảng, khoảng cách và địa chỉ IP; tắt VPN trên điện thoại nếu đang bật.",
+          "en": "The panel did not answer on UDP 6101: check the panel’s power, the distance and the IP address; turn off any VPN on the phone."
+        },
+        {
+          "vi": "Bảng từ chối mật khẩu: nhập mật khẩu thiết bị, không phải mật khẩu Wi-Fi. Công cụ không khôi phục được mật khẩu đã quên.",
+          "en": "The panel refused the password: enter the device password, not the Wi-Fi password. The tool cannot recover a forgotten password."
+        },
+        {
+          "vi": "Bảng đang bận: ngắt kết nối phần mềm khác đang điều khiển bảng, chờ một lát rồi kết nối lại.",
+          "en": "The panel is busy: disconnect other software that controls the panel, wait a moment and connect again."
+        },
+        {
+          "vi": "Đã gửi hết nhưng bảng không xác nhận, hoặc bạn ngắt khi đang gửi: bảng có thể hiện nội dung cũ hoặc mới. Hãy nhìn bảng trước khi gửi lại.",
+          "en": "Everything was sent but not confirmed, or you disconnected while sending: the panel may show the old or the new text. Look at it before sending again."
+        },
+        {
+          "vi": "Kiểu chữ không vẽ được một ký tự: xóa ký tự đó hoặc chọn Phông điện thoại. Bảng quá thấp cho hai dòng: dùng một dòng.",
+          "en": "The font cannot draw a character: remove it or choose Phone font. The panel is too low for two lines: use one line."
+        }
+      ],
+      "cleanup": [
+        {
+          "vi": "Bấm Ngắt kết nối, rời công cụ hoặc bật Chế độ ngoại tuyến để đóng kết nối. Khi đưa ứng dụng xuống nền, kết nối được giữ nhưng không có nội dung mới nào được gửi; bộ điều khiển tự kết thúc phiên phía nó sau một thời gian.",
+          "en": "Tap Disconnect, leave the tool or turn on Offline Mode to close the connection. In the background the connection is kept but nothing new is sent; the controller ends its own side after a while."
+        },
+        {
+          "vi": "Điện thoại giữ địa chỉ gần nhất và nội dung cuối đã gửi cho từng bảng (tối đa 20). Mật khẩu chỉ được giữ khi bạn bấm lưu, và được mã hóa. Bấm Quên bảng này để xóa cả hai trên điện thoại; bảng LED không thay đổi.",
+          "en": "The phone keeps the latest address and the last text sent to each panel (20 at most). A password is kept only if you save it, and it is encrypted. Tap Forget this panel to delete both from the phone; the panel does not change."
+        },
+        {
+          "vi": "Lịch sử hoạt động chỉ ghi địa chỉ, thời điểm và kết quả, không ghi nội dung chữ hay mật khẩu. Nhớ chuyển điện thoại về Wi-Fi thường dùng.",
+          "en": "Activity history records only the address, time and result, never the text or password. Remember to return the phone to your usual Wi-Fi."
+        }
+      ],
+      "related": [
+        "code-scanner",
+        "vault",
+        "activity-export",
+        "privacy-legal"
+      ],
+      "screenshots": [
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/led-panel/led-open.png",
+          "locale": "en",
+          "step": "led-open",
+          "caption": "LED Panel when opened: nothing is sent. Enter the controller address and device password, then tap Connect.",
+          "alt": "LED Panel opening screen with the controller address, an empty password field and the Connect button.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/led-panel/led-text.png",
+          "locale": "en",
+          "step": "led-text",
+          "caption": "Enter up to two lines, then choose movement, speed, colour, font and letter size.",
+          "alt": "LED Panel message form with two lines of sample text and Left movement selected.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/en/led-panel/led-preview.png",
+          "locale": "en",
+          "step": "led-preview",
+          "caption": "The preview shows the dots that will be sent. Send and Get become available after you connect.",
+          "alt": "LED Panel preview of red scrolling text above the disabled Send and Get buttons.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/led-panel/led-open.png",
+          "locale": "vi",
+          "step": "led-open",
+          "caption": "Bảng LED khi vừa mở: chưa gửi gì. Nhập địa chỉ bộ điều khiển và mật khẩu thiết bị rồi bấm Kết nối.",
+          "alt": "Màn hình Bảng LED khi mở, có địa chỉ bộ điều khiển, ô mật khẩu trống và nút Kết nối.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/led-panel/led-text.png",
+          "locale": "vi",
+          "step": "led-text",
+          "caption": "Nhập tối đa hai dòng, rồi chọn chuyển động, tốc độ, màu, kiểu chữ và cỡ chữ.",
+          "alt": "Phần nhập nội dung của Bảng LED với hai dòng chữ mẫu và chuyển động Chạy trái.",
+          "width": 1080,
+          "height": 2085
+        },
+        {
+          "path": "assets/sysadmin-toolkit/guides/1.0.4/vi/led-panel/led-preview.png",
+          "locale": "vi",
+          "step": "led-preview",
+          "caption": "Khung xem trước hiện đúng các điểm sáng sẽ gửi. Nút Gửi và Lấy về dùng được sau khi kết nối.",
+          "alt": "Khung xem trước chữ đỏ đang chạy, bên dưới là nút Gửi và Lấy về đang tắt.",
+          "width": 1080,
+          "height": 2085
+        }
       ]
     },
     {
